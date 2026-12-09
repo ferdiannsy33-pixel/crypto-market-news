@@ -2,7 +2,7 @@ name: Update market news
 
 on:
   schedule:
-    - cron: "*/30 * * *"
+    - cron: "0,30 * * * *"
   workflow_dispatch:
 
 permissions:
