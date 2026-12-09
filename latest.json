@@ -1,48 +1,48 @@
 {
-  "updated_at_utc": "2026-12-09T01:54:06Z",
-  "updated_at_wib": "2026-12-09 08:54 WIB",
+  "updated_at_utc": "2026-12-09T01:58:34Z",
+  "updated_at_wib": "2026-12-09 08:58 WIB",
   "prices": [
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "usd": 47680,
-      "change_24h": 1.7794758495697962
+      "usd": 47649,
+      "change_24h": 1.7986901868711955
     },
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "usd": 1433.36,
-      "change_24h": 0.27596699564625127
+      "usd": 1432.72,
+      "change_24h": 0.2407872157671588
     },
     {
       "name": "Solana",
       "symbol": "SOL",
-      "usd": 59.98,
-      "change_24h": 1.4819032480956755
+      "usd": 59.95,
+      "change_24h": 1.467924079837542
     },
     {
       "name": "BNB",
       "symbol": "BNB",
-      "usd": 447.19,
-      "change_24h": 0.4282609194829422
+      "usd": 447.52,
+      "change_24h": 0.5178868732864017
     },
     {
       "name": "XRP",
       "symbol": "XRP",
-      "usd": 0.791262,
-      "change_24h": 0.7567801065017926
+      "usd": 0.790867,
+      "change_24h": 0.8746528697029995
     },
     {
       "name": "Dogecoin",
       "symbol": "DOGE",
-      "usd": 0.04859688,
-      "change_24h": 0.9045067723732412
+      "usd": 0.0485885,
+      "change_24h": 1.036099290137791
     },
     {
       "name": "Cardano",
       "symbol": "ADA",
-      "usd": 0.127617,
-      "change_24h": -0.22258974933966566
+      "usd": 0.127505,
+      "change_24h": -0.23596061074420263
     }
   ],
   "fear_greed": {

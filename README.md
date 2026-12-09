@@ -2,19 +2,19 @@
 
 Latest crypto market news, prices and sentiment, updated automatically every 6 hours. Headlines link to the original publisher, no full articles are copied here.
 
-> Last updated: **09 Dec 2026, 08:54 WIB**
+> Last updated: **09 Dec 2026, 08:58 WIB**
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,680.00 | ▲ +1.78% |
-| Ethereum (ETH) | $1,433.36 | ▲ +0.28% |
-| Solana (SOL) | $59.98 | ▲ +1.48% |
-| BNB (BNB) | $447.19 | ▲ +0.43% |
-| XRP (XRP) | $0.7913 | ▲ +0.76% |
-| Dogecoin (DOGE) | $0.0486 | ▲ +0.90% |
-| Cardano (ADA) | $0.1276 | ▼ -0.22% |
+| Bitcoin (BTC) | $47,649.00 | ▲ +1.80% |
+| Ethereum (ETH) | $1,432.72 | ▲ +0.24% |
+| Solana (SOL) | $59.95 | ▲ +1.47% |
+| BNB (BNB) | $447.52 | ▲ +0.52% |
+| XRP (XRP) | $0.7909 | ▲ +0.87% |
+| Dogecoin (DOGE) | $0.0486 | ▲ +1.04% |
+| Cardano (ADA) | $0.1275 | ▼ -0.24% |
 
 **Fear & Greed Index: 5 (Extreme Fear)**
 
