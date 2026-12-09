@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **09 Dec 2026, 10:20 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **09 Dec 2026, 10:21 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,7 +46,7 @@ _Prices as of 09 Dec 2026, 10:20 WIB._
 
 ## Latest headlines
 
-_Headlines as of 09 Dec 2026, 10:14 WIB._
+_Headlines as of 09 Dec 2026, 10:21 WIB._
 
 - [U.S. derivatives agency aims to shield blockchain developers with pending proposal](https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal) — _CoinDesk_
   > CFTC Chair Michael Selig touted his agency's recent work in remarks to the Blockchain Association's annual dinner and said it's working to issue a developer framework.
