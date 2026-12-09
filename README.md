@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **09 Dec 2026, 10:21 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **10 Dec 2026, 00:15 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,093.00 | ▲ +0.65% |
-| Ethereum (ETH) | $1,416.69 | ▼ -1.08% |
-| Solana (SOL) | $59.14 | ▼ -0.44% |
-| BNB (BNB) | $442.46 | ▼ -1.12% |
-| XRP (XRP) | $0.7846 | ▼ -0.23% |
-| Dogecoin (DOGE) | $0.0481 | ▲ +0.00% |
-| Cardano (ADA) | $0.1267 | ▼ -1.10% |
+| Bitcoin (BTC) | $50,901.00 | ▲ +9.67% |
+| Ethereum (ETH) | $1,510.97 | ▲ +7.07% |
+| Solana (SOL) | $62.10 | ▲ +4.96% |
+| BNB (BNB) | $462.12 | ▲ +5.14% |
+| XRP (XRP) | $0.8124 | ▲ +3.26% |
+| Dogecoin (DOGE) | $0.0496 | ▲ +3.02% |
+| Cardano (ADA) | $0.1308 | ▲ +1.94% |
 
-_Prices as of 09 Dec 2026, 10:20 WIB._
+_Prices as of 10 Dec 2026, 00:15 WIB._
 
 **Fear & Greed Index: 5 (Extreme Fear)**
 
-**Total market cap:** $1,750,172,451,597 · **BTC dominance:** 54.2%
+**Total market cap:** $1,849,780,293,677 · **BTC dominance:** 55.4%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Ethena (ENA) | $0.1069 | ▲ +20.01% | Algorand (ALGO) | $0.0929 | ▼ -17.02% |
-| Monero (XMR) | $347.63 | ▲ +7.17% | Rain (RAIN) | $0.0017 | ▼ -8.61% |
-| OKB (OKB) | $80.53 | ▲ +6.50% | Bitway (BTW) | $2.06 | ▼ -8.59% |
-| Figure Heloc (FIGR_HELOC) | $1.06 | ▲ +3.87% | Morpho (MORPHO) | $1.20 | ▼ -7.22% |
-| Aave (AAVE) | $87.84 | ▲ +2.61% | Internet Computer (ICP) | $1.55 | ▼ -5.28% |
+| Ethena (ENA) | $0.1030 | ▲ +11.35% | MemeCore (M) | $0.5614 | ▼ -11.36% |
+| NEXO (NEXO) | $0.5576 | ▲ +11.11% | Algorand (ALGO) | $0.0963 | ▼ -5.92% |
+| Bitcoin (BTC) | $50,901.00 | ▲ +9.79% | Rain (RAIN) | $0.0017 | ▼ -5.64% |
+| Hyperliquid (HYPE) | $63.64 | ▲ +9.58% | XDC Network (XDC) | $0.0243 | ▼ -4.44% |
+| WhiteBIT Coin (WBT) | $52.18 | ▲ +8.48% | Kaspa (KAS) | $0.0260 | ▼ -3.75% |
 
 ## Trending now
 
-- Ethena (ENA) (rank #50)
 - Bitcoin (BTC) (rank #1)
-- Starknet (STRK) (rank #105)
-- Hyperliquid (HYPE) (rank #10)
+- Saturn (STRN) (rank #723)
 - Pudgy Penguins (PENGU) (rank #140)
-- Virtuals Protocol (VIRTUAL) (rank #156)
-- Pi Network (PI) (rank #87)
+- IoTeX (IOTX) (rank #423)
+- Starknet (STRK) (rank #106)
+- Ethena (ENA) (rank #52)
+- Solana (SOL) (rank #7)
 
 ## Latest headlines
 
@@ -101,7 +101,7 @@ _Headlines as of 09 Dec 2026, 10:21 WIB._
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-09.md)
+- [Today's full digest](digests/2026-12-10.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
