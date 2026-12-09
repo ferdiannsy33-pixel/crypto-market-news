@@ -4,33 +4,33 @@ Latest crypto market news, prices and sentiment, updated automatically every 6 h
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **09 Dec 2026, 09:31 WIB**
+> Last updated: **09 Dec 2026, 09:36 WIB**
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,285.00 | ▼ -0.09% |
-| Ethereum (ETH) | $1,424.12 | ▼ -1.21% |
-| Solana (SOL) | $59.56 | ▼ -0.11% |
-| BNB (BNB) | $444.48 | ▼ -1.07% |
-| XRP (XRP) | $0.7884 | ▼ -0.44% |
-| Dogecoin (DOGE) | $0.0484 | ▼ -0.42% |
-| Cardano (ADA) | $0.1271 | ▼ -1.34% |
+| Bitcoin (BTC) | $47,119.00 | ▼ -0.50% |
+| Ethereum (ETH) | $1,419.38 | ▼ -1.60% |
+| Solana (SOL) | $59.39 | ▼ -0.41% |
+| BNB (BNB) | $443.12 | ▼ -1.49% |
+| XRP (XRP) | $0.7862 | ▼ -0.74% |
+| Dogecoin (DOGE) | $0.0482 | ▼ -0.74% |
+| Cardano (ADA) | $0.1270 | ▼ -1.52% |
 
 **Fear & Greed Index: 5 (Extreme Fear)**
 
-**Total market cap:** $1,756,934,006,260 · **BTC dominance:** 54.2%
+**Total market cap:** $1,752,703,809,374 · **BTC dominance:** 54.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Ethena (ENA) | $0.1065 | ▲ +19.54% | Algorand (ALGO) | $0.0950 | ▼ -14.45% |
-| OKB (OKB) | $81.47 | ▲ +7.53% | Bitway (BTW) | $1.96 | ▼ -9.71% |
-| Monero (XMR) | $344.27 | ▲ +6.07% | Rain (RAIN) | $0.0017 | ▼ -6.81% |
-| Figure Heloc (FIGR_HELOC) | $1.06 | ▲ +3.88% | Morpho (MORPHO) | $1.22 | ▼ -5.91% |
-| Aave (AAVE) | $88.37 | ▲ +2.93% | Injective (INJ) | $5.06 | ▼ -5.50% |
+| Ethena (ENA) | $0.1071 | ▲ +19.80% | Algorand (ALGO) | $0.0945 | ▼ -14.94% |
+| OKB (OKB) | $81.36 | ▲ +7.37% | Bitway (BTW) | $2.00 | ▼ -8.50% |
+| Monero (XMR) | $344.09 | ▲ +5.79% | Morpho (MORPHO) | $1.21 | ▼ -6.93% |
+| Figure Heloc (FIGR_HELOC) | $1.06 | ▲ +3.88% | Rain (RAIN) | $0.0017 | ▼ -6.76% |
+| Aave (AAVE) | $88.18 | ▲ +2.65% | LayerZero (ZRO) | $0.6262 | ▼ -5.74% |
 
 ## Trending now
 
@@ -44,6 +44,16 @@ Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
 ## Latest headlines
 
+- [U.S. derivatives agency aims to shield blockchain developers with pending proposal](https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal) — _CoinDesk_
+  > CFTC Chair Michael Selig touted his agency's recent work in remarks to the Blockchain Association's annual dinner and said it's working to issue a developer framework.
+- [Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business](https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business) — _CoinDesk_
+  > The financial services firm is rolling out blockchain-based digital shares with full shareholder rights, starting with its own employees and future plans to open for all shareholde
+- [GameStop exits its entire bitcoin position at nearly 20% below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price) — _CoinDesk_
+  > The retailer sold $328.7 million of bitcoin and settled the rest of its holdings through options transactions, ending a $500 million crypto investment.
+- [Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027](https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027) — _CoinDesk_
+  > Yields have settled near the Fed's rate and restaking has shrunk by more than half since September, but curated vaults now sit behind the earn products at Coinbase, Robinhood and U
+- [U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides](https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides) — _CoinDesk_
+  > The Department of Labor has finalized a rule extending people's ability to put additional types of assets into their federal retirement accounts.
 - [Anthropic restricts frontier AI models from code-breaking research](https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal mod
 - [GameStop empties Bitcoin holdings less than 18 months after first buy](https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_

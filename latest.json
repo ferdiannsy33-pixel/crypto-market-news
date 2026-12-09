@@ -1,48 +1,48 @@
 {
-  "updated_at_utc": "2026-12-09T02:31:53Z",
-  "updated_at_wib": "2026-12-09 09:31 WIB",
+  "updated_at_utc": "2026-12-09T02:36:58Z",
+  "updated_at_wib": "2026-12-09 09:36 WIB",
   "prices": [
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "usd": 47285,
-      "change_24h": -0.09056189996478484
+      "usd": 47119,
+      "change_24h": -0.5047452962684038
     },
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "usd": 1424.12,
-      "change_24h": -1.2074006460887794
+      "usd": 1419.38,
+      "change_24h": -1.597261897183545
     },
     {
       "name": "Solana",
       "symbol": "SOL",
-      "usd": 59.56,
-      "change_24h": -0.10823962231817078
+      "usd": 59.39,
+      "change_24h": -0.4126607122595983
     },
     {
       "name": "BNB",
       "symbol": "BNB",
-      "usd": 444.48,
-      "change_24h": -1.0716240336474452
+      "usd": 443.12,
+      "change_24h": -1.4871572570444638
     },
     {
       "name": "XRP",
       "symbol": "XRP",
-      "usd": 0.788361,
-      "change_24h": -0.43920936211941636
+      "usd": 0.786197,
+      "change_24h": -0.7396439583346339
     },
     {
       "name": "Dogecoin",
       "symbol": "DOGE",
-      "usd": 0.04836993,
-      "change_24h": -0.4231345314945902
+      "usd": 0.04823157,
+      "change_24h": -0.743183909506242
     },
     {
       "name": "Cardano",
       "symbol": "ADA",
-      "usd": 0.127115,
-      "change_24h": -1.337528420854801
+      "usd": 0.126979,
+      "change_24h": -1.516631782112982
     }
   ],
   "fear_greed": {
@@ -50,70 +50,70 @@
     "label": "Extreme Fear"
   },
   "market": {
-    "total_market_cap_usd": 1756934006260,
-    "btc_dominance_pct": 54.18773943249134,
+    "total_market_cap_usd": 1752703809374,
+    "btc_dominance_pct": 54.150281946781455,
     "gainers": [
       {
         "name": "Ethena",
         "symbol": "ENA",
-        "usd": 0.106507,
-        "change_24h": 19.5358
+        "usd": 0.107059,
+        "change_24h": 19.79739
       },
       {
         "name": "OKB",
         "symbol": "OKB",
-        "usd": 81.47,
-        "change_24h": 7.53267
+        "usd": 81.36,
+        "change_24h": 7.36904
       },
       {
         "name": "Monero",
         "symbol": "XMR",
-        "usd": 344.27,
-        "change_24h": 6.06574
+        "usd": 344.09,
+        "change_24h": 5.79488
       },
       {
         "name": "Figure Heloc",
         "symbol": "FIGR_HELOC",
         "usd": 1.059,
-        "change_24h": 3.88119
+        "change_24h": 3.87911
       },
       {
         "name": "Aave",
         "symbol": "AAVE",
-        "usd": 88.37,
-        "change_24h": 2.92507
+        "usd": 88.18,
+        "change_24h": 2.65224
       }
     ],
     "losers": [
       {
         "name": "Algorand",
         "symbol": "ALGO",
-        "usd": 0.095006,
-        "change_24h": -14.45283
+        "usd": 0.094541,
+        "change_24h": -14.93508
       },
       {
         "name": "Bitway",
         "symbol": "BTW",
-        "usd": 1.96,
-        "change_24h": -9.71199
-      },
-      {
-        "name": "Rain",
-        "symbol": "RAIN",
-        "usd": 0.00168765,
-        "change_24h": -6.81366
+        "usd": 2.0,
+        "change_24h": -8.50449
       },
       {
         "name": "Morpho",
         "symbol": "MORPHO",
-        "usd": 1.22,
-        "change_24h": -5.91305
+        "usd": 1.21,
+        "change_24h": -6.93453
       },
       {
-        "name": "Injective",
-        "symbol": "INJ",
-        "usd": 5.06,
-        "change_24h": -5.50498
+        "name": "Rain",
+        "symbol": "RAIN",
+        "usd": 0.00168735,
+        "change_24h": -6.75656
+      },
+      {
+        "name": "LayerZero",
+        "symbol": "ZRO",
+        "usd": 0.626179,
+        "change_24h": -5.74092
       }
     ]
   },
@@ -155,6 +155,41 @@
     }
   ],
   "headlines": [
+    {
+      "source": "CoinDesk",
+      "title": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
+      "link": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+      "desc": "CFTC Chair Michael Selig touted his agency's recent work in remarks to the Blockchain Association's annual dinner and said it's working to issue a developer framework.",
+      "published": "Wed, 09 Dec 2026 02:17:02 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+      "link": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
+      "desc": "The financial services firm is rolling out blockchain-based digital shares with full shareholder rights, starting with its own employees and future plans to open for all shareholde",
+      "published": "Tue, 08 Dec 2026 23:40:16 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+      "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "desc": "The retailer sold $328.7 million of bitcoin and settled the rest of its holdings through options transactions, ending a $500 million crypto investment.",
+      "published": "Tue, 08 Dec 2026 22:50:56 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
+      "link": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
+      "desc": "Yields have settled near the Fed's rate and restaking has shrunk by more than half since September, but curated vaults now sit behind the earn products at Coinbase, Robinhood and U",
+      "published": "Tue, 08 Dec 2026 18:29:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+      "link": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+      "desc": "The Department of Labor has finalized a rule extending people's ability to put additional types of assets into their federal retirement accounts.",
+      "published": "Tue, 08 Dec 2026 17:07:13 +0000"
+    },
     {
       "source": "Cointelegraph",
       "title": "Anthropic restricts frontier AI models from code-breaking research",
