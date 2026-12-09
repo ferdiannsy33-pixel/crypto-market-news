@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crypto Market News</title>
+<meta name="description" content="Latest crypto market news, prices, top movers and sentiment, updated every 6 hours.">
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px; color: #1a1a1a; background: #fff; line-height: 1.5; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 20px; margin-top: 32px; border-bottom: 1px solid #e5e5e5; padding-bottom: 6px; }
+  .meta { color: #666; font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; margin-top: 8px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eee; }
+  th { color: #666; font-size: 13px; text-transform: uppercase; }
+  .up { color: #0a7d2c; } .down { color: #c00; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 10px; }
+  li small { color: #666; }
+  a { color: #0969da; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .pill { display: inline-block; background: #f0f0f0; border-radius: 999px; padding: 2px 10px; margin: 2px 4px 2px 0; font-size: 14px; }
+  footer { margin-top: 40px; color: #666; font-size: 13px; border-top: 1px solid #eee; padding-top: 12px; }
+</style>
+</head>
+<body>
+<h1>Crypto Market News</h1>
+<p class="meta" id="updated">Loading latest data...</p>
+<div id="content"></div>
+<footer>Data: CoinGecko, alternative.me, CoinDesk, Cointelegraph, Decrypt, The Block, Bitcoin Magazine. Not financial advice. Source: <a href="https://github.com/Ferdiannsy33-pixel/crypto-market-news">GitHub</a></footer>
+<script>
+const URL = "https://raw.githubusercontent.com/Ferdiannsy33-pixel/crypto-market-news/main/latest.json";
+const fmt = n => n == null ? "-" : (n >= 1 ? "$" + n.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}) : "$" + n.toFixed(4));
+const chg = c => c == null ? "-" : `<span class="${c >= 0 ? "up" : "down"}">${c >= 0 ? "▲" : "▼"} ${c.toFixed(2)}%</span>`;
+fetch(URL).then(r => r.json()).then(d => {
+  document.getElementById("updated").textContent = "Last updated: " + d.updated_at_wib + " · auto-refreshes every 6 hours";
+  let h = "";
+  if (d.prices && d.prices.length) {
+    h += "<h2>Market snapshot</h2><table><tr><th>Coin</th><th>Price</th><th>24h</th></tr>";
+    d.prices.forEach(p => { h += `<tr><td>${p.name} (${p.symbol})</td><td>${fmt(p.usd)}</td><td>${chg(p.change_24h)}</td></tr>`; });
+    h += "</table>";
+  }
+  if (d.fear_greed) h += `<p><strong>Fear &amp; Greed Index: ${d.fear_greed.value} (${d.fear_greed.label})</strong></p>`;
+  if (d.market) {
+    h += `<p><strong>Total market cap:</strong> $${d.market.total_market_cap_usd.toLocaleString("en-US")}` +
+      (d.market.btc_dominance_pct ? ` · <strong>BTC dominance:</strong> ${d.market.btc_dominance_pct.toFixed(1)}%` : "") + "</p>";
+    h += "<h2>Top movers (24h, top 100 coins)</h2><table><tr><th>Top gainers</th><th>Price</th><th>24h</th><th>Top losers</th><th>Price</th><th>24h</th></tr>";
+    d.market.gainers.forEach((g, i) => { const l = d.market.losers[i];
+      h += `<tr><td>${g.name} (${g.symbol})</td><td>${fmt(g.usd)}</td><td>${chg(g.change_24h)}</td><td>${l.name} (${l.symbol})</td><td>${fmt(l.usd)}</td><td>${chg(l.change_24h)}</td></tr>`; });
+    h += "</table>";
+  }
+  if (d.trending && d.trending.length) {
+    h += "<h2>Trending now</h2><p>" + d.trending.map(t => `<span class="pill">${t.name} (${t.symbol})</span>`).join("") + "</p>";
+  }
+  if (d.headlines && d.headlines.length) {
+    h += "<h2>Latest headlines</h2><ul>";
+    d.headlines.forEach(x => { h += `<li><a href="${x.link}" target="_blank" rel="noopener">${x.title}</a> <small>— ${x.source}</small></li>`; });
+    h += "</ul>";
+  }
+  document.getElementById("content").innerHTML = h;
+}).catch(() => {
+  document.getElementById("updated").textContent = "Could not load live data. See the latest snapshot on GitHub instead.";
+  document.getElementById("content").innerHTML = '<p><a href="https://github.com/Ferdiannsy33-pixel/crypto-market-news">Open the repository</a></p>';
+});
+</script>
+</body>
+</html>
