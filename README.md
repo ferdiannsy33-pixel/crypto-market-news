@@ -2,34 +2,48 @@
 
 Latest crypto market news, prices and sentiment, updated automatically every 6 hours. Headlines link to the original publisher, no full articles are copied here.
 
-> Last updated: **09 Dec 2026, 08:58 WIB**
+Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
+
+> Last updated: **09 Dec 2026, 09:31 WIB**
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,649.00 | ▲ +1.80% |
-| Ethereum (ETH) | $1,432.72 | ▲ +0.24% |
-| Solana (SOL) | $59.95 | ▲ +1.47% |
-| BNB (BNB) | $447.52 | ▲ +0.52% |
-| XRP (XRP) | $0.7909 | ▲ +0.87% |
-| Dogecoin (DOGE) | $0.0486 | ▲ +1.04% |
-| Cardano (ADA) | $0.1275 | ▼ -0.24% |
+| Bitcoin (BTC) | $47,285.00 | ▼ -0.09% |
+| Ethereum (ETH) | $1,424.12 | ▼ -1.21% |
+| Solana (SOL) | $59.56 | ▼ -0.11% |
+| BNB (BNB) | $444.48 | ▼ -1.07% |
+| XRP (XRP) | $0.7884 | ▼ -0.44% |
+| Dogecoin (DOGE) | $0.0484 | ▼ -0.42% |
+| Cardano (ADA) | $0.1271 | ▼ -1.34% |
 
 **Fear & Greed Index: 5 (Extreme Fear)**
 
+**Total market cap:** $1,756,934,006,260 · **BTC dominance:** 54.2%
+
+## Top movers (24h, top 100 coins)
+
+| Top gainers | Price | 24h | Top losers | Price | 24h |
+|---|---|---|---|---|---|
+| Ethena (ENA) | $0.1065 | ▲ +19.54% | Algorand (ALGO) | $0.0950 | ▼ -14.45% |
+| OKB (OKB) | $81.47 | ▲ +7.53% | Bitway (BTW) | $1.96 | ▼ -9.71% |
+| Monero (XMR) | $344.27 | ▲ +6.07% | Rain (RAIN) | $0.0017 | ▼ -6.81% |
+| Figure Heloc (FIGR_HELOC) | $1.06 | ▲ +3.88% | Morpho (MORPHO) | $1.22 | ▼ -5.91% |
+| Aave (AAVE) | $88.37 | ▲ +2.93% | Injective (INJ) | $5.06 | ▼ -5.50% |
+
+## Trending now
+
+- Ethena (ENA) (rank #50)
+- Bitcoin (BTC) (rank #1)
+- ZetaChain (ZETA) (rank #213)
+- Hyperliquid (HYPE) (rank #10)
+- Pudgy Penguins (PENGU) (rank #140)
+- Pi Network (PI) (rank #86)
+- Starknet (STRK) (rank #103)
+
 ## Latest headlines
 
-- [Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business](https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business) — _CoinDesk_
-  > The financial services firm is rolling out blockchain-based digital shares with full shareholder rights, starting with its own employees and future plans to open for all shareholde
-- [GameStop exits its entire bitcoin position at nearly 20% below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price) — _CoinDesk_
-  > The retailer sold $328.7 million of bitcoin and settled the rest of its holdings through options transactions, ending a $500 million crypto investment.
-- [Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027](https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027) — _CoinDesk_
-  > Yields have settled near the Fed's rate and restaking has shrunk by more than half since September, but curated vaults now sit behind the earn products at Coinbase, Robinhood and U
-- [U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides](https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides) — _CoinDesk_
-  > The Department of Labor has finalized a rule extending people's ability to put additional types of assets into their federal retirement accounts.
-- [Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws](https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws) — _CoinDesk_
-  > The tech giant said AI could break encryption sooner than expected, raising fresh concerns over crypto security.
 - [Anthropic restricts frontier AI models from code-breaking research](https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal mod
 - [GameStop empties Bitcoin holdings less than 18 months after first buy](https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_

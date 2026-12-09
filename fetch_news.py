@@ -108,6 +108,48 @@ def get_fear_greed():
         return None
 
 
+def get_markets():
+    """Top 100 coins by market cap: total cap, BTC dominance, top movers."""
+    url = ("https://api.coingecko.com/api/v3/coins/markets"
+           "?vs_currency=usd&order=market_cap_desc&per_page=100&page=1"
+           "&price_change_percentage=24h")
+    try:
+        data = json.loads(http_get(url))
+    except Exception as e:
+        print(f"[skip] markets: {e}")
+        return None
+    if not data:
+        return None
+    total = sum(c.get("market_cap") or 0 for c in data)
+    btc = next((c for c in data if c.get("id") == "bitcoin"), None)
+    dom = (btc["market_cap"] / total * 100) if btc and total else None
+    ranked = sorted(data, key=lambda c: c.get("price_change_percentage_24h") or 0)
+    losers = [{"name": c["name"], "symbol": c["symbol"].upper(),
+               "usd": c.get("current_price"),
+               "change_24h": c.get("price_change_percentage_24h")}
+              for c in ranked[:5]]
+    gainers = [{"name": c["name"], "symbol": c["symbol"].upper(),
+                "usd": c.get("current_price"),
+                "change_24h": c.get("price_change_percentage_24h")}
+               for c in ranked[-5:][::-1]]
+    return {"total_market_cap_usd": total, "btc_dominance_pct": dom,
+            "gainers": gainers, "losers": losers}
+
+
+def get_trending():
+    try:
+        data = json.loads(http_get("https://api.coingecko.com/api/v3/search/trending"))
+        out = []
+        for c in data.get("coins", [])[:7]:
+            item = c.get("item", {})
+            out.append({"name": item.get("name"), "symbol": item.get("symbol"),
+                        "market_cap_rank": item.get("market_cap_rank")})
+        return out
+    except Exception as e:
+        print(f"[skip] trending: {e}")
+        return []
+
+
 def fmt_price(n):
     if n is None:
         return "-"
@@ -142,6 +184,8 @@ def main():
 
     prices = get_prices()
     fng = get_fear_greed()
+    markets = get_markets()
+    trending = get_trending()
 
     # latest.json for anyone who wants the data programmatically
     latest = {
@@ -149,6 +193,8 @@ def main():
         "updated_at_wib": now_wib.strftime("%Y-%m-%d %H:%M WIB"),
         "prices": prices,
         "fear_greed": fng,
+        "market": markets,
+        "trending": trending,
         "headlines": headlines,
     }
     with open(os.path.join(ROOT, "latest.json"), "w") as f:
@@ -159,6 +205,8 @@ def main():
     lines.append("# Crypto Market News")
     lines.append("")
     lines.append("Latest crypto market news, prices and sentiment, updated automatically every 6 hours. Headlines link to the original publisher, no full articles are copied here.")
+    lines.append("")
+    lines.append("Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/")
     lines.append("")
     lines.append(f"> Last updated: **{stamp}**")
     lines.append("")
@@ -174,6 +222,26 @@ def main():
     lines.append("")
     if fng:
         lines.append(f"**Fear & Greed Index: {fng['value']} ({fng['label']})**")
+        lines.append("")
+    if markets:
+        total = markets["total_market_cap_usd"]
+        dom = markets["btc_dominance_pct"]
+        lines.append(f"**Total market cap:** ${total:,.0f}" +
+                     (f" · **BTC dominance:** {dom:.1f}%" if dom else ""))
+        lines.append("")
+        lines.append("## Top movers (24h, top 100 coins)")
+        lines.append("")
+        lines.append("| Top gainers | Price | 24h | Top losers | Price | 24h |")
+        lines.append("|---|---|---|---|---|---|")
+        for g, l in zip(markets["gainers"], markets["losers"]):
+            lines.append(f"| {esc(g['name'])} ({g['symbol']}) | {fmt_price(g['usd'])} | {fmt_change(g['change_24h'])} | {esc(l['name'])} ({l['symbol']}) | {fmt_price(l['usd'])} | {fmt_change(l['change_24h'])} |")
+        lines.append("")
+    if trending:
+        lines.append("## Trending now")
+        lines.append("")
+        for t in trending:
+            rank = f" (rank #{t['market_cap_rank']})" if t.get("market_cap_rank") else ""
+            lines.append(f"- {esc(t['name'] or '')} ({esc(t['symbol'] or '')}){rank}")
         lines.append("")
     lines.append("## Latest headlines")
     lines.append("")
@@ -228,7 +296,27 @@ def main():
     if fng:
         d.append("")
         d.append(f"**Fear & Greed Index: {fng['value']} ({fng['label']})**")
-    d.append("")
+    if markets:
+        total = markets["total_market_cap_usd"]
+        dom = markets["btc_dominance_pct"]
+        d.append("")
+        d.append(f"**Total market cap:** ${total:,.0f}" +
+                 (f" · **BTC dominance:** {dom:.1f}%" if dom else ""))
+        d.append("")
+        d.append("## Top movers (24h, top 100 coins)")
+        d.append("")
+        d.append("| Top gainers | Price | 24h | Top losers | Price | 24h |")
+        d.append("|---|---|---|---|---|---|")
+        for g, l in zip(markets["gainers"], markets["losers"]):
+            d.append(f"| {esc(g['name'])} ({g['symbol']}) | {fmt_price(g['usd'])} | {fmt_change(g['change_24h'])} | {esc(l['name'])} ({l['symbol']}) | {fmt_price(l['usd'])} | {fmt_change(l['change_24h'])} |")
+        d.append("")
+    if trending:
+        d.append("## Trending now")
+        d.append("")
+        for t in trending:
+            rank = f" (rank #{t['market_cap_rank']})" if t.get("market_cap_rank") else ""
+            d.append(f"- {esc(t['name'] or '')} ({esc(t['symbol'] or '')}){rank}")
+        d.append("")
     d.append("## Headlines by source")
     d.append("")
     for name in FEEDS:

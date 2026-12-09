@@ -1,90 +1,160 @@
 {
-  "updated_at_utc": "2026-12-09T01:58:34Z",
-  "updated_at_wib": "2026-12-09 08:58 WIB",
+  "updated_at_utc": "2026-12-09T02:31:53Z",
+  "updated_at_wib": "2026-12-09 09:31 WIB",
   "prices": [
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "usd": 47649,
-      "change_24h": 1.7986901868711955
+      "usd": 47285,
+      "change_24h": -0.09056189996478484
     },
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "usd": 1432.72,
-      "change_24h": 0.2407872157671588
+      "usd": 1424.12,
+      "change_24h": -1.2074006460887794
     },
     {
       "name": "Solana",
       "symbol": "SOL",
-      "usd": 59.95,
-      "change_24h": 1.467924079837542
+      "usd": 59.56,
+      "change_24h": -0.10823962231817078
     },
     {
       "name": "BNB",
       "symbol": "BNB",
-      "usd": 447.52,
-      "change_24h": 0.5178868732864017
+      "usd": 444.48,
+      "change_24h": -1.0716240336474452
     },
     {
       "name": "XRP",
       "symbol": "XRP",
-      "usd": 0.790867,
-      "change_24h": 0.8746528697029995
+      "usd": 0.788361,
+      "change_24h": -0.43920936211941636
     },
     {
       "name": "Dogecoin",
       "symbol": "DOGE",
-      "usd": 0.0485885,
-      "change_24h": 1.036099290137791
+      "usd": 0.04836993,
+      "change_24h": -0.4231345314945902
     },
     {
       "name": "Cardano",
       "symbol": "ADA",
-      "usd": 0.127505,
-      "change_24h": -0.23596061074420263
+      "usd": 0.127115,
+      "change_24h": -1.337528420854801
     }
   ],
   "fear_greed": {
     "value": 5,
     "label": "Extreme Fear"
   },
+  "market": {
+    "total_market_cap_usd": 1756934006260,
+    "btc_dominance_pct": 54.18773943249134,
+    "gainers": [
+      {
+        "name": "Ethena",
+        "symbol": "ENA",
+        "usd": 0.106507,
+        "change_24h": 19.5358
+      },
+      {
+        "name": "OKB",
+        "symbol": "OKB",
+        "usd": 81.47,
+        "change_24h": 7.53267
+      },
+      {
+        "name": "Monero",
+        "symbol": "XMR",
+        "usd": 344.27,
+        "change_24h": 6.06574
+      },
+      {
+        "name": "Figure Heloc",
+        "symbol": "FIGR_HELOC",
+        "usd": 1.059,
+        "change_24h": 3.88119
+      },
+      {
+        "name": "Aave",
+        "symbol": "AAVE",
+        "usd": 88.37,
+        "change_24h": 2.92507
+      }
+    ],
+    "losers": [
+      {
+        "name": "Algorand",
+        "symbol": "ALGO",
+        "usd": 0.095006,
+        "change_24h": -14.45283
+      },
+      {
+        "name": "Bitway",
+        "symbol": "BTW",
+        "usd": 1.96,
+        "change_24h": -9.71199
+      },
+      {
+        "name": "Rain",
+        "symbol": "RAIN",
+        "usd": 0.00168765,
+        "change_24h": -6.81366
+      },
+      {
+        "name": "Morpho",
+        "symbol": "MORPHO",
+        "usd": 1.22,
+        "change_24h": -5.91305
+      },
+      {
+        "name": "Injective",
+        "symbol": "INJ",
+        "usd": 5.06,
+        "change_24h": -5.50498
+      }
+    ]
+  },
+  "trending": [
+    {
+      "name": "Ethena",
+      "symbol": "ENA",
+      "market_cap_rank": 50
+    },
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "market_cap_rank": 1
+    },
+    {
+      "name": "ZetaChain",
+      "symbol": "ZETA",
+      "market_cap_rank": 213
+    },
+    {
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "market_cap_rank": 10
+    },
+    {
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "market_cap_rank": 140
+    },
+    {
+      "name": "Pi Network",
+      "symbol": "PI",
+      "market_cap_rank": 86
+    },
+    {
+      "name": "Starknet",
+      "symbol": "STRK",
+      "market_cap_rank": 103
+    }
+  ],
   "headlines": [
-    {
-      "source": "CoinDesk",
-      "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
-      "link": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
-      "desc": "The financial services firm is rolling out blockchain-based digital shares with full shareholder rights, starting with its own employees and future plans to open for all shareholde",
-      "published": "Tue, 08 Dec 2026 23:40:16 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
-      "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-      "desc": "The retailer sold $328.7 million of bitcoin and settled the rest of its holdings through options transactions, ending a $500 million crypto investment.",
-      "published": "Tue, 08 Dec 2026 22:50:56 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
-      "link": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
-      "desc": "Yields have settled near the Fed's rate and restaking has shrunk by more than half since September, but curated vaults now sit behind the earn products at Coinbase, Robinhood and U",
-      "published": "Tue, 08 Dec 2026 18:29:00 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
-      "link": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
-      "desc": "The Department of Labor has finalized a rule extending people's ability to put additional types of assets into their federal retirement accounts.",
-      "published": "Tue, 08 Dec 2026 17:07:13 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
-      "link": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
-      "desc": "The tech giant said AI could break encryption sooner than expected, raising fresh concerns over crypto security.",
-      "published": "Tue, 08 Dec 2026 16:30:22 +0000"
-    },
     {
       "source": "Cointelegraph",
       "title": "Anthropic restricts frontier AI models from code-breaking research",
