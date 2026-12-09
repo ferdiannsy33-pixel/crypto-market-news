@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **10 Dec 2026, 00:15 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **10 Dec 2026, 03:18 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,58 +46,58 @@ _Prices as of 10 Dec 2026, 00:15 WIB._
 
 ## Latest headlines
 
-_Headlines as of 09 Dec 2026, 10:21 WIB._
+_Headlines as of 10 Dec 2026, 03:18 WIB._
 
-- [U.S. derivatives agency aims to shield blockchain developers with pending proposal](https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal) — _CoinDesk_
-  > CFTC Chair Michael Selig touted his agency's recent work in remarks to the Blockchain Association's annual dinner and said it's working to issue a developer framework.
-- [Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business](https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business) — _CoinDesk_
-  > The financial services firm is rolling out blockchain-based digital shares with full shareholder rights, starting with its own employees and future plans to open for all shareholde
-- [GameStop exits its entire bitcoin position at nearly 20% below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price) — _CoinDesk_
-  > The retailer sold $328.7 million of bitcoin and settled the rest of its holdings through options transactions, ending a $500 million crypto investment.
-- [Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027](https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027) — _CoinDesk_
-  > Yields have settled near the Fed's rate and restaking has shrunk by more than half since September, but curated vaults now sit behind the earn products at Coinbase, Robinhood and U
-- [U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides](https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides) — _CoinDesk_
-  > The Department of Labor has finalized a rule extending people's ability to put additional types of assets into their federal retirement accounts.
-- [Anthropic restricts frontier AI models from code-breaking research](https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal mod
-- [GameStop empties Bitcoin holdings less than 18 months after first buy](https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.
-- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [Nexo eyes two crypto exchange deals before year-end as funding tightens](https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.
-- [Tether plans stake in Ethena Labs to widen its DeFi reach](https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.
-- ['Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning](https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash) — _Decrypt_
-  > Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questionin
-- [Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security](https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security) — _Decrypt_
-  > A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdings are a separate problem, th
-- [Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing](https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop) — _Decrypt_
-  > Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editin
-- [The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect](https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect) — _Decrypt_
-  > Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027
-- [Microsoft Wants Governments to Put Legal Limits on AI Development](https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development) — _Decrypt_
-  > Microsoft wants mandatory government testing of the most powerful AI models, restrictions on dangerous capabilities, and banking-style identity checks for cloud customers as concer
-- [Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho](https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618) — _The Block_
-  > Strategy CEO told Mizuho a Bitcoin quantum fix could be agreed in weeks, but migrating exchanges and wallets may take until Q2 2027 at best.
-- [Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo](https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619) — _The Block_
-  > The USDC remains untouched at an Ethereum address that CelaCare claims nobody controls.
-- [Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns](https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607) — _The Block_
-  > The DOL unveiled the rule outlining steps 401(k) plan managers should take when considering incorporating alternative assets.
-- [Anthropic bans use of Claude to develop new ways to break cryptography](https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592) — _The Block_
-  > Anthropic has banned the use of its Claude models to develop new or improved methods to break widely used cryptography.
-- [Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says](https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564) — _The Block_
-  > Anza CEO Brennan Watt said Solana's 2027 deadlines for quantum-resistant upgrades may be conservative.
-- [GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost](https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin) — _Bitcoin Magazine_
-  > Bitcoin Magazine GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost GameStop (GME) sold about 3,858 BTC for $328.7 million and delivered another 864 BTC 
-- [Bitcoin: The Whales Have Arrived](https://bitcoinmagazine.com/videos/bitcoin-the-whales-have-arrived) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Bitcoin: The Whales Have Arrived Did whales really buy the Bitcoin crash? This post Bitcoin: The Whales Have Arrived first appeared on Bitcoin Magazine and 
-- [TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test](https://bitcoinmagazine.com/videos/td-cowens-lance-vitanza-bitcoin-is-better-off-after-quantum-test) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test TD Cowen's Lance Vitanza says the quantum threat to Bitcoin hasn't changed, only the urge
-- [Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy](https://bitcoinmagazine.com/news/architect-of-62-million-crypto) — _Bitcoin Magazine_
-  > Bitcoin Magazine Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy U.S. prosecutors said Tuesday that ringleader Kristijan Krst
-- [Jordi Visser: Bitcoin Isn’t Going to Zero, but Quantum Fear Will Hit Banks](https://bitcoinmagazine.com/news/jordi-visser-bitcoin-isnt-going-to-zero) — _Bitcoin Magazine_
-  > Bitcoin Magazine Jordi Visser: Bitcoin Isn&#8217;t Going to Zero, but Quantum Fear Will Hit Banks Visser-Labs founder Jordi Visser told Bitcoin Magazine TV that the Bitcoin communi
+- [Fed raises interest rates by 25 basis points, expects at least two more hikes next year](https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected) — _CoinDesk_
+  > Bitcoin slipped back below $50,000 and U.S. stocks declined in the minutes following the decision.
+- [Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect](https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect) — _CoinDesk_
+  > Ethereum researchers target wallet upgrades in 2027, while Bitcoin’s timetable remains uncertain. Industry insiders explain what holders and exchanges could face next year.
+- [Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board](https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board) — _CoinDesk_
+  > The network is planning security upgrades in 2027 as blockchain developers race to protect digital assets from emerging threats.
+- [Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth](https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth) — _CoinDesk_
+  > Wall Street's push toward nonstop trading, corporate cash management and AI payments could drive stablecoin use in 2027, executives of Circle, BlackRock, Google Cloud, B2C2 and JPM
+- [How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach](https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach) — _CoinDesk_
+  > Crypto activists on X parodied CEO Matthew Prince's Dec. 3 cryptography warning, sparking concerns the internet company had suffered a security breach.
+- [Fed raises rates by 25 basis points, projects further hikes in 2027](https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.
+- [Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance](https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.
+- [Prediction markets, digital dollar face new curbs in Senate defense bill](https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines.
+- [Wall Street already has the customers crypto wants](https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.
+- [Bitcoin reclaims $50K as markets await Fed rate decision](https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.
+- [Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad](https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad) — _Decrypt_
+  > The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines 
+- [Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps](https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps) — _Decrypt_
+  > Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.
+- [Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K](https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price) — _Decrypt_
+  > The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central
+- [AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter](https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter) — _Decrypt_
+  > AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find cheaper ways to run increasin
+- [Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD](https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud) — _Decrypt_
+  > Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell.
+- [CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance](https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685) — _The Block_
+  > BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.
+- [Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter](https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800) — _The Block_
+  > In a letter released by the Blockchain Association, the signatories said they were committing to protecting the blockchain ecosystem.
+- [SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token](https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681) — _The Block_
+  > On Wednesday, the SEC said it would not recommend charges to the Commission regarding that token, called the Work and Influence token, or WIT.
+- [Binance patches security flaw that let outsiders see users’ trades and positions in real time](https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665) — _The Block_
+  > Binance said no user funds were affected and that it fixed the vulnerability immediately.
+- [OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms](https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669) — _The Block_
+  > Since 2025, the OCC has received 56 de novo charter applications, and has approved 28 of those, while just denying two.
+- [Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027](https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points) — _Bitcoin Magazine_
+  > Bitcoin Magazine Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027 The Federal Reserve raised rates to 4.00% to 4.25% in a 12-0 vote, and 
+- [Why Satoshi’s Coins Should NEVER Be Frozen / David Bailey](https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Why Satoshi’s Coins Should NEVER Be Frozen / David Bailey Should Satoshi's coins be frozen? This post Why Satoshi’s Coins Should NEVER Be Frozen / David Bai
+- [French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use](https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison) — _Bitcoin Magazine_
+  > Bitcoin Magazine French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use A bill filed Tuesday by communist deputy Nicolas Sansu and 25 others would punish trans
+- [Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown](https://bitcoinmagazine.com/videos/bitcoin-will-be-quantum-ready-in-months-says-finney-foundations-conner-brown) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown Finney Foundation Executive Director Conner Brown says Bitcoin is closer to 
+- [Bitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below](https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000) — _Bitcoin Magazine_
+  > Bitcoin Magazine Bitcoin Price Nears $50,000 for the First Time Since Friday&#8217;s Break Below The bitcoin price rose to $49,892 so far on Wednesday, its highest since it broke b
 
 ## Archive
 
