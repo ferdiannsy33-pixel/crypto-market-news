@@ -4,42 +4,42 @@ Latest crypto market news, prices and sentiment, updated automatically every 30 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **09 Dec 2026, 09:59 WIB**
+> Last updated: **09 Dec 2026, 10:07 WIB**
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,088.00 | ▲ +0.48% |
-| Ethereum (ETH) | $1,415.21 | ▼ -1.10% |
-| Solana (SOL) | $59.12 | ▼ -0.10% |
-| BNB (BNB) | $442.21 | ▼ -1.04% |
-| XRP (XRP) | $0.7844 | ▼ -0.09% |
-| Dogecoin (DOGE) | $0.0481 | ▼ -0.11% |
-| Cardano (ADA) | $0.1266 | ▼ -1.03% |
+| Bitcoin (BTC) | $47,033.00 | ▲ +0.96% |
+| Ethereum (ETH) | $1,414.60 | ▼ -0.75% |
+| Solana (SOL) | $59.12 | ▼ -0.12% |
+| BNB (BNB) | $441.94 | ▼ -0.81% |
+| XRP (XRP) | $0.7833 | ▼ -0.23% |
+| Dogecoin (DOGE) | $0.0481 | ▼ -0.00% |
+| Cardano (ADA) | $0.1265 | ▼ -1.02% |
 
 **Fear & Greed Index: 5 (Extreme Fear)**
 
-**Total market cap:** $1,749,932,547,326 · **BTC dominance:** 54.2%
+**Total market cap:** $1,747,591,102,269 · **BTC dominance:** 54.1%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Ethena (ENA) | $0.1073 | ▲ +20.76% | Algorand (ALGO) | $0.0944 | ▼ -16.41% |
-| Monero (XMR) | $345.67 | ▲ +6.92% | Rain (RAIN) | $0.0017 | ▼ -8.64% |
-| OKB (OKB) | $79.92 | ▲ +5.87% | Bitway (BTW) | $2.04 | ▼ -8.08% |
-| Figure Heloc (FIGR_HELOC) | $1.06 | ▲ +3.88% | Morpho (MORPHO) | $1.20 | ▼ -7.19% |
-| Aave (AAVE) | $87.72 | ▲ +2.85% | Internet Computer (ICP) | $1.56 | ▼ -4.46% |
+| Ethena (ENA) | $0.1070 | ▲ +20.41% | Algorand (ALGO) | $0.0935 | ▼ -17.18% |
+| Monero (XMR) | $347.69 | ▲ +7.29% | Bitway (BTW) | $2.04 | ▼ -9.79% |
+| OKB (OKB) | $79.91 | ▲ +5.95% | Rain (RAIN) | $0.0017 | ▼ -8.61% |
+| Figure Heloc (FIGR_HELOC) | $1.06 | ▲ +3.88% | Morpho (MORPHO) | $1.20 | ▼ -6.87% |
+| Aave (AAVE) | $87.85 | ▲ +3.07% | Injective (INJ) | $5.04 | ▼ -4.54% |
 
 ## Trending now
 
-- Ethena (ENA) (rank #49)
+- Ethena (ENA) (rank #51)
 - Bitcoin (BTC) (rank #1)
-- Pudgy Penguins (PENGU) (rank #140)
 - Hyperliquid (HYPE) (rank #10)
+- Pi Network (PI) (rank #88)
 - Starknet (STRK) (rank #103)
-- Ethereum (ETH) (rank #2)
+- Pudgy Penguins (PENGU) (rank #141)
 - Artificial Superintelligence Alliance (FET) (rank #150)
 
 ## Latest headlines
