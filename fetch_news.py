@@ -204,7 +204,7 @@ def main():
     lines = []
     lines.append("# Crypto Market News")
     lines.append("")
-    lines.append("Latest crypto market news, prices and sentiment, updated automatically every 6 hours. Headlines link to the original publisher, no full articles are copied here.")
+    lines.append("Latest crypto market news, prices and sentiment, updated automatically every 30 minutes. Headlines link to the original publisher, no full articles are copied here.")
     lines.append("")
     lines.append("Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/")
     lines.append("")

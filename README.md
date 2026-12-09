@@ -1,46 +1,46 @@
 # Crypto Market News
 
-Latest crypto market news, prices and sentiment, updated automatically every 6 hours. Headlines link to the original publisher, no full articles are copied here.
+Latest crypto market news, prices and sentiment, updated automatically every 30 minutes. Headlines link to the original publisher, no full articles are copied here.
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **09 Dec 2026, 09:36 WIB**
+> Last updated: **09 Dec 2026, 09:59 WIB**
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,119.00 | ▼ -0.50% |
-| Ethereum (ETH) | $1,419.38 | ▼ -1.60% |
-| Solana (SOL) | $59.39 | ▼ -0.41% |
-| BNB (BNB) | $443.12 | ▼ -1.49% |
-| XRP (XRP) | $0.7862 | ▼ -0.74% |
-| Dogecoin (DOGE) | $0.0482 | ▼ -0.74% |
-| Cardano (ADA) | $0.1270 | ▼ -1.52% |
+| Bitcoin (BTC) | $47,088.00 | ▲ +0.48% |
+| Ethereum (ETH) | $1,415.21 | ▼ -1.10% |
+| Solana (SOL) | $59.12 | ▼ -0.10% |
+| BNB (BNB) | $442.21 | ▼ -1.04% |
+| XRP (XRP) | $0.7844 | ▼ -0.09% |
+| Dogecoin (DOGE) | $0.0481 | ▼ -0.11% |
+| Cardano (ADA) | $0.1266 | ▼ -1.03% |
 
 **Fear & Greed Index: 5 (Extreme Fear)**
 
-**Total market cap:** $1,752,703,809,374 · **BTC dominance:** 54.2%
+**Total market cap:** $1,749,932,547,326 · **BTC dominance:** 54.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Ethena (ENA) | $0.1071 | ▲ +19.80% | Algorand (ALGO) | $0.0945 | ▼ -14.94% |
-| OKB (OKB) | $81.36 | ▲ +7.37% | Bitway (BTW) | $2.00 | ▼ -8.50% |
-| Monero (XMR) | $344.09 | ▲ +5.79% | Morpho (MORPHO) | $1.21 | ▼ -6.93% |
-| Figure Heloc (FIGR_HELOC) | $1.06 | ▲ +3.88% | Rain (RAIN) | $0.0017 | ▼ -6.76% |
-| Aave (AAVE) | $88.18 | ▲ +2.65% | LayerZero (ZRO) | $0.6262 | ▼ -5.74% |
+| Ethena (ENA) | $0.1073 | ▲ +20.76% | Algorand (ALGO) | $0.0944 | ▼ -16.41% |
+| Monero (XMR) | $345.67 | ▲ +6.92% | Rain (RAIN) | $0.0017 | ▼ -8.64% |
+| OKB (OKB) | $79.92 | ▲ +5.87% | Bitway (BTW) | $2.04 | ▼ -8.08% |
+| Figure Heloc (FIGR_HELOC) | $1.06 | ▲ +3.88% | Morpho (MORPHO) | $1.20 | ▼ -7.19% |
+| Aave (AAVE) | $87.72 | ▲ +2.85% | Internet Computer (ICP) | $1.56 | ▼ -4.46% |
 
 ## Trending now
 
-- Ethena (ENA) (rank #50)
+- Ethena (ENA) (rank #49)
 - Bitcoin (BTC) (rank #1)
-- ZetaChain (ZETA) (rank #213)
-- Hyperliquid (HYPE) (rank #10)
 - Pudgy Penguins (PENGU) (rank #140)
-- Pi Network (PI) (rank #86)
+- Hyperliquid (HYPE) (rank #10)
 - Starknet (STRK) (rank #103)
+- Ethereum (ETH) (rank #2)
+- Artificial Superintelligence Alliance (FET) (rank #150)
 
 ## Latest headlines
 
