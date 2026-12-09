@@ -33,7 +33,7 @@ const URL = "https://raw.githubusercontent.com/Ferdiannsy33-pixel/crypto-market-
 const fmt = n => n == null ? "-" : (n >= 1 ? "$" + n.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}) : "$" + n.toFixed(4));
 const chg = c => c == null ? "-" : `<span class="${c >= 0 ? "up" : "down"}">${c >= 0 ? "▲" : "▼"} ${c.toFixed(2)}%</span>`;
 fetch(URL).then(r => r.json()).then(d => {
-  document.getElementById("updated").textContent = "Last updated: " + d.updated_at_wib + " · auto-refreshes every 6 hours";
+  document.getElementById("updated").textContent = "Last updated: " + d.updated_at_wib + " · auto-refreshes every 30 minutes";
   let h = "";
   if (d.prices && d.prices.length) {
     h += "<h2>Market snapshot</h2><table><tr><th>Coin</th><th>Price</th><th>24h</th></tr>";
