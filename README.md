@@ -1,48 +1,52 @@
 # Crypto Market News
 
-Latest crypto market news, prices and sentiment, updated automatically every 30 minutes. Headlines link to the original publisher, no full articles are copied here.
+Latest crypto market news, prices and sentiment. Headlines link to the original publisher, no full articles are copied here.
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **09 Dec 2026, 10:07 WIB**
+> Last updated: **09 Dec 2026, 10:14 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,033.00 | ▲ +0.96% |
-| Ethereum (ETH) | $1,414.60 | ▼ -0.75% |
-| Solana (SOL) | $59.12 | ▼ -0.12% |
-| BNB (BNB) | $441.94 | ▼ -0.81% |
-| XRP (XRP) | $0.7833 | ▼ -0.23% |
-| Dogecoin (DOGE) | $0.0481 | ▼ -0.00% |
-| Cardano (ADA) | $0.1265 | ▼ -1.02% |
+| Bitcoin (BTC) | $47,012.00 | ▲ +0.70% |
+| Ethereum (ETH) | $1,413.82 | ▼ -1.03% |
+| Solana (SOL) | $59.13 | ▼ -0.35% |
+| BNB (BNB) | $442.01 | ▼ -0.97% |
+| XRP (XRP) | $0.7843 | ▼ -0.32% |
+| Dogecoin (DOGE) | $0.0481 | ▼ -0.27% |
+| Cardano (ADA) | $0.1266 | ▼ -1.29% |
+
+_Prices as of 09 Dec 2026, 10:14 WIB._
 
 **Fear & Greed Index: 5 (Extreme Fear)**
 
-**Total market cap:** $1,747,591,102,269 · **BTC dominance:** 54.1%
+**Total market cap:** $1,747,188,857,596 · **BTC dominance:** 54.1%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Ethena (ENA) | $0.1070 | ▲ +20.41% | Algorand (ALGO) | $0.0935 | ▼ -17.18% |
-| Monero (XMR) | $347.69 | ▲ +7.29% | Bitway (BTW) | $2.04 | ▼ -9.79% |
-| OKB (OKB) | $79.91 | ▲ +5.95% | Rain (RAIN) | $0.0017 | ▼ -8.61% |
-| Figure Heloc (FIGR_HELOC) | $1.06 | ▲ +3.88% | Morpho (MORPHO) | $1.20 | ▼ -6.87% |
-| Aave (AAVE) | $87.85 | ▲ +3.07% | Injective (INJ) | $5.04 | ▼ -4.54% |
+| Ethena (ENA) | $0.1072 | ▲ +20.38% | Algorand (ALGO) | $0.0927 | ▼ -17.01% |
+| Monero (XMR) | $347.81 | ▲ +7.29% | Bitway (BTW) | $2.02 | ▼ -9.18% |
+| OKB (OKB) | $79.84 | ▲ +5.79% | Rain (RAIN) | $0.0017 | ▼ -8.67% |
+| Figure Heloc (FIGR_HELOC) | $1.06 | ▲ +3.87% | Morpho (MORPHO) | $1.20 | ▼ -6.81% |
+| Aave (AAVE) | $87.82 | ▲ +2.77% | Internet Computer (ICP) | $1.55 | ▼ -4.85% |
 
 ## Trending now
 
-- Ethena (ENA) (rank #51)
+- Ethena (ENA) (rank #50)
 - Bitcoin (BTC) (rank #1)
+- Starknet (STRK) (rank #105)
 - Hyperliquid (HYPE) (rank #10)
-- Pi Network (PI) (rank #88)
-- Starknet (STRK) (rank #103)
-- Pudgy Penguins (PENGU) (rank #141)
-- Artificial Superintelligence Alliance (FET) (rank #150)
+- Pudgy Penguins (PENGU) (rank #140)
+- Virtuals Protocol (VIRTUAL) (rank #156)
+- Pi Network (PI) (rank #87)
 
 ## Latest headlines
+
+_Headlines as of 09 Dec 2026, 10:14 WIB._
 
 - [U.S. derivatives agency aims to shield blockchain developers with pending proposal](https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal) — _CoinDesk_
   > CFTC Chair Michael Selig touted his agency's recent work in remarks to the Blockchain Association's annual dinner and said it's working to issue a developer framework.

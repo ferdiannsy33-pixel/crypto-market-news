@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """Fetch latest crypto market news + prices and rebuild README, digest and JSON.
 
+Modes:
+  --mode all    : fetch everything (default)
+  --mode prices : fetch prices, market, trending, fear/greed only;
+                  headlines are reused from the previous latest.json
+  --mode news   : fetch headlines only; market data reused from latest.json
+
 Sources are free and need no API key:
 - RSS: CoinDesk, Cointelegraph, Decrypt, The Block, Bitcoin Magazine
 - Prices: CoinGecko public API (no key)
@@ -9,6 +15,7 @@ Sources are free and need no API key:
 Only headlines + short descriptions + links are stored. Full articles
 stay on the original publisher's site.
 """
+import argparse
 import json
 import os
 import re
@@ -78,6 +85,18 @@ def parse_feed(name, url):
             break
     print(f"[ok] {name}: {len(items)} headlines")
     return items
+
+
+def fetch_headlines():
+    headlines = []
+    seen = set()
+    for name, url in FEEDS.items():
+        for h in parse_feed(name, url):
+            if h["link"] in seen:
+                continue
+            seen.add(h["link"])
+            headlines.append(h)
+    return headlines
 
 
 def get_prices():
@@ -164,51 +183,30 @@ def fmt_change(c):
 
 
 def esc(s):
-    return s.replace("|", "/").replace("\n", " ")
+    return (s or "").replace("|", "/").replace("\n", " ")
 
 
-def main():
-    now_utc = datetime.now(timezone.utc)
-    now_wib = now_utc.astimezone(WIB)
-    stamp = now_wib.strftime("%d %b %Y, %H:%M WIB")
-    today = now_wib.strftime("%Y-%m-%d")
+def load_existing():
+    path = os.path.join(ROOT, "latest.json")
+    if os.path.exists(path):
+        try:
+            with open(path) as f:
+                return json.load(f)
+        except Exception:
+            return {}
+    return {}
 
-    headlines = []
-    seen = set()
-    for name, url in FEEDS.items():
-        for h in parse_feed(name, url):
-            if h["link"] in seen:
-                continue
-            seen.add(h["link"])
-            headlines.append(h)
 
-    prices = get_prices()
-    fng = get_fear_greed()
-    markets = get_markets()
-    trending = get_trending()
-
-    # latest.json for anyone who wants the data programmatically
-    latest = {
-        "updated_at_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "updated_at_wib": now_wib.strftime("%Y-%m-%d %H:%M WIB"),
-        "prices": prices,
-        "fear_greed": fng,
-        "market": markets,
-        "trending": trending,
-        "headlines": headlines,
-    }
-    with open(os.path.join(ROOT, "latest.json"), "w") as f:
-        json.dump(latest, f, indent=2, ensure_ascii=False)
-
-    # README
+def build_readme(now_wib, prices, fng, markets, trending, headlines,
+                 prices_stamp, news_stamp):
     lines = []
     lines.append("# Crypto Market News")
     lines.append("")
-    lines.append("Latest crypto market news, prices and sentiment, updated automatically every 30 minutes. Headlines link to the original publisher, no full articles are copied here.")
+    lines.append("Latest crypto market news, prices and sentiment. Headlines link to the original publisher, no full articles are copied here.")
     lines.append("")
     lines.append("Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/")
     lines.append("")
-    lines.append(f"> Last updated: **{stamp}**")
+    lines.append(f"> Last updated: **{now_wib.strftime('%d %b %Y, %H:%M WIB')}** · prices refresh every 30 minutes, headlines every 3 hours")
     lines.append("")
     lines.append("## Market snapshot")
     lines.append("")
@@ -220,6 +218,9 @@ def main():
     else:
         lines.append("_Price feed unavailable on this run._")
     lines.append("")
+    if prices_stamp:
+        lines.append(f"_Prices as of {prices_stamp}._")
+        lines.append("")
     if fng:
         lines.append(f"**Fear & Greed Index: {fng['value']} ({fng['label']})**")
         lines.append("")
@@ -241,10 +242,13 @@ def main():
         lines.append("")
         for t in trending:
             rank = f" (rank #{t['market_cap_rank']})" if t.get("market_cap_rank") else ""
-            lines.append(f"- {esc(t['name'] or '')} ({esc(t['symbol'] or '')}){rank}")
+            lines.append(f"- {esc(t['name'])} ({esc(t['symbol'])}){rank}")
         lines.append("")
     lines.append("## Latest headlines")
     lines.append("")
+    if news_stamp:
+        lines.append(f"_Headlines as of {news_stamp}._")
+        lines.append("")
     if headlines:
         for h in headlines:
             lines.append(f"- [{esc(h['title'])}]({h['link']}) — _{h['source']}_")
@@ -255,7 +259,7 @@ def main():
     lines.append("")
     lines.append("## Archive")
     lines.append("")
-    lines.append(f"- [Today's full digest](digests/{today}.md)")
+    lines.append(f"- [Today's full digest](digests/{now_wib.strftime('%Y-%m-%d')}.md)")
     lines.append("- Older digests live in [`digests/`](digests/)")
     lines.append("")
     lines.append("## Use the data")
@@ -276,15 +280,14 @@ def main():
     lines.append("")
     lines.append("Not financial advice. Prices and headlines are fetched from public sources and can be delayed or wrong, always check the original source before acting on anything.")
     lines.append("")
-    with open(os.path.join(ROOT, "README.md"), "w") as f:
-        f.write("\n".join(lines))
+    return lines
 
-    # daily digest
-    os.makedirs(os.path.join(ROOT, "digests"), exist_ok=True)
+
+def build_digest(now_wib, prices, fng, markets, trending, headlines):
     d = []
     d.append(f"# Crypto Market Digest — {now_wib.strftime('%d %B %Y')}")
     d.append("")
-    d.append(f"Updated {stamp}.")
+    d.append(f"Updated {now_wib.strftime('%d %b %Y, %H:%M WIB')}.")
     d.append("")
     d.append("## Prices")
     d.append("")
@@ -315,7 +318,7 @@ def main():
         d.append("")
         for t in trending:
             rank = f" (rank #{t['market_cap_rank']})" if t.get("market_cap_rank") else ""
-            d.append(f"- {esc(t['name'] or '')} ({esc(t['symbol'] or '')}){rank}")
+            d.append(f"- {esc(t['name'])} ({esc(t['symbol'])}){rank}")
         d.append("")
     d.append("## Headlines by source")
     d.append("")
@@ -330,10 +333,80 @@ def main():
             if h["desc"]:
                 d.append(f"  > {esc(h['desc'])}")
         d.append("")
-    with open(os.path.join(ROOT, "digests", f"{today}.md"), "w") as f:
-        f.write("\n".join(d))
+    return d
 
-    print(f"done: {len(headlines)} headlines, {len(prices)} prices, fng={fng}")
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--mode", choices=["all", "prices", "news"], default="all")
+    args = ap.parse_args()
+
+    now_utc = datetime.now(timezone.utc)
+    now_wib = now_utc.astimezone(WIB)
+    stamp = now_wib.strftime("%d %b %Y, %H:%M WIB")
+    today = now_wib.strftime("%Y-%m-%d")
+
+    existing = load_existing()
+    do_prices = args.mode in ("all", "prices")
+    do_news = args.mode in ("all", "news")
+
+    if do_prices:
+        prices = get_prices()
+        fng = get_fear_greed()
+        markets = get_markets()
+        trending = get_trending()
+        prices_stamp = stamp
+        if not prices:
+            prices = existing.get("prices", [])
+        if fng is None:
+            fng = existing.get("fear_greed")
+        if markets is None:
+            markets = existing.get("market")
+        if not trending:
+            trending = existing.get("trending", [])
+    else:
+        prices = existing.get("prices", [])
+        fng = existing.get("fear_greed")
+        markets = existing.get("market")
+        trending = existing.get("trending", [])
+        prices_stamp = existing.get("prices_updated_at_wib")
+
+    if do_news:
+        headlines = fetch_headlines()
+        if not headlines:
+            headlines = existing.get("headlines", [])
+        news_stamp = stamp
+    else:
+        headlines = existing.get("headlines", [])
+        news_stamp = existing.get("news_updated_at_wib")
+
+    latest = {
+        "updated_at_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "updated_at_wib": now_wib.strftime("%Y-%m-%d %H:%M WIB"),
+        "prices_updated_at_wib": prices_stamp,
+        "news_updated_at_wib": news_stamp,
+        "prices": prices,
+        "fear_greed": fng,
+        "market": markets,
+        "trending": trending,
+        "headlines": headlines,
+    }
+    with open(os.path.join(ROOT, "latest.json"), "w") as f:
+        json.dump(latest, f, indent=2, ensure_ascii=False)
+
+    with open(os.path.join(ROOT, "README.md"), "w") as f:
+        f.write("\n".join(build_readme(now_wib, prices, fng, markets,
+                                       trending, headlines,
+                                       prices_stamp, news_stamp)))
+
+    if do_news:
+        os.makedirs(os.path.join(ROOT, "digests"), exist_ok=True)
+        with open(os.path.join(ROOT, "digests", f"{today}.md"), "w") as f:
+            f.write("\n".join(build_digest(now_wib, prices, fng, markets,
+                                           trending, headlines)))
+
+    print(f"done mode={args.mode}: {len(headlines)} headlines, "
+          f"{len(prices)} prices, fng={fng}")
 
 
 if __name__ == "__main__":
