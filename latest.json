@@ -1,50 +1,50 @@
 {
-  "updated_at_utc": "2026-12-09T03:14:12Z",
-  "updated_at_wib": "2026-12-09 10:14 WIB",
-  "prices_updated_at_wib": "09 Dec 2026, 10:14 WIB",
+  "updated_at_utc": "2026-12-09T03:20:35Z",
+  "updated_at_wib": "2026-12-09 10:20 WIB",
+  "prices_updated_at_wib": "09 Dec 2026, 10:20 WIB",
   "news_updated_at_wib": "09 Dec 2026, 10:14 WIB",
   "prices": [
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "usd": 47012,
-      "change_24h": 0.7037420394161357
+      "usd": 47093,
+      "change_24h": 0.6516876420418484
     },
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "usd": 1413.82,
-      "change_24h": -1.0342521798337798
+      "usd": 1416.69,
+      "change_24h": -1.0799089182334163
     },
     {
       "name": "Solana",
       "symbol": "SOL",
-      "usd": 59.13,
-      "change_24h": -0.348306624650187
+      "usd": 59.14,
+      "change_24h": -0.44188483443373777
     },
     {
       "name": "BNB",
       "symbol": "BNB",
-      "usd": 442.01,
-      "change_24h": -0.9680205617089096
+      "usd": 442.46,
+      "change_24h": -1.115441037124826
     },
     {
       "name": "XRP",
       "symbol": "XRP",
-      "usd": 0.784332,
-      "change_24h": -0.31643931592819075
+      "usd": 0.784628,
+      "change_24h": -0.22644992108913795
     },
     {
       "name": "Dogecoin",
       "symbol": "DOGE",
-      "usd": 0.0480735,
-      "change_24h": -0.2683445098037702
+      "usd": 0.04812069,
+      "change_24h": 0.004606165533228114
     },
     {
       "name": "Cardano",
       "symbol": "ADA",
-      "usd": 0.126562,
-      "change_24h": -1.2879172146864257
+      "usd": 0.126679,
+      "change_24h": -1.096261409383147
     }
   ],
   "fear_greed": {
@@ -52,70 +52,70 @@
     "label": "Extreme Fear"
   },
   "market": {
-    "total_market_cap_usd": 1747188857596,
-    "btc_dominance_pct": 54.11353741311569,
+    "total_market_cap_usd": 1750172451597,
+    "btc_dominance_pct": 54.15018702135447,
     "gainers": [
       {
         "name": "Ethena",
         "symbol": "ENA",
-        "usd": 0.107209,
-        "change_24h": 20.37538
+        "usd": 0.106896,
+        "change_24h": 20.00695
       },
       {
         "name": "Monero",
         "symbol": "XMR",
-        "usd": 347.81,
-        "change_24h": 7.2897
+        "usd": 347.63,
+        "change_24h": 7.17149
       },
       {
         "name": "OKB",
         "symbol": "OKB",
-        "usd": 79.84,
-        "change_24h": 5.78755
+        "usd": 80.53,
+        "change_24h": 6.49513
       },
       {
         "name": "Figure Heloc",
         "symbol": "FIGR_HELOC",
         "usd": 1.059,
-        "change_24h": 3.87014
+        "change_24h": 3.87223
       },
       {
         "name": "Aave",
         "symbol": "AAVE",
-        "usd": 87.82,
-        "change_24h": 2.76716
+        "usd": 87.84,
+        "change_24h": 2.60776
       }
     ],
     "losers": [
       {
         "name": "Algorand",
         "symbol": "ALGO",
-        "usd": 0.092747,
-        "change_24h": -17.0137
-      },
-      {
-        "name": "Bitway",
-        "symbol": "BTW",
-        "usd": 2.02,
-        "change_24h": -9.1803
+        "usd": 0.092893,
+        "change_24h": -17.01622
       },
       {
         "name": "Rain",
         "symbol": "RAIN",
-        "usd": 0.00167938,
-        "change_24h": -8.66846
+        "usd": 0.00168016,
+        "change_24h": -8.61203
+      },
+      {
+        "name": "Bitway",
+        "symbol": "BTW",
+        "usd": 2.06,
+        "change_24h": -8.59062
       },
       {
         "name": "Morpho",
         "symbol": "MORPHO",
         "usd": 1.2,
-        "change_24h": -6.80975
+        "change_24h": -7.22154
       },
       {
         "name": "Internet Computer",
         "symbol": "ICP",
         "usd": 1.55,
-        "change_24h": -4.85042
+        "change_24h": -5.28369
       }
     ]
   },

@@ -4,35 +4,35 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **09 Dec 2026, 10:14 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **09 Dec 2026, 10:20 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,012.00 | ▲ +0.70% |
-| Ethereum (ETH) | $1,413.82 | ▼ -1.03% |
-| Solana (SOL) | $59.13 | ▼ -0.35% |
-| BNB (BNB) | $442.01 | ▼ -0.97% |
-| XRP (XRP) | $0.7843 | ▼ -0.32% |
-| Dogecoin (DOGE) | $0.0481 | ▼ -0.27% |
-| Cardano (ADA) | $0.1266 | ▼ -1.29% |
+| Bitcoin (BTC) | $47,093.00 | ▲ +0.65% |
+| Ethereum (ETH) | $1,416.69 | ▼ -1.08% |
+| Solana (SOL) | $59.14 | ▼ -0.44% |
+| BNB (BNB) | $442.46 | ▼ -1.12% |
+| XRP (XRP) | $0.7846 | ▼ -0.23% |
+| Dogecoin (DOGE) | $0.0481 | ▲ +0.00% |
+| Cardano (ADA) | $0.1267 | ▼ -1.10% |
 
-_Prices as of 09 Dec 2026, 10:14 WIB._
+_Prices as of 09 Dec 2026, 10:20 WIB._
 
 **Fear & Greed Index: 5 (Extreme Fear)**
 
-**Total market cap:** $1,747,188,857,596 · **BTC dominance:** 54.1%
+**Total market cap:** $1,750,172,451,597 · **BTC dominance:** 54.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Ethena (ENA) | $0.1072 | ▲ +20.38% | Algorand (ALGO) | $0.0927 | ▼ -17.01% |
-| Monero (XMR) | $347.81 | ▲ +7.29% | Bitway (BTW) | $2.02 | ▼ -9.18% |
-| OKB (OKB) | $79.84 | ▲ +5.79% | Rain (RAIN) | $0.0017 | ▼ -8.67% |
-| Figure Heloc (FIGR_HELOC) | $1.06 | ▲ +3.87% | Morpho (MORPHO) | $1.20 | ▼ -6.81% |
-| Aave (AAVE) | $87.82 | ▲ +2.77% | Internet Computer (ICP) | $1.55 | ▼ -4.85% |
+| Ethena (ENA) | $0.1069 | ▲ +20.01% | Algorand (ALGO) | $0.0929 | ▼ -17.02% |
+| Monero (XMR) | $347.63 | ▲ +7.17% | Rain (RAIN) | $0.0017 | ▼ -8.61% |
+| OKB (OKB) | $80.53 | ▲ +6.50% | Bitway (BTW) | $2.06 | ▼ -8.59% |
+| Figure Heloc (FIGR_HELOC) | $1.06 | ▲ +3.87% | Morpho (MORPHO) | $1.20 | ▼ -7.22% |
+| Aave (AAVE) | $87.84 | ▲ +2.61% | Internet Computer (ICP) | $1.55 | ▼ -5.28% |
 
 ## Trending now
 
