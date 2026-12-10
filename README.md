@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **10 Dec 2026, 03:18 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **10 Dec 2026, 14:05 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $50,901.00 | ▲ +9.67% |
-| Ethereum (ETH) | $1,510.97 | ▲ +7.07% |
-| Solana (SOL) | $62.10 | ▲ +4.96% |
-| BNB (BNB) | $462.12 | ▲ +5.14% |
-| XRP (XRP) | $0.8124 | ▲ +3.26% |
-| Dogecoin (DOGE) | $0.0496 | ▲ +3.02% |
-| Cardano (ADA) | $0.1308 | ▲ +1.94% |
+| Bitcoin (BTC) | $48,782.00 | ▲ +2.38% |
+| Ethereum (ETH) | $1,487.67 | ▲ +4.89% |
+| Solana (SOL) | $60.92 | ▲ +2.29% |
+| BNB (BNB) | $451.78 | ▲ +1.29% |
+| XRP (XRP) | $0.8170 | ▲ +3.94% |
+| Dogecoin (DOGE) | $0.0490 | ▲ +1.67% |
+| Cardano (ADA) | $0.1309 | ▲ +2.72% |
 
-_Prices as of 10 Dec 2026, 00:15 WIB._
+_Prices as of 10 Dec 2026, 14:05 WIB._
 
 **Fear & Greed Index: 5 (Extreme Fear)**
 
-**Total market cap:** $1,849,780,293,677 · **BTC dominance:** 55.4%
+**Total market cap:** $1,802,507,999,568 · **BTC dominance:** 54.5%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Ethena (ENA) | $0.1030 | ▲ +11.35% | MemeCore (M) | $0.5614 | ▼ -11.36% |
-| NEXO (NEXO) | $0.5576 | ▲ +11.11% | Algorand (ALGO) | $0.0963 | ▼ -5.92% |
-| Bitcoin (BTC) | $50,901.00 | ▲ +9.79% | Rain (RAIN) | $0.0017 | ▼ -5.64% |
-| Hyperliquid (HYPE) | $63.64 | ▲ +9.58% | XDC Network (XDC) | $0.0243 | ▼ -4.44% |
-| WhiteBIT Coin (WBT) | $52.18 | ▲ +8.48% | Kaspa (KAS) | $0.0260 | ▼ -3.75% |
+| Bitway (BTW) | $2.41 | ▲ +23.90% | MemeCore (M) | $0.5468 | ▼ -11.70% |
+| Venice Token (VVV) | $25.39 | ▲ +12.46% | Ethena (ENA) | $0.1005 | ▼ -4.39% |
+| Lighter (LIT) | $2.00 | ▲ +12.06% | Beldex (BDX) | $0.0683 | ▼ -3.39% |
+| LayerZero (ZRO) | $0.7167 | ▲ +10.69% | JUST (JST) | $0.1429 | ▼ -2.59% |
+| Aave (AAVE) | $94.65 | ▲ +7.65% | Pepe (PEPE) | $0.0000 | ▼ -2.22% |
 
 ## Trending now
 
 - Bitcoin (BTC) (rank #1)
-- Saturn (STRN) (rank #723)
-- Pudgy Penguins (PENGU) (rank #140)
+- Pudgy Penguins (PENGU) (rank #136)
+- Saturn (STRN) (rank #715)
 - IoTeX (IOTX) (rank #423)
-- Starknet (STRK) (rank #106)
-- Ethena (ENA) (rank #52)
-- Solana (SOL) (rank #7)
+- Lighter (LIT) (rank #94)
+- OpenEden (EDEN) (rank #350)
+- Starknet (STRK) (rank #110)
 
 ## Latest headlines
 
