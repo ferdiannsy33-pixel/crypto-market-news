@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-10T07:05:18Z",
-  "updated_at_wib": "2026-12-10 14:05 WIB",
+  "updated_at_utc": "2026-12-10T09:17:01Z",
+  "updated_at_wib": "2026-12-10 16:17 WIB",
   "prices_updated_at_wib": "10 Dec 2026, 14:05 WIB",
-  "news_updated_at_wib": "10 Dec 2026, 03:18 WIB",
+  "news_updated_at_wib": "10 Dec 2026, 16:17 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,73 +159,87 @@
   "headlines": [
     {
       "source": "CoinDesk",
-      "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
-      "link": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
-      "desc": "Bitcoin slipped back below $50,000 and U.S. stocks declined in the minutes following the decision.",
-      "published": "Wed, 09 Dec 2026 18:59:39 +0000"
+      "title": "EU announces digital Euro deal, laying groundwork for future offline payments",
+      "link": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments",
+      "desc": "European Union lawmakers struck a political agreement to build a state-backed digital wallet that works without an internet connection, while enacting new rules to keep physical ca",
+      "published": "Thu, 10 Dec 2026 06:15:57 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
-      "link": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
-      "desc": "Ethereum researchers target wallet upgrades in 2027, while Bitcoin’s timetable remains uncertain. Industry insiders explain what holders and exchanges could face next year.",
-      "published": "Wed, 09 Dec 2026 18:35:33 +0000"
+      "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
+      "link": "https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000",
+      "desc": "The pocket-sized Bitcube costs $137 and would generate just $6 a year in mining revenue, unless its owner gets lucky enough to mine an entire bitcoin block.",
+      "published": "Thu, 10 Dec 2026 06:03:54 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
-      "link": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board",
-      "desc": "The network is planning security upgrades in 2027 as blockchain developers race to protect digital assets from emerging threats.",
-      "published": "Wed, 09 Dec 2026 17:23:14 +0000"
+      "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
+      "link": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork",
+      "desc": "Sen. Cynthia Lummis introduced a bill on Wednesday that would force single-asset crypto ETFs to hold forked coins for 180 days. BlackRock's IBIT, the largest bitcoin ETF at roughly",
+      "published": "Thu, 10 Dec 2026 05:55:04 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
-      "link": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
-      "desc": "Wall Street's push toward nonstop trading, corporate cash management and AI payments could drive stablecoin use in 2027, executives of Circle, BlackRock, Google Cloud, B2C2 and JPM",
-      "published": "Wed, 09 Dec 2026 17:14:15 +0000"
+      "title": "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
+      "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
+      "desc": "Bitcoin slips under $49,000 and Nasdaq futures fall 1% ahead of U.S. CPI data, as experts weigh whether cooler inflation could soften the Fed's hawkish stance.",
+      "published": "Thu, 10 Dec 2026 04:48:57 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach",
-      "link": "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
-      "desc": "Crypto activists on X parodied CEO Matthew Prince's Dec. 3 cryptography warning, sparking concerns the internet company had suffered a security breach.",
-      "published": "Wed, 09 Dec 2026 17:09:04 +0000"
+      "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
+      "link": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
+      "desc": "After spending most of Wednesday above $50,000, bitcoin dropped more than 2% to $48,900.",
+      "published": "Thu, 10 Dec 2026 02:23:51 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-      "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
-      "published": "Wed, 09 Dec 2026 19:05:45 +0000"
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published": "Thu, 10 Dec 2026 06:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
-      "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
-      "published": "Wed, 09 Dec 2026 18:50:41 +0000"
+      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
+      "published": "Thu, 10 Dec 2026 03:03:46 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
-      "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines.",
-      "published": "Wed, 09 Dec 2026 18:21:30 +0000"
+      "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+      "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.",
+      "published": "Thu, 10 Dec 2026 01:03:24 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Wall Street already has the customers crypto wants",
-      "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.",
-      "published": "Wed, 09 Dec 2026 17:21:03 +0000"
+      "title": "Broadridge pilots stock tokenization for employee shareholders",
+      "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.",
+      "published": "Wed, 09 Dec 2026 23:10:25 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-      "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
-      "published": "Wed, 09 Dec 2026 16:27:50 +0000"
+      "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+      "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.",
+      "published": "Wed, 09 Dec 2026 22:23:37 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+      "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+      "desc": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary p",
+      "published": "Wed, 09 Dec 2026 21:36:02 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+      "desc": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the ne",
+      "published": "Wed, 09 Dec 2026 20:46:04 +0000"
     },
     {
       "source": "Decrypt",
@@ -249,18 +263,32 @@
       "published": "Wed, 09 Dec 2026 19:10:07 +0000"
     },
     {
-      "source": "Decrypt",
-      "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-      "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
-      "desc": "AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find cheaper ways to run increasin",
-      "published": "Wed, 09 Dec 2026 18:15:03 +0000"
+      "source": "The Block",
+      "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
+      "desc": "In today's newsletter, CryptoQuant says Bitcoin's quantum-resistant upgrade could take all of 2027 or longer; 83 crypto firms join forces on post-quantum security; and more.",
+      "published": "Thu, 10 Dec 2026 05:20:00 +0000"
     },
     {
-      "source": "Decrypt",
-      "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-      "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-      "desc": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell.",
-      "published": "Wed, 09 Dec 2026 17:19:04 +0000"
+      "source": "The Block",
+      "title": "SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets",
+      "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+      "desc": "SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.",
+      "published": "Thu, 10 Dec 2026 03:17:20 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+      "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+      "desc": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs",
+      "published": "Wed, 09 Dec 2026 22:20:42 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+      "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+      "desc": "The price of bitcoin slipped below $50,000 following the Fed's unanimous decision to raise rates by 25 basis points.",
+      "published": "Wed, 09 Dec 2026 20:23:39 +0000"
     },
     {
       "source": "The Block",
@@ -270,67 +298,39 @@
       "published": "Wed, 09 Dec 2026 19:41:09 +0000"
     },
     {
-      "source": "The Block",
-      "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
-      "link": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
-      "desc": "In a letter released by the Blockchain Association, the signatories said they were committing to protecting the blockchain ecosystem.",
-      "published": "Wed, 09 Dec 2026 19:27:10 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token",
-      "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
-      "desc": "On Wednesday, the SEC said it would not recommend charges to the Commission regarding that token, called the Work and Influence token, or WIT.",
-      "published": "Wed, 09 Dec 2026 18:43:49 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Binance patches security flaw that let outsiders see users’ trades and positions in real time",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
-      "desc": "Binance said no user funds were affected and that it fixed the vulnerability immediately.",
-      "published": "Wed, 09 Dec 2026 17:53:01 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms",
-      "link": "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669",
-      "desc": "Since 2025, the OCC has received 56 de novo charter applications, and has approved 28 of those, while just denying two.",
-      "published": "Wed, 09 Dec 2026 17:46:55 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
+      "link": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
+      "desc": "Bitcoin Magazine Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days Senator Cynthia Lummis introduced a bill that would require single-",
+      "published": "Thu, 10 Dec 2026 00:45:00 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027",
-      "link": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points",
-      "desc": "Bitcoin Magazine Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027 The Federal Reserve raised rates to 4.00% to 4.25% in a 12-0 vote, and ",
-      "published": "Wed, 09 Dec 2026 19:36:01 +0000"
+      "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
+      "link": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
+      "desc": "&#9654;Bitcoin Magazine Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? Has Bitcoin bottomed? This post Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? first appe",
+      "published": "Wed, 09 Dec 2026 23:48:43 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Why Satoshi’s Coins Should NEVER Be Frozen | David Bailey",
-      "link": "https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey",
-      "desc": "&#9654;Bitcoin Magazine Why Satoshi’s Coins Should NEVER Be Frozen | David Bailey Should Satoshi's coins be frozen? This post Why Satoshi’s Coins Should NEVER Be Frozen | David Bai",
-      "published": "Wed, 09 Dec 2026 19:05:29 +0000"
+      "title": "Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’",
+      "link": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove",
+      "desc": "Bitcoin Magazine Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’ Strike founder and CEO Jack Mallers said the quantum scare is “largely overblown” and prais",
+      "published": "Wed, 09 Dec 2026 23:45:00 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use",
-      "link": "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison",
-      "desc": "Bitcoin Magazine French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use A bill filed Tuesday by communist deputy Nicolas Sansu and 25 others would punish trans",
-      "published": "Wed, 09 Dec 2026 18:30:45 +0000"
+      "title": "Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages",
+      "link": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
+      "desc": "&#9654;Bitcoin Magazine Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages Last week Cloudflare CEO Matthew Prince posted \"Yes, we were briefed on something. T",
+      "published": "Wed, 09 Dec 2026 21:55:13 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown",
-      "link": "https://bitcoinmagazine.com/videos/bitcoin-will-be-quantum-ready-in-months-says-finney-foundations-conner-brown",
-      "desc": "&#9654;Bitcoin Magazine Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown Finney Foundation Executive Director Conner Brown says Bitcoin is closer to ",
-      "published": "Wed, 09 Dec 2026 15:00:34 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Bitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000",
-      "desc": "Bitcoin Magazine Bitcoin Price Nears $50,000 for the First Time Since Friday&#8217;s Break Below The bitcoin price rose to $49,892 so far on Wednesday, its highest since it broke b",
-      "published": "Wed, 09 Dec 2026 14:19:31 +0000"
+      "title": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
+      "link": "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto",
+      "desc": "Bitcoin Magazine Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security The Blockchain Association released a joint letter signed by 83 o",
+      "published": "Wed, 09 Dec 2026 21:27:17 +0000"
     }
   ]
 }

@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **10 Dec 2026, 14:05 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **10 Dec 2026, 16:17 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,58 +46,58 @@ _Prices as of 10 Dec 2026, 14:05 WIB._
 
 ## Latest headlines
 
-_Headlines as of 10 Dec 2026, 03:18 WIB._
+_Headlines as of 10 Dec 2026, 16:17 WIB._
 
-- [Fed raises interest rates by 25 basis points, expects at least two more hikes next year](https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected) — _CoinDesk_
-  > Bitcoin slipped back below $50,000 and U.S. stocks declined in the minutes following the decision.
-- [Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect](https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect) — _CoinDesk_
-  > Ethereum researchers target wallet upgrades in 2027, while Bitcoin’s timetable remains uncertain. Industry insiders explain what holders and exchanges could face next year.
-- [Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board](https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board) — _CoinDesk_
-  > The network is planning security upgrades in 2027 as blockchain developers race to protect digital assets from emerging threats.
-- [Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth](https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth) — _CoinDesk_
-  > Wall Street's push toward nonstop trading, corporate cash management and AI payments could drive stablecoin use in 2027, executives of Circle, BlackRock, Google Cloud, B2C2 and JPM
-- [How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach](https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach) — _CoinDesk_
-  > Crypto activists on X parodied CEO Matthew Prince's Dec. 3 cryptography warning, sparking concerns the internet company had suffered a security breach.
-- [Fed raises rates by 25 basis points, projects further hikes in 2027](https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.
-- [Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance](https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.
-- [Prediction markets, digital dollar face new curbs in Senate defense bill](https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines.
-- [Wall Street already has the customers crypto wants](https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.
-- [Bitcoin reclaims $50K as markets await Fed rate decision](https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.
+- [EU announces digital Euro deal, laying groundwork for future offline payments](https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments) — _CoinDesk_
+  > European Union lawmakers struck a political agreement to build a state-backed digital wallet that works without an internet connection, while enacting new rules to keep physical ca
+- [This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000](https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000) — _CoinDesk_
+  > The pocket-sized Bitcube costs $137 and would generate just $6 a year in mining revenue, unless its owner gets lucky enough to mine an entire bitcoin block.
+- [New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork](https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork) — _CoinDesk_
+  > Sen. Cynthia Lummis introduced a bill on Wednesday that would force single-asset crypto ETFs to hold forked coins for 180 days. BlackRock's IBIT, the largest bitcoin ETF at roughly
+- [Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report](https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report) — _CoinDesk_
+  > Bitcoin slips under $49,000 and Nasdaq futures fall 1% ahead of U.S. CPI data, as experts weigh whether cooler inflation could soften the Fed's hawkish stance.
+- [UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower](https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower) — _CoinDesk_
+  > After spending most of Wednesday above $50,000, bitcoin dropped more than 2% to $48,900.
+- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+- [Hong Kong passes crypto tax break, courting funds and family offices](https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.
+- [Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’](https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.
+- [Broadridge pilots stock tokenization for employee shareholders](https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.
+- [Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief](https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.
+- [AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says](https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed) — _Decrypt_
+  > Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary p
+- [Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade](https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade) — _Decrypt_
+  > The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the ne
 - [Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad](https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad) — _Decrypt_
   > The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines 
 - [Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps](https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps) — _Decrypt_
   > Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.
 - [Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K](https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price) — _Decrypt_
   > The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central
-- [AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter](https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter) — _Decrypt_
-  > AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find cheaper ways to run increasin
-- [Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD](https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud) — _Decrypt_
-  > Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell.
+- [CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more](https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114) — _The Block_
+  > In today's newsletter, CryptoQuant says Bitcoin's quantum-resistant upgrade could take all of 2027 or longer; 83 crypto firms join forces on post-quantum security; and more.
+- [SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets](https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156) — _The Block_
+  > SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.
+- [Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats](https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120) — _The Block_
+  > Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs
+- [Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts](https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807) — _The Block_
+  > The price of bitcoin slipped below $50,000 following the Fed's unanimous decision to raise rates by 25 basis points.
 - [CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance](https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685) — _The Block_
   > BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.
-- [Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter](https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800) — _The Block_
-  > In a letter released by the Blockchain Association, the signatories said they were committing to protecting the blockchain ecosystem.
-- [SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token](https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681) — _The Block_
-  > On Wednesday, the SEC said it would not recommend charges to the Commission regarding that token, called the Work and Influence token, or WIT.
-- [Binance patches security flaw that let outsiders see users’ trades and positions in real time](https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665) — _The Block_
-  > Binance said no user funds were affected and that it fixed the vulnerability immediately.
-- [OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms](https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669) — _The Block_
-  > Since 2025, the OCC has received 56 de novo charter applications, and has approved 28 of those, while just denying two.
-- [Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027](https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points) — _Bitcoin Magazine_
-  > Bitcoin Magazine Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027 The Federal Reserve raised rates to 4.00% to 4.25% in a 12-0 vote, and 
-- [Why Satoshi’s Coins Should NEVER Be Frozen / David Bailey](https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Why Satoshi’s Coins Should NEVER Be Frozen / David Bailey Should Satoshi's coins be frozen? This post Why Satoshi’s Coins Should NEVER Be Frozen / David Bai
-- [French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use](https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison) — _Bitcoin Magazine_
-  > Bitcoin Magazine French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use A bill filed Tuesday by communist deputy Nicolas Sansu and 25 others would punish trans
-- [Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown](https://bitcoinmagazine.com/videos/bitcoin-will-be-quantum-ready-in-months-says-finney-foundations-conner-brown) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown Finney Foundation Executive Director Conner Brown says Bitcoin is closer to 
-- [Bitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below](https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000) — _Bitcoin Magazine_
-  > Bitcoin Magazine Bitcoin Price Nears $50,000 for the First Time Since Friday&#8217;s Break Below The bitcoin price rose to $49,892 so far on Wednesday, its highest since it broke b
+- [Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days](https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold) — _Bitcoin Magazine_
+  > Bitcoin Magazine Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days Senator Cynthia Lummis introduced a bill that would require single-
+- [Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?](https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? Has Bitcoin bottomed? This post Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? first appe
+- [Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’](https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove) — _Bitcoin Magazine_
+  > Bitcoin Magazine Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’ Strike founder and CEO Jack Mallers said the quantum scare is “largely overblown” and prais
+- [Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages](https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages Last week Cloudflare CEO Matthew Prince posted "Yes, we were briefed on something. T
+- [Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security](https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto) — _Bitcoin Magazine_
+  > Bitcoin Magazine Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security The Blockchain Association released a joint letter signed by 83 o
 
 ## Archive
 
