@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **11 Dec 2026, 12:35 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **11 Dec 2026, 23:15 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $46,822.00 | ▼ -6.42% |
-| Ethereum (ETH) | $1,447.59 | ▼ -3.45% |
-| Solana (SOL) | $57.87 | ▼ -6.35% |
-| BNB (BNB) | $440.88 | ▼ -2.82% |
-| XRP (XRP) | $0.7770 | ▼ -4.09% |
-| Dogecoin (DOGE) | $0.0469 | ▼ -4.17% |
-| Cardano (ADA) | $0.1239 | ▼ -4.63% |
+| Bitcoin (BTC) | $46,601.00 | ▼ -1.78% |
+| Ethereum (ETH) | $1,438.58 | ▼ -1.76% |
+| Solana (SOL) | $56.98 | ▼ -3.82% |
+| BNB (BNB) | $440.62 | ▼ -0.67% |
+| XRP (XRP) | $0.7684 | ▼ -3.59% |
+| Dogecoin (DOGE) | $0.0467 | ▼ -2.56% |
+| Cardano (ADA) | $0.1243 | ▼ -3.09% |
 
-_Prices as of 11 Dec 2026, 07:33 WIB._
+_Prices as of 11 Dec 2026, 23:15 WIB._
 
 **Fear & Greed Index: 5 (Extreme Fear)**
 
-**Total market cap:** $1,748,099,267,262 · **BTC dominance:** 54.0%
+**Total market cap:** $1,739,834,078,221 · **BTC dominance:** 53.9%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Bitway (BTW) | $2.77 | ▲ +37.46% | Midnight (NIGHT) | $0.0413 | ▼ -8.16% |
-| Rain (RAIN) | $0.0019 | ▲ +16.75% | Venice Token (VVV) | $22.95 | ▼ -7.82% |
-| Algorand (ALGO) | $0.0971 | ▲ +3.89% | Sky (SKY) | $0.0406 | ▼ -7.47% |
-| Pieverse (PIEVERSE) | $4.40 | ▲ +2.63% | LayerZero (ZRO) | $0.6471 | ▼ -6.75% |
-| LEO Token (LEO) | $9.30 | ▲ +2.31% | Ethena (ENA) | $0.0935 | ▼ -6.55% |
+| Bitway (BTW) | $4.08 | ▲ +61.30% | Rain (RAIN) | $0.0018 | ▼ -19.63% |
+| Algorand (ALGO) | $0.1027 | ▲ +10.53% | Venice Token (VVV) | $22.05 | ▼ -13.81% |
+| Litecoin (LTC) | $37.94 | ▲ +6.28% | Lighter (LIT) | $1.85 | ▼ -7.43% |
+| Gram (prev. Toncoin) (GRAM) | $0.7776 | ▲ +4.43% | Sky (SKY) | $0.0395 | ▼ -7.30% |
+| Pieverse (PIEVERSE) | $4.59 | ▲ +3.71% | Midnight (NIGHT) | $0.0402 | ▼ -7.22% |
 
 ## Trending now
 
 - Bitcoin (BTC) (rank #1)
-- Monad (MON) (rank #154)
-- Pudgy Penguins (PENGU) (rank #142)
-- Saturn (STRN) (rank #866)
-- XRP (XRP) (rank #6)
-- Pons (PONS) (rank #285)
-- Starknet (STRK) (rank #107)
+- Zcash (ZEC) (rank #11)
+- EVAA Protocol (EVAA) (rank #906)
+- Bitway (BTW) (rank #26)
+- Predict.fun (PREDICT) (rank #188)
+- Apro (AT) (rank #387)
+- Solana (SOL) (rank #7)
 
 ## Latest headlines
 
