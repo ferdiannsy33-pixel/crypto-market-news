@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **10 Dec 2026, 16:17 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **11 Dec 2026, 07:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $48,782.00 | ▲ +2.38% |
-| Ethereum (ETH) | $1,487.67 | ▲ +4.89% |
-| Solana (SOL) | $60.92 | ▲ +2.29% |
-| BNB (BNB) | $451.78 | ▲ +1.29% |
-| XRP (XRP) | $0.8170 | ▲ +3.94% |
-| Dogecoin (DOGE) | $0.0490 | ▲ +1.67% |
-| Cardano (ADA) | $0.1309 | ▲ +2.72% |
+| Bitcoin (BTC) | $46,822.00 | ▼ -6.42% |
+| Ethereum (ETH) | $1,447.59 | ▼ -3.45% |
+| Solana (SOL) | $57.87 | ▼ -6.35% |
+| BNB (BNB) | $440.88 | ▼ -2.82% |
+| XRP (XRP) | $0.7770 | ▼ -4.09% |
+| Dogecoin (DOGE) | $0.0469 | ▼ -4.17% |
+| Cardano (ADA) | $0.1239 | ▼ -4.63% |
 
-_Prices as of 10 Dec 2026, 14:05 WIB._
+_Prices as of 11 Dec 2026, 07:33 WIB._
 
 **Fear & Greed Index: 5 (Extreme Fear)**
 
-**Total market cap:** $1,802,507,999,568 · **BTC dominance:** 54.5%
+**Total market cap:** $1,748,099,267,262 · **BTC dominance:** 54.0%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Bitway (BTW) | $2.41 | ▲ +23.90% | MemeCore (M) | $0.5468 | ▼ -11.70% |
-| Venice Token (VVV) | $25.39 | ▲ +12.46% | Ethena (ENA) | $0.1005 | ▼ -4.39% |
-| Lighter (LIT) | $2.00 | ▲ +12.06% | Beldex (BDX) | $0.0683 | ▼ -3.39% |
-| LayerZero (ZRO) | $0.7167 | ▲ +10.69% | JUST (JST) | $0.1429 | ▼ -2.59% |
-| Aave (AAVE) | $94.65 | ▲ +7.65% | Pepe (PEPE) | $0.0000 | ▼ -2.22% |
+| Bitway (BTW) | $2.77 | ▲ +37.46% | Midnight (NIGHT) | $0.0413 | ▼ -8.16% |
+| Rain (RAIN) | $0.0019 | ▲ +16.75% | Venice Token (VVV) | $22.95 | ▼ -7.82% |
+| Algorand (ALGO) | $0.0971 | ▲ +3.89% | Sky (SKY) | $0.0406 | ▼ -7.47% |
+| Pieverse (PIEVERSE) | $4.40 | ▲ +2.63% | LayerZero (ZRO) | $0.6471 | ▼ -6.75% |
+| LEO Token (LEO) | $9.30 | ▲ +2.31% | Ethena (ENA) | $0.0935 | ▼ -6.55% |
 
 ## Trending now
 
 - Bitcoin (BTC) (rank #1)
-- Pudgy Penguins (PENGU) (rank #136)
-- Saturn (STRN) (rank #715)
-- IoTeX (IOTX) (rank #423)
-- Lighter (LIT) (rank #94)
-- OpenEden (EDEN) (rank #350)
-- Starknet (STRK) (rank #110)
+- Monad (MON) (rank #154)
+- Pudgy Penguins (PENGU) (rank #142)
+- Saturn (STRN) (rank #866)
+- XRP (XRP) (rank #6)
+- Pons (PONS) (rank #285)
+- Starknet (STRK) (rank #107)
 
 ## Latest headlines
 
@@ -101,7 +101,7 @@ _Headlines as of 10 Dec 2026, 16:17 WIB._
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-10.md)
+- [Today's full digest](digests/2026-12-11.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
