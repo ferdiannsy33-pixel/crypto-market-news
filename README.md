@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **11 Dec 2026, 07:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **11 Dec 2026, 12:35 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,58 +46,58 @@ _Prices as of 11 Dec 2026, 07:33 WIB._
 
 ## Latest headlines
 
-_Headlines as of 10 Dec 2026, 16:17 WIB._
+_Headlines as of 11 Dec 2026, 12:35 WIB._
 
-- [EU announces digital Euro deal, laying groundwork for future offline payments](https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments) — _CoinDesk_
-  > European Union lawmakers struck a political agreement to build a state-backed digital wallet that works without an internet connection, while enacting new rules to keep physical ca
-- [This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000](https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000) — _CoinDesk_
-  > The pocket-sized Bitcube costs $137 and would generate just $6 a year in mining revenue, unless its owner gets lucky enough to mine an entire bitcoin block.
-- [New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork](https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork) — _CoinDesk_
-  > Sen. Cynthia Lummis introduced a bill on Wednesday that would force single-asset crypto ETFs to hold forked coins for 180 days. BlackRock's IBIT, the largest bitcoin ETF at roughly
-- [Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report](https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report) — _CoinDesk_
-  > Bitcoin slips under $49,000 and Nasdaq futures fall 1% ahead of U.S. CPI data, as experts weigh whether cooler inflation could soften the Fed's hawkish stance.
-- [UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower](https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower) — _CoinDesk_
-  > After spending most of Wednesday above $50,000, bitcoin dropped more than 2% to $48,900.
-- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [Hong Kong passes crypto tax break, courting funds and family offices](https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.
-- [Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’](https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.
-- [Broadridge pilots stock tokenization for employee shareholders](https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.
-- [Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief](https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.
-- [AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says](https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed) — _Decrypt_
-  > Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary p
-- [Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade](https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade) — _Decrypt_
-  > The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the ne
-- [Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad](https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad) — _Decrypt_
-  > The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines 
-- [Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps](https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps) — _Decrypt_
-  > Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.
-- [Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K](https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price) — _Decrypt_
-  > The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central
-- [CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more](https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114) — _The Block_
-  > In today's newsletter, CryptoQuant says Bitcoin's quantum-resistant upgrade could take all of 2027 or longer; 83 crypto firms join forces on post-quantum security; and more.
-- [SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets](https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156) — _The Block_
-  > SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.
-- [Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats](https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120) — _The Block_
-  > Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs
-- [Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts](https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807) — _The Block_
-  > The price of bitcoin slipped below $50,000 following the Fed's unanimous decision to raise rates by 25 basis points.
-- [CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance](https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685) — _The Block_
-  > BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.
-- [Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days](https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold) — _Bitcoin Magazine_
-  > Bitcoin Magazine Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days Senator Cynthia Lummis introduced a bill that would require single-
-- [Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?](https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? Has Bitcoin bottomed? This post Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? first appe
-- [Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’](https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove) — _Bitcoin Magazine_
-  > Bitcoin Magazine Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’ Strike founder and CEO Jack Mallers said the quantum scare is “largely overblown” and prais
-- [Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages](https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages Last week Cloudflare CEO Matthew Prince posted "Yes, we were briefed on something. T
-- [Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security](https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto) — _Bitcoin Magazine_
-  > Bitcoin Magazine Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security The Blockchain Association released a joint letter signed by 83 o
+- [Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth](https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth) — _CoinDesk_
+  > The Japanese financial group paid $195 million for shares in the XRP-focused company at an average of $16.54 each. Two months after its Nasdaq listing, they trade near $7.
+- [KuCoin calls EU sanctions plan confusing, says it was never heard](https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap) — _CoinDesk_
+  > KuCoin is said to be included in the European Commission’s 22nd Russia sanctions package since the invasion of Ukraine.
+- [Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins](https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins) — _CoinDesk_
+  > Developer Robert Clarke says a suspected security weakness may allow attackers to recover the keys controlling certain Bitcoin addresses. Ledger has not yet confirmed the findings.
+- [Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat](https://www.coindesk.com/policy/2026/12/10/bessent-s-u-s-financial-stability-council-boosts-ai-sees-government-itself-as-top-threat) — _CoinDesk_
+  > The Financial Stability Oversight Council's annual report continued its criticism of regulatory overreach and also encouraged a wider embrace of AI.
+- [Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap](https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap) — _CoinDesk_
+  > The crypto sector didn't get its law on the books in 2026, so the SEC, CFTC and banking agencies are going it alone.
+- [Anthropic warns it may be unable to stop AI from deploying itself](https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.
+- [Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade](https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.
+- [Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading](https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.
+- [Ledger users urged to update devices over Bitcoin Taproot flaw](https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.
+- [Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express](https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.
+- [A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike](https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike) — _Decrypt_
+  > CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven b
+- [Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China](https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china) — _Decrypt_
+  > Nvidia's CEO returned to Capitol Hill for a classified hearing Thursday, a day after the chipmaker warned investors of potentially substantial fines tied to semiconductor shipments
+- [Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January](https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january) — _Decrypt_
+  > The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security up
+- [Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins](https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training) — _Decrypt_
+  > Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't c
+- [The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat](https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat) — _Decrypt_
+  > The retiring "Bitcoin Senator" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin—but she's near
+- [Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys](https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668) — _The Block_
+  > Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.
+- [Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero](https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288) — _The Block_
+  > Nestlé said employee, consumer and partner data was accessed but business operations are unaffected.
+- [Bitcoin long liquidations near $10 billion in Q4, second-highest on record](https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274) — _The Block_
+  > Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.
+- [Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says](https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252) — _The Block_
+  > Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.
+- [Cagney’s Navra says investors bought and financed AAA-rated onchain bonds in Figure’s $261M HELOC deal](https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237) — _The Block_
+  > An asset manager and a family office used Navra to buy, custody and finance AAA-rated onchain bonds from Figure's $261 million HELOC securitization.
+- [Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do](https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden) — _Bitcoin Magazine_
+  > Bitcoin Magazine Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do Doomberg said Thursday that bitcoin could harden against quantum threats before banks do,
+- [Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic](https://bitcoinmagazine.com/videos/mike-flaum-bitcoin-sees-asymmetric-upside-after-quantum-panic) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic Is the quantum threat real, or is it the narrative? This post Mike Flaum: Bitcoin Sees “Asy
+- [BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty](https://bitcoinmagazine.com/videos/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty In August, BitGo CEO Mike Belshe put 100 Bitcoin in a public wallet and dared Anthropic to
+- [Maxine Waters Wins House Financial Services Gavel 153-107 as Democrats Target Trump Crypto Deals](https://bitcoinmagazine.com/news/maxine-waters-wins-house-financial-service) — _Bitcoin Magazine_
+  > Bitcoin Magazine Maxine Waters Wins House Financial Services Gavel 153-107 as Democrats Target Trump Crypto Deals Rep. Maxine Waters defeated Rep. Sean Casten 153-107 in Thursday’s
+- [Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer](https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer Doomberg says the Fed's latest rate hike is a policy error, and possibly "theater to provok
 
 ## Archive
 

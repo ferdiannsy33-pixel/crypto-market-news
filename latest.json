@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-11T00:33:17Z",
-  "updated_at_wib": "2026-12-11 07:33 WIB",
+  "updated_at_utc": "2026-12-11T05:35:02Z",
+  "updated_at_wib": "2026-12-11 12:35 WIB",
   "prices_updated_at_wib": "11 Dec 2026, 07:33 WIB",
-  "news_updated_at_wib": "10 Dec 2026, 16:17 WIB",
+  "news_updated_at_wib": "11 Dec 2026, 12:35 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,178 +159,178 @@
   "headlines": [
     {
       "source": "CoinDesk",
-      "title": "EU announces digital Euro deal, laying groundwork for future offline payments",
-      "link": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments",
-      "desc": "European Union lawmakers struck a political agreement to build a state-backed digital wallet that works without an internet connection, while enacting new rules to keep physical ca",
-      "published": "Thu, 10 Dec 2026 06:15:57 +0000"
+      "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
+      "link": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
+      "desc": "The Japanese financial group paid $195 million for shares in the XRP-focused company at an average of $16.54 each. Two months after its Nasdaq listing, they trade near $7.",
+      "published": "Fri, 11 Dec 2026 05:31:40 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
-      "link": "https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000",
-      "desc": "The pocket-sized Bitcube costs $137 and would generate just $6 a year in mining revenue, unless its owner gets lucky enough to mine an entire bitcoin block.",
-      "published": "Thu, 10 Dec 2026 06:03:54 +0000"
+      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
+      "link": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
+      "desc": "KuCoin is said to be included in the European Commission’s 22nd Russia sanctions package since the invasion of Ukraine.",
+      "published": "Fri, 11 Dec 2026 05:09:14 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
-      "link": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork",
-      "desc": "Sen. Cynthia Lummis introduced a bill on Wednesday that would force single-asset crypto ETFs to hold forked coins for 180 days. BlackRock's IBIT, the largest bitcoin ETF at roughly",
-      "published": "Thu, 10 Dec 2026 05:55:04 +0000"
+      "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+      "link": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
+      "desc": "Developer Robert Clarke says a suspected security weakness may allow attackers to recover the keys controlling certain Bitcoin addresses. Ledger has not yet confirmed the findings.",
+      "published": "Fri, 11 Dec 2026 05:08:46 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
-      "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
-      "desc": "Bitcoin slips under $49,000 and Nasdaq futures fall 1% ahead of U.S. CPI data, as experts weigh whether cooler inflation could soften the Fed's hawkish stance.",
-      "published": "Thu, 10 Dec 2026 04:48:57 +0000"
+      "title": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat",
+      "link": "https://www.coindesk.com/policy/2026/12/10/bessent-s-u-s-financial-stability-council-boosts-ai-sees-government-itself-as-top-threat",
+      "desc": "The Financial Stability Oversight Council's annual report continued its criticism of regulatory overreach and also encouraged a wider embrace of AI.",
+      "published": "Thu, 10 Dec 2026 23:29:41 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
-      "link": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
-      "desc": "After spending most of Wednesday above $50,000, bitcoin dropped more than 2% to $48,900.",
-      "published": "Thu, 10 Dec 2026 02:23:51 +0000"
+      "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
+      "link": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
+      "desc": "The crypto sector didn't get its law on the books in 2026, so the SEC, CFTC and banking agencies are going it alone.",
+      "published": "Thu, 10 Dec 2026 20:05:47 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Thu, 10 Dec 2026 06:00:00 +0000"
+      "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+      "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
+      "published": "Fri, 11 Dec 2026 03:51:23 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
-      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
-      "published": "Thu, 10 Dec 2026 03:03:46 +0000"
+      "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+      "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.",
+      "published": "Fri, 11 Dec 2026 02:43:27 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-      "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.",
-      "published": "Thu, 10 Dec 2026 01:03:24 +0000"
+      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+      "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
+      "published": "Fri, 11 Dec 2026 00:55:47 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Broadridge pilots stock tokenization for employee shareholders",
-      "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.",
-      "published": "Wed, 09 Dec 2026 23:10:25 +0000"
+      "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
+      "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
+      "published": "Fri, 11 Dec 2026 00:11:47 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
-      "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.",
-      "published": "Wed, 09 Dec 2026 22:23:37 +0000"
+      "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+      "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
+      "published": "Thu, 10 Dec 2026 23:16:48 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
-      "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
-      "desc": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary p",
-      "published": "Wed, 09 Dec 2026 21:36:02 +0000"
+      "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+      "link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
+      "desc": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven b",
+      "published": "Thu, 10 Dec 2026 22:16:03 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-      "desc": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the ne",
-      "published": "Wed, 09 Dec 2026 20:46:04 +0000"
+      "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+      "link": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
+      "desc": "Nvidia's CEO returned to Capitol Hill for a classified hearing Thursday, a day after the chipmaker warned investors of potentially substantial fines tied to semiconductor shipments",
+      "published": "Thu, 10 Dec 2026 21:07:22 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-      "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
-      "desc": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines ",
-      "published": "Wed, 09 Dec 2026 19:46:03 +0000"
+      "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+      "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+      "desc": "The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security up",
+      "published": "Thu, 10 Dec 2026 19:46:03 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-      "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
-      "desc": "Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.",
-      "published": "Wed, 09 Dec 2026 19:28:03 +0000"
+      "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+      "link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
+      "desc": "Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't c",
+      "published": "Thu, 10 Dec 2026 19:16:03 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-      "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-      "desc": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central",
-      "published": "Wed, 09 Dec 2026 19:10:07 +0000"
+      "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+      "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+      "desc": "The retiring \"Bitcoin Senator\" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin—but she's near",
+      "published": "Thu, 10 Dec 2026 18:36:04 +0000"
     },
     {
       "source": "The Block",
-      "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
-      "desc": "In today's newsletter, CryptoQuant says Bitcoin's quantum-resistant upgrade could take all of 2027 or longer; 83 crypto firms join forces on post-quantum security; and more.",
-      "published": "Thu, 10 Dec 2026 05:20:00 +0000"
+      "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
+      "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+      "desc": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.",
+      "published": "Fri, 11 Dec 2026 03:06:42 +0000"
     },
     {
       "source": "The Block",
-      "title": "SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets",
-      "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
-      "desc": "SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.",
-      "published": "Thu, 10 Dec 2026 03:17:20 +0000"
+      "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+      "link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+      "desc": "Nestlé said employee, consumer and partner data was accessed but business operations are unaffected.",
+      "published": "Thu, 10 Dec 2026 20:40:56 +0000"
     },
     {
       "source": "The Block",
-      "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
-      "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
-      "desc": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs",
-      "published": "Wed, 09 Dec 2026 22:20:42 +0000"
+      "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+      "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+      "desc": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.",
+      "published": "Thu, 10 Dec 2026 18:57:02 +0000"
     },
     {
       "source": "The Block",
-      "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
-      "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
-      "desc": "The price of bitcoin slipped below $50,000 following the Fed's unanimous decision to raise rates by 25 basis points.",
-      "published": "Wed, 09 Dec 2026 20:23:39 +0000"
+      "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+      "desc": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.",
+      "published": "Thu, 10 Dec 2026 18:41:19 +0000"
     },
     {
       "source": "The Block",
-      "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
-      "link": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
-      "desc": "BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.",
-      "published": "Wed, 09 Dec 2026 19:41:09 +0000"
+      "title": "Cagney’s Navra says investors bought and financed AAA-rated onchain bonds in Figure’s $261M HELOC deal",
+      "link": "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237",
+      "desc": "An asset manager and a family office used Navra to buy, custody and finance AAA-rated onchain bonds from Figure's $261 million HELOC securitization.",
+      "published": "Thu, 10 Dec 2026 17:40:03 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
-      "link": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
-      "desc": "Bitcoin Magazine Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days Senator Cynthia Lummis introduced a bill that would require single-",
-      "published": "Thu, 10 Dec 2026 00:45:00 +0000"
+      "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
+      "link": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
+      "desc": "Bitcoin Magazine Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do Doomberg said Thursday that bitcoin could harden against quantum threats before banks do,",
+      "published": "Thu, 10 Dec 2026 21:03:11 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
-      "link": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
-      "desc": "&#9654;Bitcoin Magazine Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? Has Bitcoin bottomed? This post Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? first appe",
-      "published": "Wed, 09 Dec 2026 23:48:43 +0000"
+      "title": "Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic",
+      "link": "https://bitcoinmagazine.com/videos/mike-flaum-bitcoin-sees-asymmetric-upside-after-quantum-panic",
+      "desc": "&#9654;Bitcoin Magazine Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic Is the quantum threat real, or is it the narrative? This post Mike Flaum: Bitcoin Sees “Asy",
+      "published": "Thu, 10 Dec 2026 21:00:38 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’",
-      "link": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove",
-      "desc": "Bitcoin Magazine Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’ Strike founder and CEO Jack Mallers said the quantum scare is “largely overblown” and prais",
-      "published": "Wed, 09 Dec 2026 23:45:00 +0000"
+      "title": "BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty",
+      "link": "https://bitcoinmagazine.com/videos/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty",
+      "desc": "&#9654;Bitcoin Magazine BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty In August, BitGo CEO Mike Belshe put 100 Bitcoin in a public wallet and dared Anthropic to",
+      "published": "Thu, 10 Dec 2026 19:45:29 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages",
-      "link": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
-      "desc": "&#9654;Bitcoin Magazine Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages Last week Cloudflare CEO Matthew Prince posted \"Yes, we were briefed on something. T",
-      "published": "Wed, 09 Dec 2026 21:55:13 +0000"
+      "title": "Maxine Waters Wins House Financial Services Gavel 153-107 as Democrats Target Trump Crypto Deals",
+      "link": "https://bitcoinmagazine.com/news/maxine-waters-wins-house-financial-service",
+      "desc": "Bitcoin Magazine Maxine Waters Wins House Financial Services Gavel 153-107 as Democrats Target Trump Crypto Deals Rep. Maxine Waters defeated Rep. Sean Casten 153-107 in Thursday’s",
+      "published": "Thu, 10 Dec 2026 18:55:00 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
-      "link": "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto",
-      "desc": "Bitcoin Magazine Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security The Blockchain Association released a joint letter signed by 83 o",
-      "published": "Wed, 09 Dec 2026 21:27:17 +0000"
+      "title": "Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer",
+      "link": "https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer",
+      "desc": "&#9654;Bitcoin Magazine Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer Doomberg says the Fed's latest rate hike is a policy error, and possibly \"theater to provok",
+      "published": "Thu, 10 Dec 2026 18:51:25 +0000"
     }
   ]
 }
