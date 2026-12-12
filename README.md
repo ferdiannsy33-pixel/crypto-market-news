@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **12 Dec 2026, 06:04 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **12 Dec 2026, 15:23 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $46,601.00 | ▼ -1.78% |
-| Ethereum (ETH) | $1,438.58 | ▼ -1.76% |
-| Solana (SOL) | $56.98 | ▼ -3.82% |
-| BNB (BNB) | $440.62 | ▼ -0.67% |
-| XRP (XRP) | $0.7684 | ▼ -3.59% |
-| Dogecoin (DOGE) | $0.0467 | ▼ -2.56% |
-| Cardano (ADA) | $0.1243 | ▼ -3.09% |
+| Bitcoin (BTC) | $47,494.00 | ▲ +2.58% |
+| Ethereum (ETH) | $1,461.18 | ▲ +1.85% |
+| Solana (SOL) | $57.89 | ▲ +1.80% |
+| BNB (BNB) | $448.99 | ▲ +2.67% |
+| XRP (XRP) | $0.7798 | ▲ +0.48% |
+| Dogecoin (DOGE) | $0.0478 | ▲ +1.93% |
+| Cardano (ADA) | $0.1258 | ▲ +1.58% |
 
-_Prices as of 11 Dec 2026, 23:15 WIB._
+_Prices as of 12 Dec 2026, 15:23 WIB._
 
-**Fear & Greed Index: 5 (Extreme Fear)**
+**Fear & Greed Index: 7 (Extreme Fear)**
 
-**Total market cap:** $1,739,834,078,221 · **BTC dominance:** 53.9%
+**Total market cap:** $1,765,619,279,236 · **BTC dominance:** 54.1%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Bitway (BTW) | $4.08 | ▲ +61.30% | Rain (RAIN) | $0.0018 | ▼ -19.63% |
-| Algorand (ALGO) | $0.1027 | ▲ +10.53% | Venice Token (VVV) | $22.05 | ▼ -13.81% |
-| Litecoin (LTC) | $37.94 | ▲ +6.28% | Lighter (LIT) | $1.85 | ▼ -7.43% |
-| Gram (prev. Toncoin) (GRAM) | $0.7776 | ▲ +4.43% | Sky (SKY) | $0.0395 | ▼ -7.30% |
-| Pieverse (PIEVERSE) | $4.59 | ▲ +3.71% | Midnight (NIGHT) | $0.0402 | ▼ -7.22% |
+| Pi Network (PI) | $0.0539 | ▲ +10.94% | 币安人生 (BinanceLife) (币安人生) | $0.4769 | ▼ -4.78% |
+| OKB (OKB) | $86.31 | ▲ +8.11% | KuCoin (KCS) | $4.27 | ▼ -3.56% |
+| Ethena (ENA) | $0.0998 | ▲ +7.57% | Midnight (NIGHT) | $0.0395 | ▼ -2.65% |
+| Pearl (PEARL) | $1.57 | ▲ +6.92% | Kaspa (KAS) | $0.0236 | ▼ -2.29% |
+| Litecoin (LTC) | $38.53 | ▲ +6.71% | Monero (XMR) | $334.89 | ▼ -1.68% |
 
 ## Trending now
 
+- Pudgy Penguins (PENGU) (rank #138)
 - Bitcoin (BTC) (rank #1)
-- Zcash (ZEC) (rank #11)
-- EVAA Protocol (EVAA) (rank #906)
-- Bitway (BTW) (rank #26)
-- Predict.fun (PREDICT) (rank #188)
-- Apro (AT) (rank #387)
-- Solana (SOL) (rank #7)
+- EVAA Protocol (EVAA) (rank #883)
+- Pearl (PEARL) (rank #83)
+- Pi Network (PI) (rank #84)
+- Bitway (BTW) (rank #27)
+- Starknet (STRK) (rank #112)
 
 ## Latest headlines
 
