@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **12 Dec 2026, 15:23 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **12 Dec 2026, 21:12 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,27 +46,28 @@ _Prices as of 12 Dec 2026, 15:23 WIB._
 
 ## Latest headlines
 
-_Headlines as of 12 Dec 2026, 06:04 WIB._
+_Headlines as of 12 Dec 2026, 21:12 WIB._
 
+- [Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide](https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide) — _CoinDesk_
+  > Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday.
+- [After AI ate the seed funding, crypto venture faces 2027 reckoning](https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning) — _CoinDesk_
+  > Talent and capital is gravitating toward artificial intelligence, potentially setting up 2027 as a year for attrition and consolidation.
 - [AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027](https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027) — _CoinDesk_
   > When AI agents made big-ticket purchases this year, they mostly did it using mainstream payment methods.
 - [Kraken owner Payward offered to buy FalconX for around $2 billion last year](https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year) — _CoinDesk_
   > Sources say the crypto prime broker balked at Payward’s offer.
 - [AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?](https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027) — _CoinDesk_
   > CoinDesk spoke to two of the world's leading computer scientists about the speed of AI's mathematical discoveries, a 55-year-old unsolved problem and what it could mean for the fut
-- [Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included](https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included) — _CoinDesk_
-  > Perps are changing how markets work, and their adoption is accelerating.
-- [Reports of bitcoin's death have always been greatly exaggerated](https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated) — _CoinDesk_
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+- [Coinbase chief Armstrong says crypto will become preferred currency of AI](https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.
+- [Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report](https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.
+- [ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says](https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Board looking at architecture that allows changing the cryptography algorithms frequently and easily.
 - [US lawmaker moves to block CFTC’s prediction market framework](https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.
-- [Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network](https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.
-- [Ledger finds 7 more apps affected by private key vulnerability](https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.
-- [Bitcoin eyes $45K as oil tumbles, tech stocks rebound](https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.
 - [Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto](https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto) — _Decrypt_
   > Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.
 - ['I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing](https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing) — _Decrypt_
@@ -77,6 +78,8 @@ _Headlines as of 12 Dec 2026, 06:04 WIB._
   > Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set.
 - [Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads](https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads) — _Decrypt_
   > Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs.
+- [Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more](https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016) — _The Block_
+  > In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.
 - [Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust](https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916) — _The Block_
   > Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs "a solution searching for a problem."
 - [Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says](https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761) — _The Block_
@@ -85,8 +88,6 @@ _Headlines as of 12 Dec 2026, 06:04 WIB._
   > Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.
 - [Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows](https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729) — _The Block_
   > JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure.
-- [TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff](https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733) — _The Block_
-  > TD Cowen cut five crypto treasury stock targets and lowered its end of 2027 bitcoin forecast to about $104,000.
 - [Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake](https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake The Fed hiked again, and Keith McCullough calls it a classic rear-view policy mista
 - [US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act](https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto) — _Bitcoin Magazine_
