@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **13 Dec 2026, 20:48 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **14 Dec 2026, 04:07 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,28 +46,30 @@ _Prices as of 13 Dec 2026, 20:48 WIB._
 
 ## Latest headlines
 
-_Headlines as of 13 Dec 2026, 12:53 WIB._
+_Headlines as of 14 Dec 2026, 04:07 WIB._
 
-- [Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits](https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits) — _CoinDesk_
-  > Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service.
-- [A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error](https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error) — _CoinDesk_
-  > Galaxy Digital's Alex Thorn highlighted the event, which occurred amid growing concerns over cryptographic security threats.
-- [DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits](https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits) — _CoinDesk_
-  > The attacker netted $5.19 million while Hylo collected $2.68 million in fees, leaving depositors facing a multimillion-dollar shortfall.
-- [Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo](https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo) — _CoinDesk_
-  > Bamboo owned the assets it bought for users, leaving them as unsecured creditors after a service provider went bust.
-- [A 'Darwinian market' is coming, and Fed is the reason](https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason) — _CoinDesk_
-  > The next cycle will favor blockchains that prove actual real-world utility and bring in real revenue in a market where capital finally has to earn its keep, writes CoinDesk’s Omkar
+- [Kalshi asks SCOTUS not to step in yet: State of Crypto](https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto) — _CoinDesk_
+  > The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back to appellate courts, though multiple states have now asked the Supreme 
+- [Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs](https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs) — _CoinDesk_
+  > The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments.
+- [Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks](https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks) — _CoinDesk_
+  > Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same 
+- [Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate](https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate) — _CoinDesk_
+  > Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcin
+- [Ethereum's 25-day staking wait has flipped from getting in to getting out](https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out) — _CoinDesk_
+  > Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+- [Sports betting reportedly linked to increases in US bankruptcy, suicide](https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > “For the average citizen, online sports betting is inescapable,” the report said.
+- [Australian PM to discuss wave of cyberattacks with AI chiefs at G-20](https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.
+- [Hylo offers 10% bounty to recover funds after $9.86M Solana exploit](https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.
 - [Coinbase chief Armstrong says crypto will become preferred currency of AI](https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.
-- [Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report](https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.
-- [ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says](https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Board looking at architecture that allows changing the cryptography algorithms frequently and easily.
-- [US lawmaker moves to block CFTC’s prediction market framework](https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.
+- [What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix](https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix) — _Decrypt_
+  > Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.
 - [How AI Is Hunting Bugs in Crypto Code and Cryptography](https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography) — _Decrypt_
   > AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.
 - [Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto](https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto) — _Decrypt_
@@ -76,18 +78,16 @@ _Headlines as of 13 Dec 2026, 12:53 WIB._
   > Lawmakers said they left Huang's closed-door hearing more concerned, as Nvidia pledged to keep ownership of AI systems it supplies overseas.
 - [Morning Minute: Crypto’s Race to Post-Quantum Accelerates](https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates) — _Decrypt_
   > Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.
-- [Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears](https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears) — _Decrypt_
-  > Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set.
+- [Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter](https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068) — _The Block_
+  > Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.
+- [Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT](https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059) — _The Block_
+  > A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.
 - [Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’](https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046) — _The Block_
   > Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.
 - [Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses](https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042) — _The Block_
   > Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.
 - [‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds](https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033) — _The Block_
   > About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: "gg no re see you on x.com."
-- [Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more](https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016) — _The Block_
-  > In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.
-- [Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust](https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916) — _The Block_
-  > Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs "a solution searching for a problem."
 - [Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose](https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose The core developers' post-quantum design includes a "tripwire" tha
 - [Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake](https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake) — _Bitcoin Magazine_
@@ -101,7 +101,7 @@ _Headlines as of 13 Dec 2026, 12:53 WIB._
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-13.md)
+- [Today's full digest](digests/2026-12-14.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
