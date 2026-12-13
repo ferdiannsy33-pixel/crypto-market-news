@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **12 Dec 2026, 21:12 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **13 Dec 2026, 07:27 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,494.00 | ▲ +2.58% |
-| Ethereum (ETH) | $1,461.18 | ▲ +1.85% |
-| Solana (SOL) | $57.89 | ▲ +1.80% |
-| BNB (BNB) | $448.99 | ▲ +2.67% |
-| XRP (XRP) | $0.7798 | ▲ +0.48% |
-| Dogecoin (DOGE) | $0.0478 | ▲ +1.93% |
-| Cardano (ADA) | $0.1258 | ▲ +1.58% |
+| Bitcoin (BTC) | $47,722.00 | ▲ +1.02% |
+| Ethereum (ETH) | $1,462.71 | ▲ +0.68% |
+| Solana (SOL) | $57.42 | ▼ -0.21% |
+| BNB (BNB) | $450.97 | ▲ +0.83% |
+| XRP (XRP) | $0.7820 | ▲ +0.60% |
+| Dogecoin (DOGE) | $0.0478 | ▲ +0.77% |
+| Cardano (ADA) | $0.1242 | ▼ -0.93% |
 
-_Prices as of 12 Dec 2026, 15:23 WIB._
+_Prices as of 13 Dec 2026, 07:27 WIB._
 
 **Fear & Greed Index: 7 (Extreme Fear)**
 
-**Total market cap:** $1,765,619,279,236 · **BTC dominance:** 54.1%
+**Total market cap:** $1,772,817,920,832 · **BTC dominance:** 54.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pi Network (PI) | $0.0539 | ▲ +10.94% | 币安人生 (BinanceLife) (币安人生) | $0.4769 | ▼ -4.78% |
-| OKB (OKB) | $86.31 | ▲ +8.11% | KuCoin (KCS) | $4.27 | ▼ -3.56% |
-| Ethena (ENA) | $0.0998 | ▲ +7.57% | Midnight (NIGHT) | $0.0395 | ▼ -2.65% |
-| Pearl (PEARL) | $1.57 | ▲ +6.92% | Kaspa (KAS) | $0.0236 | ▼ -2.29% |
-| Litecoin (LTC) | $38.53 | ▲ +6.71% | Monero (XMR) | $334.89 | ▼ -1.68% |
+| Quant (QNT) | $123.08 | ▲ +7.90% | Algorand (ALGO) | $0.0929 | ▼ -9.42% |
+| Lighter (LIT) | $2.02 | ▲ +6.68% | Kaspa (KAS) | $0.0223 | ▼ -6.75% |
+| Litecoin (LTC) | $40.22 | ▲ +4.89% | Bitway (BTW) | $4.29 | ▼ -5.07% |
+| Jupiter (JUP) | $0.2039 | ▲ +4.08% | Beldex (BDX) | $0.0679 | ▼ -2.82% |
+| Pieverse (PIEVERSE) | $4.81 | ▲ +4.03% | Midnight (NIGHT) | $0.0386 | ▼ -2.76% |
 
 ## Trending now
 
-- Pudgy Penguins (PENGU) (rank #138)
+- Monad (MON) (rank #149)
+- Pudgy Penguins (PENGU) (rank #141)
+- Pearl (PEARL) (rank #80)
 - Bitcoin (BTC) (rank #1)
-- EVAA Protocol (EVAA) (rank #883)
-- Pearl (PEARL) (rank #83)
-- Pi Network (PI) (rank #84)
-- Bitway (BTW) (rank #27)
-- Starknet (STRK) (rank #112)
+- Pons (PONS) (rank #227)
+- Quant (QNT) (rank #43)
+- EVAA Protocol (EVAA) (rank #884)
 
 ## Latest headlines
 
@@ -101,7 +101,7 @@ _Headlines as of 12 Dec 2026, 21:12 WIB._
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-12.md)
+- [Today's full digest](digests/2026-12-13.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
