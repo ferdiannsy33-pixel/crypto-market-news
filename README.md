@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **13 Dec 2026, 12:53 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **13 Dec 2026, 20:48 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,722.00 | ▲ +1.02% |
-| Ethereum (ETH) | $1,462.71 | ▲ +0.68% |
-| Solana (SOL) | $57.42 | ▼ -0.21% |
-| BNB (BNB) | $450.97 | ▲ +0.83% |
-| XRP (XRP) | $0.7820 | ▲ +0.60% |
-| Dogecoin (DOGE) | $0.0478 | ▲ +0.77% |
-| Cardano (ADA) | $0.1242 | ▼ -0.93% |
+| Bitcoin (BTC) | $47,965.00 | ▲ +0.24% |
+| Ethereum (ETH) | $1,481.74 | ▲ +0.95% |
+| Solana (SOL) | $57.53 | ▼ -0.69% |
+| BNB (BNB) | $451.76 | ▲ +0.18% |
+| XRP (XRP) | $0.7852 | ▲ +0.22% |
+| Dogecoin (DOGE) | $0.0480 | ▲ +0.47% |
+| Cardano (ADA) | $0.1241 | ▼ -0.78% |
 
-_Prices as of 13 Dec 2026, 07:27 WIB._
+_Prices as of 13 Dec 2026, 20:48 WIB._
 
 **Fear & Greed Index: 7 (Extreme Fear)**
 
-**Total market cap:** $1,772,817,920,832 · **BTC dominance:** 54.2%
+**Total market cap:** $1,781,456,142,819 · **BTC dominance:** 54.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Quant (QNT) | $123.08 | ▲ +7.90% | Algorand (ALGO) | $0.0929 | ▼ -9.42% |
-| Lighter (LIT) | $2.02 | ▲ +6.68% | Kaspa (KAS) | $0.0223 | ▼ -6.75% |
-| Litecoin (LTC) | $40.22 | ▲ +4.89% | Bitway (BTW) | $4.29 | ▼ -5.07% |
-| Jupiter (JUP) | $0.2039 | ▲ +4.08% | Beldex (BDX) | $0.0679 | ▼ -2.82% |
-| Pieverse (PIEVERSE) | $4.81 | ▲ +4.03% | Midnight (NIGHT) | $0.0386 | ▼ -2.76% |
+| Lighter (LIT) | $2.12 | ▲ +10.12% | Bitway (BTW) | $4.36 | ▼ -4.43% |
+| Pi Network (PI) | $0.0573 | ▲ +8.68% | Rain (RAIN) | $0.0017 | ▼ -3.64% |
+| Sky (SKY) | $0.0434 | ▲ +7.30% | Algorand (ALGO) | $0.0934 | ▼ -3.61% |
+| Kaspa (KAS) | $0.0248 | ▲ +6.77% | Cronos (CRO) | $0.0331 | ▼ -2.68% |
+| Ethereum Classic (ETC) | $4.88 | ▲ +5.87% | Zcash (ZEC) | $724.47 | ▼ -2.53% |
 
 ## Trending now
 
-- Monad (MON) (rank #149)
-- Pudgy Penguins (PENGU) (rank #141)
-- Pearl (PEARL) (rank #80)
+- Pudgy Penguins (PENGU) (rank #139)
 - Bitcoin (BTC) (rank #1)
-- Pons (PONS) (rank #227)
-- Quant (QNT) (rank #43)
-- EVAA Protocol (EVAA) (rank #884)
+- Sui (SUI) (rank #33)
+- Bitway (BTW) (rank #24)
+- Pi Network (PI) (rank #82)
+- Kaspa (KAS) (rank #79)
+- Solana (SOL) (rank #7)
 
 ## Latest headlines
 
