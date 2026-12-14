@@ -1,129 +1,129 @@
 {
-  "updated_at_utc": "2026-12-13T21:07:10Z",
-  "updated_at_wib": "2026-12-14 04:07 WIB",
-  "prices_updated_at_wib": "13 Dec 2026, 20:48 WIB",
+  "updated_at_utc": "2026-12-14T04:56:31Z",
+  "updated_at_wib": "2026-12-14 11:56 WIB",
+  "prices_updated_at_wib": "14 Dec 2026, 11:56 WIB",
   "news_updated_at_wib": "14 Dec 2026, 04:07 WIB",
   "prices": [
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "usd": 47965,
-      "change_24h": 0.23768613791770812
+      "usd": 47324,
+      "change_24h": -1.5338646687314859
     },
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "usd": 1481.74,
-      "change_24h": 0.9486773600758033
+      "usd": 1473.16,
+      "change_24h": -0.06908767856364822
     },
     {
       "name": "Solana",
       "symbol": "SOL",
-      "usd": 57.53,
-      "change_24h": -0.6905850032226173
+      "usd": 57.96,
+      "change_24h": 0.24416856307968512
     },
     {
       "name": "BNB",
       "symbol": "BNB",
-      "usd": 451.76,
-      "change_24h": 0.1799863875085063
+      "usd": 445.25,
+      "change_24h": -1.9693046495573276
     },
     {
       "name": "XRP",
       "symbol": "XRP",
-      "usd": 0.785164,
-      "change_24h": 0.2175639669683083
+      "usd": 0.785226,
+      "change_24h": 0.11733408067173333
     },
     {
       "name": "Dogecoin",
       "symbol": "DOGE",
-      "usd": 0.04802009,
-      "change_24h": 0.47327111967505303
+      "usd": 0.04817723,
+      "change_24h": -0.01713233942645204
     },
     {
       "name": "Cardano",
       "symbol": "ADA",
-      "usd": 0.124149,
-      "change_24h": -0.783988562420832
+      "usd": 0.125215,
+      "change_24h": 0.8024831865691615
     }
   ],
   "fear_greed": {
-    "value": 7,
+    "value": 6,
     "label": "Extreme Fear"
   },
   "market": {
-    "total_market_cap_usd": 1781456142819,
-    "btc_dominance_pct": 54.16613768257334,
+    "total_market_cap_usd": 1766394699057,
+    "btc_dominance_pct": 53.87432626292611,
     "gainers": [
-      {
-        "name": "Lighter",
-        "symbol": "LIT",
-        "usd": 2.12,
-        "change_24h": 10.11798
-      },
       {
         "name": "Pi Network",
         "symbol": "PI",
-        "usd": 0.057266,
-        "change_24h": 8.68017
-      },
-      {
-        "name": "Sky",
-        "symbol": "SKY",
-        "usd": 0.04343338,
-        "change_24h": 7.29849
+        "usd": 0.065688,
+        "change_24h": 21.30543
       },
       {
         "name": "Kaspa",
         "symbol": "KAS",
-        "usd": 0.0247755,
-        "change_24h": 6.766
+        "usd": 0.02441673,
+        "change_24h": 7.94679
       },
       {
-        "name": "Ethereum Classic",
-        "symbol": "ETC",
-        "usd": 4.88,
-        "change_24h": 5.866
+        "name": "Ethena",
+        "symbol": "ENA",
+        "usd": 0.104791,
+        "change_24h": 6.65181
+      },
+      {
+        "name": "Polkadot",
+        "symbol": "DOT",
+        "usd": 0.57343,
+        "change_24h": 4.93159
+      },
+      {
+        "name": "Algorand",
+        "symbol": "ALGO",
+        "usd": 0.09541,
+        "change_24h": 4.4881
       }
     ],
     "losers": [
       {
         "name": "Bitway",
         "symbol": "BTW",
-        "usd": 4.36,
-        "change_24h": -4.43212
+        "usd": 4.16,
+        "change_24h": -5.73001
+      },
+      {
+        "name": "Pearl",
+        "symbol": "PEARL",
+        "usd": 1.57,
+        "change_24h": -4.52628
+      },
+      {
+        "name": "Bitget Token",
+        "symbol": "BGB",
+        "usd": 1.22,
+        "change_24h": -4.12448
       },
       {
         "name": "Rain",
         "symbol": "RAIN",
-        "usd": 0.0017277,
-        "change_24h": -3.63705
+        "usd": 0.00169784,
+        "change_24h": -3.42879
       },
       {
-        "name": "Algorand",
-        "symbol": "ALGO",
-        "usd": 0.093444,
-        "change_24h": -3.61334
-      },
-      {
-        "name": "Cronos",
-        "symbol": "CRO",
-        "usd": 0.03307164,
-        "change_24h": -2.68189
-      },
-      {
-        "name": "Zcash",
-        "symbol": "ZEC",
-        "usd": 724.47,
-        "change_24h": -2.52865
+        "name": "OKB",
+        "symbol": "OKB",
+        "usd": 83.36,
+        "change_24h": -3.28013
       }
     ]
   },
   "trending": [
     {
-      "name": "Pudgy Penguins",
-      "symbol": "PENGU",
-      "market_cap_rank": 139
+      "name": "Taiko",
+      "symbol": "TAIKO",
+      "market_cap_rank": 723
     },
     {
       "name": "Bitcoin",
@@ -131,29 +131,29 @@
       "market_cap_rank": 1
     },
     {
-      "name": "Sui",
-      "symbol": "SUI",
+      "name": "Pi Network",
+      "symbol": "PI",
+      "market_cap_rank": 75
+    },
+    {
+      "name": "Starknet",
+      "symbol": "STRK",
+      "market_cap_rank": 113
+    },
+    {
+      "name": "Uniswap",
+      "symbol": "UNI",
       "market_cap_rank": 33
     },
     {
-      "name": "Bitway",
-      "symbol": "BTW",
-      "market_cap_rank": 24
+      "name": "OpenEden",
+      "symbol": "EDEN",
+      "market_cap_rank": 350
     },
     {
-      "name": "Pi Network",
-      "symbol": "PI",
-      "market_cap_rank": 82
-    },
-    {
-      "name": "Kaspa",
-      "symbol": "KAS",
-      "market_cap_rank": 79
-    },
-    {
-      "name": "Solana",
-      "symbol": "SOL",
-      "market_cap_rank": 7
+      "name": "Pons",
+      "symbol": "PONS",
+      "market_cap_rank": 234
     }
   ],
   "headlines": [

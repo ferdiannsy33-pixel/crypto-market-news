@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **14 Dec 2026, 04:07 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **14 Dec 2026, 11:56 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,965.00 | ▲ +0.24% |
-| Ethereum (ETH) | $1,481.74 | ▲ +0.95% |
-| Solana (SOL) | $57.53 | ▼ -0.69% |
-| BNB (BNB) | $451.76 | ▲ +0.18% |
-| XRP (XRP) | $0.7852 | ▲ +0.22% |
-| Dogecoin (DOGE) | $0.0480 | ▲ +0.47% |
-| Cardano (ADA) | $0.1241 | ▼ -0.78% |
+| Bitcoin (BTC) | $47,324.00 | ▼ -1.53% |
+| Ethereum (ETH) | $1,473.16 | ▼ -0.07% |
+| Solana (SOL) | $57.96 | ▲ +0.24% |
+| BNB (BNB) | $445.25 | ▼ -1.97% |
+| XRP (XRP) | $0.7852 | ▲ +0.12% |
+| Dogecoin (DOGE) | $0.0482 | ▼ -0.02% |
+| Cardano (ADA) | $0.1252 | ▲ +0.80% |
 
-_Prices as of 13 Dec 2026, 20:48 WIB._
+_Prices as of 14 Dec 2026, 11:56 WIB._
 
-**Fear & Greed Index: 7 (Extreme Fear)**
+**Fear & Greed Index: 6 (Extreme Fear)**
 
-**Total market cap:** $1,781,456,142,819 · **BTC dominance:** 54.2%
+**Total market cap:** $1,766,394,699,057 · **BTC dominance:** 53.9%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Lighter (LIT) | $2.12 | ▲ +10.12% | Bitway (BTW) | $4.36 | ▼ -4.43% |
-| Pi Network (PI) | $0.0573 | ▲ +8.68% | Rain (RAIN) | $0.0017 | ▼ -3.64% |
-| Sky (SKY) | $0.0434 | ▲ +7.30% | Algorand (ALGO) | $0.0934 | ▼ -3.61% |
-| Kaspa (KAS) | $0.0248 | ▲ +6.77% | Cronos (CRO) | $0.0331 | ▼ -2.68% |
-| Ethereum Classic (ETC) | $4.88 | ▲ +5.87% | Zcash (ZEC) | $724.47 | ▼ -2.53% |
+| Pi Network (PI) | $0.0657 | ▲ +21.31% | Bitway (BTW) | $4.16 | ▼ -5.73% |
+| Kaspa (KAS) | $0.0244 | ▲ +7.95% | Pearl (PEARL) | $1.57 | ▼ -4.53% |
+| Ethena (ENA) | $0.1048 | ▲ +6.65% | Bitget Token (BGB) | $1.22 | ▼ -4.12% |
+| Polkadot (DOT) | $0.5734 | ▲ +4.93% | Rain (RAIN) | $0.0017 | ▼ -3.43% |
+| Algorand (ALGO) | $0.0954 | ▲ +4.49% | OKB (OKB) | $83.36 | ▼ -3.28% |
 
 ## Trending now
 
-- Pudgy Penguins (PENGU) (rank #139)
+- Taiko (TAIKO) (rank #723)
 - Bitcoin (BTC) (rank #1)
-- Sui (SUI) (rank #33)
-- Bitway (BTW) (rank #24)
-- Pi Network (PI) (rank #82)
-- Kaspa (KAS) (rank #79)
-- Solana (SOL) (rank #7)
+- Pi Network (PI) (rank #75)
+- Starknet (STRK) (rank #113)
+- Uniswap (UNI) (rank #33)
+- OpenEden (EDEN) (rank #350)
+- Pons (PONS) (rank #234)
 
 ## Latest headlines
 
