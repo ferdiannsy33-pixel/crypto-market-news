@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **14 Dec 2026, 20:15 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **15 Dec 2026, 05:16 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,324.00 | ▼ -1.53% |
-| Ethereum (ETH) | $1,473.16 | ▼ -0.07% |
-| Solana (SOL) | $57.96 | ▲ +0.24% |
-| BNB (BNB) | $445.25 | ▼ -1.97% |
-| XRP (XRP) | $0.7852 | ▲ +0.12% |
-| Dogecoin (DOGE) | $0.0482 | ▼ -0.02% |
-| Cardano (ADA) | $0.1252 | ▲ +0.80% |
+| Bitcoin (BTC) | $46,285.00 | ▼ -2.89% |
+| Ethereum (ETH) | $1,421.44 | ▼ -3.17% |
+| Solana (SOL) | $56.33 | ▼ -1.78% |
+| BNB (BNB) | $439.52 | ▼ -1.99% |
+| XRP (XRP) | $0.7567 | ▼ -3.67% |
+| Dogecoin (DOGE) | $0.0464 | ▼ -2.63% |
+| Cardano (ADA) | $0.1192 | ▼ -3.19% |
 
-_Prices as of 14 Dec 2026, 11:56 WIB._
+_Prices as of 15 Dec 2026, 05:16 WIB._
 
 **Fear & Greed Index: 6 (Extreme Fear)**
 
-**Total market cap:** $1,766,394,699,057 · **BTC dominance:** 53.9%
+**Total market cap:** $1,733,231,196,028 · **BTC dominance:** 53.8%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pi Network (PI) | $0.0657 | ▲ +21.31% | Bitway (BTW) | $4.16 | ▼ -5.73% |
-| Kaspa (KAS) | $0.0244 | ▲ +7.95% | Pearl (PEARL) | $1.57 | ▼ -4.53% |
-| Ethena (ENA) | $0.1048 | ▲ +6.65% | Bitget Token (BGB) | $1.22 | ▼ -4.12% |
-| Polkadot (DOT) | $0.5734 | ▲ +4.93% | Rain (RAIN) | $0.0017 | ▼ -3.43% |
-| Algorand (ALGO) | $0.0954 | ▲ +4.49% | OKB (OKB) | $83.36 | ▼ -3.28% |
+| Cronos (CRO) | $0.0365 | ▲ +11.55% | KuCoin (KCS) | $3.73 | ▼ -12.42% |
+| XDC Network (XDC) | $0.0247 | ▲ +3.36% | Zcash (ZEC) | $656.41 | ▼ -9.23% |
+| MemeCore (M) | $0.5803 | ▲ +2.77% | Midnight (NIGHT) | $0.0350 | ▼ -7.55% |
+| Canton (CC) | $0.0709 | ▲ +1.78% | Kaspa (KAS) | $0.0223 | ▼ -7.22% |
+| 币安人生 (BinanceLife) (币安人生) | $0.4804 | ▲ +1.67% | NEAR Protocol (NEAR) | $2.32 | ▼ -7.17% |
 
 ## Trending now
 
-- Taiko (TAIKO) (rank #723)
+- Zcash (ZEC) (rank #11)
 - Bitcoin (BTC) (rank #1)
-- Pi Network (PI) (rank #75)
-- Starknet (STRK) (rank #113)
-- Uniswap (UNI) (rank #33)
-- OpenEden (EDEN) (rank #350)
-- Pons (PONS) (rank #234)
+- Bittensor (TAO) (rank #45)
+- Mira (MIRA) (rank #838)
+- Pudgy Penguins (PENGU) (rank #144)
+- Pearl (PEARL) (rank #83)
+- Conflux (CFX) (rank #174)
 
 ## Latest headlines
 
@@ -101,7 +101,7 @@ _Headlines as of 14 Dec 2026, 20:15 WIB._
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-14.md)
+- [Today's full digest](digests/2026-12-15.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
