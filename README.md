@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **14 Dec 2026, 11:56 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **14 Dec 2026, 20:15 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,48 +46,50 @@ _Prices as of 14 Dec 2026, 11:56 WIB._
 
 ## Latest headlines
 
-_Headlines as of 14 Dec 2026, 04:07 WIB._
+_Headlines as of 14 Dec 2026, 20:15 WIB._
 
-- [Kalshi asks SCOTUS not to step in yet: State of Crypto](https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto) — _CoinDesk_
-  > The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back to appellate courts, though multiple states have now asked the Supreme 
-- [Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs](https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs) — _CoinDesk_
-  > The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments.
-- [Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks](https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks) — _CoinDesk_
-  > Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same 
-- [Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate](https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate) — _CoinDesk_
-  > Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcin
-- [Ethereum's 25-day staking wait has flipped from getting in to getting out](https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out) — _CoinDesk_
-  > Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade.
-- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [Sports betting reportedly linked to increases in US bankruptcy, suicide](https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > “For the average citizen, online sports betting is inescapable,” the report said.
-- [Australian PM to discuss wave of cyberattacks with AI chiefs at G-20](https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.
-- [Hylo offers 10% bounty to recover funds after $9.86M Solana exploit](https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.
-- [Coinbase chief Armstrong says crypto will become preferred currency of AI](https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.
+- [The bond market is trying to tell us something. Risk assets may not like it](https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it) — _CoinDesk_
+  > Your day-ahead look for Dec. 14, 2026
+- [Cayman Islands court strips BitMart board of power and hands control to provisional liquidators](https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators) — _CoinDesk_
+  > The move halts BitMart's proposed restructuring plan following its July shutdown.
+- [Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports](https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports) — _CoinDesk_
+  > Despite Western sanctions, A7 expanded its operations using crypto exchanges in Kyrgyzstan and Hong Kong.
+- [Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead](https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead) — _CoinDesk_
+  > Your look at what's coming in the week starting Dec. 14.
+- [Live updates: Bitcoin back on defense after snapping 9-week losing streak](https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak) — _CoinDesk_
+  > Markets now see more than an 80% chance of a January Fed hike, while the Bank of England and European Central Bank are both expected to raise rates on Thursday.
+- [UK launches inquiry into stablecoins, digital pound and tokenization](https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.
+- [Vitalik Buterin floats 2-day window to cancel crypto transfers](https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than bank
+- [Bitwise lines up 10 crypto ETPs for Italy’s retail market](https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11.
+- [Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments](https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies.
+- [Worst December in 13 years? Three things to know in Bitcoin this week](https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.
+- [Morning Minute: Washington Turns AI on the Hackers](https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers) — _Decrypt_
+  > Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks.
+- [Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware](https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware) — _Decrypt_
+  > Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6.
+- [Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak](https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak) — _Decrypt_
+  > Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.
+- [Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'](https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility) — _Decrypt_
+  > Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees.
 - [What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix](https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix) — _Decrypt_
   > Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.
-- [How AI Is Hunting Bugs in Crypto Code and Cryptography](https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography) — _Decrypt_
-  > AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.
-- [Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto](https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto) — _Decrypt_
-  > Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.
-- ['I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing](https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing) — _Decrypt_
-  > Lawmakers said they left Huang's closed-door hearing more concerned, as Nvidia pledged to keep ownership of AI systems it supplies overseas.
-- [Morning Minute: Crypto’s Race to Post-Quantum Accelerates](https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates) — _Decrypt_
-  > Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.
-- [Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter](https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068) — _The Block_
-  > Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.
-- [Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT](https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059) — _The Block_
-  > A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.
-- [Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’](https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046) — _The Block_
-  > Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.
-- [Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses](https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042) — _The Block_
-  > Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.
-- [‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds](https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033) — _The Block_
-  > About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: "gg no re see you on x.com."
+- [‘Dots don’t panic’: Michael Saylor’s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak](https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132) — _The Block_
+  > Strategy's latest purchases came during a week that saw bitcoin end a run of nine consecutive weeks of losses.
+- [Etherscan says attackers exploited two Microsoft flaws on some of its servers](https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127) — _The Block_
+  > Etherscan is still investigating the incident to determine the exact scope and potential impact of the Microsoft vulnerabilities.
+- [Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake](https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095) — _The Block_
+  > Bamboo entered voluntary administration as it faces liquidity pressure from the insolvency of a service provider and a market downturn.
+- [South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports](https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087) — _The Block_
+  > Through the partnership, Kbank aims to cut overseas remittance times from several days to seconds or minutes while lowering fees.
+- [Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy](https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073) — _The Block_
+  > The bitcoin OG received 3,901 BTC when the stack was valued at about $35.77 million in 2020., according to onchain data.
+- [Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”](https://bitcoinmagazine.com/videos/cynthia-lummis-parting-warning-to-bitcoiners-the-governments-going-to-be-up-to-no-good) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good” As she prepares to leave the Senate, Cynthia Lummis has a warnin
 - [Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose](https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose The core developers' post-quantum design includes a "tripwire" tha
 - [Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake](https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake) — _Bitcoin Magazine_
@@ -96,8 +98,6 @@ _Headlines as of 14 Dec 2026, 04:07 WIB._
   > Bitcoin Magazine US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act SEC, CFTC and banking agencies are writing crypto rules under existing authority after th
 - [Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer](https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer Aaron van Wirdum, author of The Genesis Book, says the code for a quantum-safe Bit
-- [Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch](https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin) — _Bitcoin Magazine_
-  > Bitcoin Magazine Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch Goldman Sachs ETF Trust asked the SEC on Thursday to withdraw its Bitcoin Premium Income E
 
 ## Archive
 
