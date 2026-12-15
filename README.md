@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **15 Dec 2026, 18:53 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **15 Dec 2026, 23:11 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $46,285.00 | ▼ -2.89% |
-| Ethereum (ETH) | $1,421.44 | ▼ -3.17% |
-| Solana (SOL) | $56.33 | ▼ -1.78% |
-| BNB (BNB) | $439.52 | ▼ -1.99% |
-| XRP (XRP) | $0.7567 | ▼ -3.67% |
-| Dogecoin (DOGE) | $0.0464 | ▼ -2.63% |
-| Cardano (ADA) | $0.1192 | ▼ -3.19% |
+| Bitcoin (BTC) | $44,973.00 | ▼ -4.53% |
+| Ethereum (ETH) | $1,381.71 | ▼ -5.48% |
+| Solana (SOL) | $55.24 | ▼ -4.05% |
+| BNB (BNB) | $431.31 | ▼ -3.64% |
+| XRP (XRP) | $0.7424 | ▼ -3.84% |
+| Dogecoin (DOGE) | $0.0446 | ▼ -5.87% |
+| Cardano (ADA) | $0.1205 | ▼ -1.88% |
 
-_Prices as of 15 Dec 2026, 05:16 WIB._
+_Prices as of 15 Dec 2026, 23:11 WIB._
 
-**Fear & Greed Index: 6 (Extreme Fear)**
+**Fear & Greed Index: 5 (Extreme Fear)**
 
-**Total market cap:** $1,733,231,196,028 · **BTC dominance:** 53.8%
+**Total market cap:** $1,695,350,422,381 · **BTC dominance:** 53.4%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Cronos (CRO) | $0.0365 | ▲ +11.55% | KuCoin (KCS) | $3.73 | ▼ -12.42% |
-| XDC Network (XDC) | $0.0247 | ▲ +3.36% | Zcash (ZEC) | $656.41 | ▼ -9.23% |
-| MemeCore (M) | $0.5803 | ▲ +2.77% | Midnight (NIGHT) | $0.0350 | ▼ -7.55% |
-| Canton (CC) | $0.0709 | ▲ +1.78% | Kaspa (KAS) | $0.0223 | ▼ -7.22% |
-| 币安人生 (BinanceLife) (币安人生) | $0.4804 | ▲ +1.67% | NEAR Protocol (NEAR) | $2.32 | ▼ -7.17% |
+| Algorand (ALGO) | $0.0993 | ▲ +6.77% | Bitway (BTW) | $3.52 | ▼ -16.43% |
+| 币安人生 (BinanceLife) (币安人生) | $0.4845 | ▲ +3.18% | Zcash (ZEC) | $610.27 | ▼ -13.22% |
+| Monero (XMR) | $350.66 | ▲ +2.04% | Pi Network (PI) | $0.0519 | ▼ -9.17% |
+| Canton (CC) | $0.0728 | ▲ +1.71% | Cronos (CRO) | $0.0335 | ▼ -8.48% |
+| JUST (JST) | $0.1543 | ▲ +0.77% | Pieverse (PIEVERSE) | $4.55 | ▼ -8.37% |
 
 ## Trending now
 
 - Zcash (ZEC) (rank #11)
 - Bitcoin (BTC) (rank #1)
-- Bittensor (TAO) (rank #45)
-- Mira (MIRA) (rank #838)
-- Pudgy Penguins (PENGU) (rank #144)
-- Pearl (PEARL) (rank #83)
-- Conflux (CFX) (rank #174)
+- Starknet (STRK) (rank #106)
+- Hyperliquid (HYPE) (rank #10)
+- NEAR Protocol (NEAR) (rank #24)
+- Solana (SOL) (rank #7)
+- Algorand (ALGO) (rank #67)
 
 ## Latest headlines
 
