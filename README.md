@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **15 Dec 2026, 05:16 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **15 Dec 2026, 18:53 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,58 +46,58 @@ _Prices as of 15 Dec 2026, 05:16 WIB._
 
 ## Latest headlines
 
-_Headlines as of 14 Dec 2026, 20:15 WIB._
+_Headlines as of 15 Dec 2026, 18:53 WIB._
 
-- [The bond market is trying to tell us something. Risk assets may not like it](https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it) — _CoinDesk_
-  > Your day-ahead look for Dec. 14, 2026
-- [Cayman Islands court strips BitMart board of power and hands control to provisional liquidators](https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators) — _CoinDesk_
-  > The move halts BitMart's proposed restructuring plan following its July shutdown.
-- [Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports](https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports) — _CoinDesk_
-  > Despite Western sanctions, A7 expanded its operations using crypto exchanges in Kyrgyzstan and Hong Kong.
-- [Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead](https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead) — _CoinDesk_
-  > Your look at what's coming in the week starting Dec. 14.
-- [Live updates: Bitcoin back on defense after snapping 9-week losing streak](https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak) — _CoinDesk_
-  > Markets now see more than an 80% chance of a January Fed hike, while the Bank of England and European Central Bank are both expected to raise rates on Thursday.
-- [UK launches inquiry into stablecoins, digital pound and tokenization](https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.
-- [Vitalik Buterin floats 2-day window to cancel crypto transfers](https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than bank
-- [Bitwise lines up 10 crypto ETPs for Italy’s retail market](https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11.
-- [Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments](https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies.
-- [Worst December in 13 years? Three things to know in Bitcoin this week](https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.
-- [Morning Minute: Washington Turns AI on the Hackers](https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers) — _Decrypt_
-  > Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks.
-- [Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware](https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware) — _Decrypt_
-  > Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6.
-- [Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak](https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak) — _Decrypt_
-  > Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.
-- [Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'](https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility) — _Decrypt_
-  > Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees.
-- [What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix](https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix) — _Decrypt_
-  > Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.
-- [‘Dots don’t panic’: Michael Saylor’s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak](https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132) — _The Block_
-  > Strategy's latest purchases came during a week that saw bitcoin end a run of nine consecutive weeks of losses.
-- [Etherscan says attackers exploited two Microsoft flaws on some of its servers](https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127) — _The Block_
-  > Etherscan is still investigating the incident to determine the exact scope and potential impact of the Microsoft vulnerabilities.
-- [Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake](https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095) — _The Block_
-  > Bamboo entered voluntary administration as it faces liquidity pressure from the insolvency of a service provider and a market downturn.
-- [South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports](https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087) — _The Block_
-  > Through the partnership, Kbank aims to cut overseas remittance times from several days to seconds or minutes while lowering fees.
-- [Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy](https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073) — _The Block_
-  > The bitcoin OG received 3,901 BTC when the stack was valued at about $35.77 million in 2020., according to onchain data.
-- [Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”](https://bitcoinmagazine.com/videos/cynthia-lummis-parting-warning-to-bitcoiners-the-governments-going-to-be-up-to-no-good) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good” As she prepares to leave the Senate, Cynthia Lummis has a warnin
-- [Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose](https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose The core developers' post-quantum design includes a "tripwire" tha
-- [Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake](https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake The Fed hiked again, and Keith McCullough calls it a classic rear-view policy mista
-- [US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act](https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto) — _Bitcoin Magazine_
-  > Bitcoin Magazine US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act SEC, CFTC and banking agencies are writing crypto rules under existing authority after th
-- [Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer](https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer Aaron van Wirdum, author of The Genesis Book, says the code for a quantum-safe Bit
+- [Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain](https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain) — _CoinDesk_
+  > The dollar is on track for an eighth straight weekly gain as the pound, euro and yen weaken. Gold rises more than 1%.
+- [Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows](https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows) — _CoinDesk_
+  > Amazon and Meta secured longer payment terms as they develop alternatives to Nvidia’s chips and face pressure over rising AI spending.
+- [Quantum computers are prone to errors. Researchers may have a way to fix that.](https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that) — _CoinDesk_
+  > A technique suggested by MIT could help quantum computers overcome the noise that stand in the way of practical machines.
+- [Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news](https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news) — _CoinDesk_
+  > Bitcoin slid below $44,000 as the dollar's continued rally signaled tighter global financial conditions.
+- [Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule](https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule) — _CoinDesk_
+  > The states objected in federal court to the federal derivatives regulator's new framework for deciding whether event contracts are good for the public.
+- [Euroclear, French central bank launch tokenized debt in $322B market](https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.
+- [Perpetuals targets perps trading losses with mandatory stop-loss contracts](https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.
+- [EU regulator urges crypto users to avoid unauthorized providers](https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.
+- [Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK](https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.
+- [Bitcoin falls below $45K as tech sell-off spreads to Asia](https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.
+- [Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms](https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms) — _Decrypt_
+  > Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.
+- [Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims](https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims) — _Decrypt_
+  > French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.
+- [Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto](https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto) — _Decrypt_
+  > Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.
+- [Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.](https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto) — _Decrypt_
+  > Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a "family member" raised concerns about p
+- [Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors](https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors) — _Decrypt_
+  > Comptroller Jonathan Gould's agency began taking stablecoin charter applications and waivers Monday, giving issuers roughly five weeks to file before the GENIUS Act's January 18 co
+- [Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch](https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300) — _The Block_
+  > Zama launched its confidentiality protocol on BNB Smart Chain testnet ahead of a planned mainnet rollout in 2027.
+- [Circle sets March 2027 target to make USDC, core product keys quantum-safe](https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418) — _The Block_
+  > Circle outlined three principles guiding its post-quantum roadmap: crypto-agility, hybrid verification, and backwards compatibility.
+- [Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting](https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411) — _The Block_
+  > Bitcoin dropped its lowest level in nine days, while a broader sell-off swept across US and Asian equities amid macro uncertainty.
+- [Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof](https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403) — _The Block_
+  > Buterin noted that upgrading beyond a 160-bit width would be 'overkill' that would require the network to change its address format.
+- [Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359) — _The Block_
+  > In today's newsletter, Jack Mallers opposes freezing Satoshi's $47 billion bitcoin stash; dormant bitcoin whale moves $186 million after six years; and more.
+- [Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows](https://bitcoinmagazine.com/news/strategy-mstr-and-strive-asst-sink) — _Bitcoin Magazine_
+  > Bitcoin Magazine Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows Strategy closed at $59.05 on Monday, its lowest close since Feb. 8, 2024, while S
+- [Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain](https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000) — _Bitcoin Magazine_
+  > Bitcoin Magazine Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain The bitcoin price dropped to $45,000 at 5:48 p.m. ET Monday, its lowest level since Dec
+- [Dr. Komal Sri-Kumar: Fed “Pretending” Inflation is Fixed, Sees Large Correction for AI Stocks](https://bitcoinmagazine.com/videos/dr-komal-sri-kumar-fed-pretending-inflation-is-fixed-sees-large-correction-for-ai-stocks) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Dr. Komal Sri-Kumar: Fed “Pretending” Inflation is Fixed, Sees Large Correction for AI Stocks Economist Dr. This post Dr. Komal Sri-Kumar: Fed “Pretending” 
+- [Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market is Next](https://bitcoinmagazine.com/videos/bloomberg-analyst-who-called-bitcoins-50-crash-the-stock-market-is-next) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market is Next Bloomberg Intelligence strategist Mike McGlone turned bearish on Bitcoin near the
+- [Sen. Lummis Warns Bitcoiners the Government Is ‘Going to Be Up to No Good’](https://bitcoinmagazine.com/news/sen-lummis-warns-bitcoiners-the-government) — _Bitcoin Magazine_
+  > Bitcoin Magazine Sen. Lummis Warns Bitcoiners the Government Is &#8216;Going to Be Up to No Good&#8217; Cynthia Lummis, whose Senate term ends Jan. 3, 2027, spoke to Bitcoin Magazi
 
 ## Archive
 
