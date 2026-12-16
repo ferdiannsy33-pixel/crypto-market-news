@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **15 Dec 2026, 23:11 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **16 Dec 2026, 12:43 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,62 +46,62 @@ _Prices as of 15 Dec 2026, 23:11 WIB._
 
 ## Latest headlines
 
-_Headlines as of 15 Dec 2026, 18:53 WIB._
+_Headlines as of 16 Dec 2026, 12:43 WIB._
 
-- [Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain](https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain) — _CoinDesk_
-  > The dollar is on track for an eighth straight weekly gain as the pound, euro and yen weaken. Gold rises more than 1%.
-- [Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows](https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows) — _CoinDesk_
-  > Amazon and Meta secured longer payment terms as they develop alternatives to Nvidia’s chips and face pressure over rising AI spending.
-- [Quantum computers are prone to errors. Researchers may have a way to fix that.](https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that) — _CoinDesk_
-  > A technique suggested by MIT could help quantum computers overcome the noise that stand in the way of practical machines.
-- [Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news](https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news) — _CoinDesk_
-  > Bitcoin slid below $44,000 as the dollar's continued rally signaled tighter global financial conditions.
-- [Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule](https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule) — _CoinDesk_
-  > The states objected in federal court to the federal derivatives regulator's new framework for deciding whether event contracts are good for the public.
-- [Euroclear, French central bank launch tokenized debt in $322B market](https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.
-- [Perpetuals targets perps trading losses with mandatory stop-loss contracts](https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.
-- [EU regulator urges crypto users to avoid unauthorized providers](https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.
-- [Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK](https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.
-- [Bitcoin falls below $45K as tech sell-off spreads to Asia](https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.
-- [Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms](https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms) — _Decrypt_
-  > Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.
-- [Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims](https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims) — _Decrypt_
-  > French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.
-- [Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto](https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto) — _Decrypt_
-  > Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.
-- [Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.](https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto) — _Decrypt_
-  > Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a "family member" raised concerns about p
-- [Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors](https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors) — _Decrypt_
-  > Comptroller Jonathan Gould's agency began taking stablecoin charter applications and waivers Monday, giving issuers roughly five weeks to file before the GENIUS Act's January 18 co
-- [Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch](https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300) — _The Block_
-  > Zama launched its confidentiality protocol on BNB Smart Chain testnet ahead of a planned mainnet rollout in 2027.
-- [Circle sets March 2027 target to make USDC, core product keys quantum-safe](https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418) — _The Block_
-  > Circle outlined three principles guiding its post-quantum roadmap: crypto-agility, hybrid verification, and backwards compatibility.
-- [Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting](https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411) — _The Block_
-  > Bitcoin dropped its lowest level in nine days, while a broader sell-off swept across US and Asian equities amid macro uncertainty.
-- [Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof](https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403) — _The Block_
-  > Buterin noted that upgrading beyond a 160-bit width would be 'overkill' that would require the network to change its address format.
-- [Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359) — _The Block_
-  > In today's newsletter, Jack Mallers opposes freezing Satoshi's $47 billion bitcoin stash; dormant bitcoin whale moves $186 million after six years; and more.
-- [Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows](https://bitcoinmagazine.com/news/strategy-mstr-and-strive-asst-sink) — _Bitcoin Magazine_
-  > Bitcoin Magazine Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows Strategy closed at $59.05 on Monday, its lowest close since Feb. 8, 2024, while S
-- [Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain](https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000) — _Bitcoin Magazine_
-  > Bitcoin Magazine Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain The bitcoin price dropped to $45,000 at 5:48 p.m. ET Monday, its lowest level since Dec
-- [Dr. Komal Sri-Kumar: Fed “Pretending” Inflation is Fixed, Sees Large Correction for AI Stocks](https://bitcoinmagazine.com/videos/dr-komal-sri-kumar-fed-pretending-inflation-is-fixed-sees-large-correction-for-ai-stocks) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Dr. Komal Sri-Kumar: Fed “Pretending” Inflation is Fixed, Sees Large Correction for AI Stocks Economist Dr. This post Dr. Komal Sri-Kumar: Fed “Pretending” 
-- [Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market is Next](https://bitcoinmagazine.com/videos/bloomberg-analyst-who-called-bitcoins-50-crash-the-stock-market-is-next) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market is Next Bloomberg Intelligence strategist Mike McGlone turned bearish on Bitcoin near the
-- [Sen. Lummis Warns Bitcoiners the Government Is ‘Going to Be Up to No Good’](https://bitcoinmagazine.com/news/sen-lummis-warns-bitcoiners-the-government) — _Bitcoin Magazine_
-  > Bitcoin Magazine Sen. Lummis Warns Bitcoiners the Government Is &#8216;Going to Be Up to No Good&#8217; Cynthia Lummis, whose Senate term ends Jan. 3, 2027, spoke to Bitcoin Magazi
+- [Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks](https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks) — _CoinDesk_
+  > Michael Saylor's firm lowered the bitcoin price needed to match its net debt and preferred obligations by 36% since May, unwinding an earlier preferred-stock sale through common sh
+- [U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action](https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action) — _CoinDesk_
+  > Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely ready to join the digital assets sector in nonstop activity.
+- [WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization](https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization) — _CoinDesk_
+  > The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs.
+- [U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty](https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty) — _CoinDesk_
+  > In a hearing, Elizabeth Warren questioned the OCC chief over his agency's decision to give a banking charter to the president's crypto business.
+- [Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product](https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product) — _CoinDesk_
+  > The disclosure comes as Gemini shares touched a record low of $1.08, down nearly 98% from their September 2025 peak.
+- [Crypto insurers could scrutinize post-quantum plans at next renewals](https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.
+- [Ava Labs CEO denies promoting prediction markets amid Turkey probe](https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among accounts allegedly used by suspects to direct users to prediction markets.
+- [Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says](https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.
+- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+- [Bitcoin dormant for 15 years moves at record pace: Galaxy](https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.
+- [xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead](https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead) — _Decrypt_
+  > The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding.
+- [Zcash Is Preparing to Go Quantum-Resistant: Here's How](https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet) — _Decrypt_
+  > The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retir
+- [Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell](https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips) — _Decrypt_
+  > The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of re
+- [Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal](https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal) — _Decrypt_
+  > Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally
+- [The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain](https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain) — _Decrypt_
+  > The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actu
+- [Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more](https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704) — _The Block_
+  > In today's newsletter, share of bitcoin supply held at a loss hits 11-year high; senators step up scrutiny of World Liberty Financial's bank charter; and more.
+- [US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal](https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725) — _The Block_
+  > Last year, a jury convicted Storm of conspiracy to operate an unlicensed money-transmitting business, but failed to decide on other counts.
+- [Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues](https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716) — _The Block_
+  > Michigan has reached a settlement with Kalshi that resolves a contempt motion alleging the platform violated a preliminary injunction.
+- [The quantum sell-off and what’s next for crypto liquid funds](https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072) — _The Block_
+  > The quantum sell-off sent bitcoin down nearly 30% in three days. I asked crypto liquid fund managers how they're positioned, how they see the risk and what they're watching next.
+- [DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar](https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701) — _The Block_
+  > The U.S. also sanctioned Laos Mobile for allegedly providing internet services to crypto scam centers.
+- [Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe](https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe Yale cryptographer and Espresso Systems CEO Ben Fisch reveals how to make Bitcoin qu
+- [StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027](https://bitcoinmagazine.com/videos/stonexs-mark-palmer-mstr-435-buy-rating-intact-sees-significant-rebound-in-2027) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027 StoneX senior analyst Mark Palmer keeps his $435 Strategy (MSTR) pric
+- [New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029](https://bitcoinmagazine.com/news/new-york-feds-williams-sees-tightening) — _Bitcoin Magazine_
+  > Bitcoin Magazine New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029 New York Fed President John Williams said his outlook assumes “some further tightening
+- [Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets](https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Lyn Alden on Bitcoin &amp; AI Hacking’s Threat to Markets Lyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, 
+- [Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS](https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins) — _Bitcoin Magazine_
+  > Bitcoin Magazine Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS The first installment of a Nakamoto and UTXO research series said about 7.16 
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-15.md)
+- [Today's full digest](digests/2026-12-16.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
