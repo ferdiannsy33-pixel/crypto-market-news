@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-16T07:45:54Z",
-  "updated_at_wib": "2026-12-16 14:45 WIB",
+  "updated_at_utc": "2026-12-16T16:53:33Z",
+  "updated_at_wib": "2026-12-16 23:53 WIB",
   "prices_updated_at_wib": "16 Dec 2026, 14:45 WIB",
-  "news_updated_at_wib": "16 Dec 2026, 12:43 WIB",
+  "news_updated_at_wib": "16 Dec 2026, 23:53 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,73 +159,87 @@
   "headlines": [
     {
       "source": "CoinDesk",
-      "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
-      "link": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
-      "desc": "Michael Saylor's firm lowered the bitcoin price needed to match its net debt and preferred obligations by 36% since May, unwinding an earlier preferred-stock sale through common sh",
-      "published": "Wed, 16 Dec 2026 03:20:01 +0000"
+      "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
+      "link": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
+      "desc": "",
+      "published": "Wed, 16 Dec 2026 16:01:47 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
-      "desc": "Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely ready to join the digital assets sector in nonstop activity.",
-      "published": "Tue, 15 Dec 2026 21:19:08 +0000"
+      "title": "Crypto Long & Short: Pre-IPO perpetuals called Anthropic’s open within 0.2%",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
+      "desc": "Anthropic pre-IPO perpetuals traded within 0.2% of the stock’s opening price in the last minute before its first trade, closer than SpaceX’s perpetuals came. Martin Gaspar of Falco",
+      "published": "Wed, 16 Dec 2026 16:00:00 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-      "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-      "desc": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs.",
-      "published": "Tue, 15 Dec 2026 17:43:48 +0000"
+      "title": "Bitcoin's obituaries are back, and that's a good thing",
+      "link": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
+      "desc": "Failed rallies and a 68% drop mirror 2018 and 2022, while the sellers, the new owners and December's encryption scare point to a market further along than it looks, argues Onramp C",
+      "published": "Wed, 16 Dec 2026 14:00:00 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
-      "desc": "In a hearing, Elizabeth Warren questioned the OCC chief over his agency's decision to give a banking charter to the president's crypto business.",
-      "published": "Tue, 15 Dec 2026 17:35:46 +0000"
+      "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
+      "link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
+      "desc": "Investigators examined 17 prediction markets handling $185.7 billion in global volume, blocking access to multiple related websites.",
+      "published": "Wed, 16 Dec 2026 13:13:29 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-      "link": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
-      "desc": "The disclosure comes as Gemini shares touched a record low of $1.08, down nearly 98% from their September 2025 peak.",
-      "published": "Tue, 15 Dec 2026 17:03:53 +0000"
+      "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+      "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
+      "desc": "Coinbase is rolling out tokens backed by 11 BlackRock ETFs, giving investors access to a broader range of assets through blockchain-based markets.",
+      "published": "Wed, 16 Dec 2026 13:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-      "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.",
-      "published": "Wed, 16 Dec 2026 04:32:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-      "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among accounts allegedly used by suspects to direct users to prediction markets.",
-      "published": "Wed, 16 Dec 2026 03:29:45 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
-      "published": "Wed, 16 Dec 2026 01:55:33 +0000"
+      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
+      "published": "Wed, 16 Dec 2026 16:24:15 +0000"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Tue, 15 Dec 2026 22:31:49 +0000"
+      "published": "Wed, 16 Dec 2026 13:44:09 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
-      "published": "Tue, 15 Dec 2026 22:02:20 +0000"
+      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+      "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
+      "published": "Wed, 16 Dec 2026 13:15:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+      "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
+      "published": "Wed, 16 Dec 2026 13:05:34 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
+      "published": "Wed, 16 Dec 2026 10:26:07 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+      "desc": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
+      "published": "Wed, 16 Dec 2026 16:18:09 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+      "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+      "desc": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified ex",
+      "published": "Wed, 16 Dec 2026 13:01:02 +0000"
     },
     {
       "source": "Decrypt",
@@ -249,53 +263,67 @@
       "published": "Tue, 15 Dec 2026 20:26:28 +0000"
     },
     {
-      "source": "Decrypt",
-      "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-      "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-      "desc": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally",
-      "published": "Tue, 15 Dec 2026 19:16:03 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-      "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-      "desc": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actu",
-      "published": "Tue, 15 Dec 2026 18:46:03 +0000"
+      "source": "The Block",
+      "title": "Stablecoin Supply Lowest Level Since 2025",
+      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
+      "desc": "Stay Calm and Hyperliquid on Hyperliquid volume contracted sharply after posting a record-high-volume week on November 30th, with more than $108 billion in volume. This week, the e",
+      "published": "Wed, 16 Dec 2026 16:45:04 +0000"
     },
     {
       "source": "The Block",
-      "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-      "desc": "In today's newsletter, share of bitcoin supply held at a loss hits 11-year high; senators step up scrutiny of World Liberty Financial's bank charter; and more.",
-      "published": "Wed, 16 Dec 2026 05:40:00 +0000"
+      "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+      "desc": "Three exploits on Initia since late October have resulted in roughly $6.8 million in losses.",
+      "published": "Wed, 16 Dec 2026 16:07:03 +0000"
     },
     {
       "source": "The Block",
-      "title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal",
-      "link": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
-      "desc": "Last year, a jury convicted Storm of conspiracy to operate an unlicensed money-transmitting business, but failed to decide on other counts.",
-      "published": "Wed, 16 Dec 2026 04:23:00 +0000"
+      "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+      "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+      "desc": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
+      "published": "Wed, 16 Dec 2026 15:15:50 +0000"
     },
     {
       "source": "The Block",
-      "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
-      "link": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
-      "desc": "Michigan has reached a settlement with Kalshi that resolves a contempt motion alleging the platform violated a preliminary injunction.",
-      "published": "Wed, 16 Dec 2026 03:49:09 +0000"
+      "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
+      "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+      "desc": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
+      "published": "Wed, 16 Dec 2026 14:00:00 +0000"
     },
     {
       "source": "The Block",
-      "title": "The quantum sell-off and what’s next for crypto liquid funds",
-      "link": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
-      "desc": "The quantum sell-off sent bitcoin down nearly 30% in three days. I asked crypto liquid fund managers how they're positioned, how they see the risk and what they're watching next.",
-      "published": "Wed, 16 Dec 2026 01:25:00 +0000"
+      "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+      "desc": "Research generated largely by OpenAI's Codex claimed a theoretical advance in breaking elliptic curve cryptography used by Bitcoin.",
+      "published": "Wed, 16 Dec 2026 13:55:46 +0000"
     },
     {
-      "source": "The Block",
-      "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
-      "link": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
-      "desc": "The U.S. also sanctioned Laos Mobile for allegedly providing internet services to crypto scam centers.",
-      "published": "Tue, 15 Dec 2026 21:56:53 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
+      "link": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
+      "desc": "Bitcoin Magazine AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat Kaiyi Zhang of Tsinghua University posted a preprint, built wit",
+      "published": "Wed, 16 Dec 2026 16:44:54 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
+      "link": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
+      "desc": "Bitcoin Magazine Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base Coinbase added 11 tokens referencing BlackRock’s iShares ETFs to its tokenized",
+      "published": "Wed, 16 Dec 2026 14:58:00 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
+      "link": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
+      "desc": "Bitcoin Magazine Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on ",
+      "published": "Wed, 16 Dec 2026 14:16:01 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
+      "desc": "Bitcoin Magazine Bitcoin Price Falls Near $43,000 as ETF Outflows Continue The bitcoin price fell to $43,359.64 at 4:18 a.m. ET Wednesday, breaking below Tuesday’s overnight low of",
+      "published": "Wed, 16 Dec 2026 14:07:18 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -303,34 +331,6 @@
       "link": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
       "desc": "&#9654;Bitcoin Magazine Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe Yale cryptographer and Espresso Systems CEO Ben Fisch reveals how to make Bitcoin qu",
       "published": "Tue, 15 Dec 2026 23:00:52 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027",
-      "link": "https://bitcoinmagazine.com/videos/stonexs-mark-palmer-mstr-435-buy-rating-intact-sees-significant-rebound-in-2027",
-      "desc": "&#9654;Bitcoin Magazine StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027 StoneX senior analyst Mark Palmer keeps his $435 Strategy (MSTR) pric",
-      "published": "Tue, 15 Dec 2026 21:00:14 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029",
-      "link": "https://bitcoinmagazine.com/news/new-york-feds-williams-sees-tightening",
-      "desc": "Bitcoin Magazine New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029 New York Fed President John Williams said his outlook assumes “some further tightening",
-      "published": "Tue, 15 Dec 2026 20:58:32 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets",
-      "link": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
-      "desc": "&#9654;Bitcoin Magazine Lyn Alden on Bitcoin &amp; AI Hacking’s Threat to Markets Lyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, ",
-      "published": "Tue, 15 Dec 2026 20:00:53 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS",
-      "link": "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins",
-      "desc": "Bitcoin Magazine Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS The first installment of a Nakamoto and UTXO research series said about 7.16 ",
-      "published": "Tue, 15 Dec 2026 17:36:07 +0000"
     }
   ]
 }
