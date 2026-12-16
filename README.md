@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **16 Dec 2026, 12:43 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **16 Dec 2026, 14:45 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $44,973.00 | ▼ -4.53% |
-| Ethereum (ETH) | $1,381.71 | ▼ -5.48% |
-| Solana (SOL) | $55.24 | ▼ -4.05% |
-| BNB (BNB) | $431.31 | ▼ -3.64% |
-| XRP (XRP) | $0.7424 | ▼ -3.84% |
-| Dogecoin (DOGE) | $0.0446 | ▼ -5.87% |
-| Cardano (ADA) | $0.1205 | ▼ -1.88% |
+| Bitcoin (BTC) | $44,505.00 | ▲ +0.41% |
+| Ethereum (ETH) | $1,395.62 | ▲ +1.91% |
+| Solana (SOL) | $55.60 | ▲ +0.72% |
+| BNB (BNB) | $432.35 | ▲ +2.43% |
+| XRP (XRP) | $0.7439 | ▲ +0.90% |
+| Dogecoin (DOGE) | $0.0445 | ▼ -0.06% |
+| Cardano (ADA) | $0.1208 | ▲ +2.91% |
 
-_Prices as of 15 Dec 2026, 23:11 WIB._
+_Prices as of 16 Dec 2026, 14:45 WIB._
 
-**Fear & Greed Index: 5 (Extreme Fear)**
+**Fear & Greed Index: 6 (Extreme Fear)**
 
-**Total market cap:** $1,695,350,422,381 · **BTC dominance:** 53.4%
+**Total market cap:** $1,687,126,149,099 · **BTC dominance:** 53.0%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Algorand (ALGO) | $0.0993 | ▲ +6.77% | Bitway (BTW) | $3.52 | ▼ -16.43% |
-| 币安人生 (BinanceLife) (币安人生) | $0.4845 | ▲ +3.18% | Zcash (ZEC) | $610.27 | ▼ -13.22% |
-| Monero (XMR) | $350.66 | ▲ +2.04% | Pi Network (PI) | $0.0519 | ▼ -9.17% |
-| Canton (CC) | $0.0728 | ▲ +1.71% | Cronos (CRO) | $0.0335 | ▼ -8.48% |
-| JUST (JST) | $0.1543 | ▲ +0.77% | Pieverse (PIEVERSE) | $4.55 | ▼ -8.37% |
+| Pearl (PEARL) | $1.63 | ▲ +14.39% | KuCoin (KCS) | $2.90 | ▼ -13.13% |
+| Venice Token (VVV) | $23.86 | ▲ +12.74% | MemeCore (M) | $0.5476 | ▼ -8.70% |
+| Lighter (LIT) | $2.15 | ▲ +11.18% | Pieverse (PIEVERSE) | $4.37 | ▼ -7.78% |
+| Litecoin (LTC) | $42.04 | ▲ +8.12% | Mantle (MNT) | $0.2060 | ▼ -5.77% |
+| Hyperliquid (HYPE) | $63.56 | ▲ +6.81% | Bitway (BTW) | $3.84 | ▼ -5.28% |
 
 ## Trending now
 
-- Zcash (ZEC) (rank #11)
 - Bitcoin (BTC) (rank #1)
-- Starknet (STRK) (rank #106)
-- Hyperliquid (HYPE) (rank #10)
+- Lighter (LIT) (rank #88)
+- Pons (PONS) (rank #230)
+- Zcash (ZEC) (rank #11)
+- Peanut the Squirrel (PNUT) (rank #974)
+- Frax (prev. FXS) (FRAX) (rank #437)
 - NEAR Protocol (NEAR) (rank #24)
-- Solana (SOL) (rank #7)
-- Algorand (ALGO) (rank #67)
 
 ## Latest headlines
 
