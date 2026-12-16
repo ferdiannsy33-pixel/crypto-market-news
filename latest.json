@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-16T18:48:37Z",
-  "updated_at_wib": "2026-12-17 01:48 WIB",
+  "updated_at_utc": "2026-12-16T23:52:19Z",
+  "updated_at_wib": "2026-12-17 06:52 WIB",
   "prices_updated_at_wib": "17 Dec 2026, 01:48 WIB",
-  "news_updated_at_wib": "16 Dec 2026, 23:53 WIB",
+  "news_updated_at_wib": "17 Dec 2026, 06:52 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,108 +159,129 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+      "link": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
+      "desc": "The incoming Speaker of the House, Hakeem Jeffries, circulated a document that he says will form the backbone of the new legislative agenda for AI.",
+      "published": "Wed, 16 Dec 2026 21:13:58 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
+      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
+      "desc": "The Ohio Democrat will run the Senate Agriculture Committee, which will play a major role in overseeing the CFTC's crypto and prediction market efforts.",
+      "published": "Wed, 16 Dec 2026 18:50:08 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "For the first time in three years, bitcoin is falling harder than other coins",
+      "link": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+      "desc": "Quantum-computing fears and rising rates have hit every major token, but bitcoin has fallen hardest. Since at least mid-2024, that hasn’t happened in a sharp downturn.",
+      "published": "Wed, 16 Dec 2026 18:22:25 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
+      "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
+      "desc": "Prosecutors plan to use the proceeds for Ukraine's defense and to compensate victims of a hacking group accused of causing over $100 million in losses.",
+      "published": "Wed, 16 Dec 2026 17:53:34 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
       "link": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
       "desc": "",
       "published": "Wed, 16 Dec 2026 16:01:47 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "Crypto Long & Short: Pre-IPO perpetuals called Anthropic’s open within 0.2%",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
-      "desc": "Anthropic pre-IPO perpetuals traded within 0.2% of the stock’s opening price in the last minute before its first trade, closer than SpaceX’s perpetuals came. Martin Gaspar of Falco",
-      "published": "Wed, 16 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin's obituaries are back, and that's a good thing",
-      "link": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
-      "desc": "Failed rallies and a 68% drop mirror 2018 and 2022, while the sellers, the new owners and December's encryption scare point to a market further along than it looks, argues Onramp C",
-      "published": "Wed, 16 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
-      "link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
-      "desc": "Investigators examined 17 prediction markets handling $185.7 billion in global volume, blocking access to multiple related websites.",
-      "published": "Wed, 16 Dec 2026 13:13:29 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
-      "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-      "desc": "Coinbase is rolling out tokens backed by 11 BlackRock ETFs, giving investors access to a broader range of assets through blockchain-based markets.",
-      "published": "Wed, 16 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
-      "published": "Wed, 16 Dec 2026 16:24:15 +0000"
-    },
-    {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Wed, 16 Dec 2026 13:44:09 +0000"
+      "published": "Wed, 16 Dec 2026 22:18:37 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-      "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
-      "published": "Wed, 16 Dec 2026 13:15:00 +0000"
+      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+      "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+      "published": "Wed, 16 Dec 2026 21:44:46 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-      "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
-      "published": "Wed, 16 Dec 2026 13:05:34 +0000"
+      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+      "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
+      "published": "Wed, 16 Dec 2026 21:19:53 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-      "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
-      "published": "Wed, 16 Dec 2026 10:26:07 +0000"
+      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
+      "published": "Wed, 16 Dec 2026 20:20:56 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+      "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
+      "published": "Wed, 16 Dec 2026 18:54:11 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-      "desc": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
-      "published": "Wed, 16 Dec 2026 16:18:09 +0000"
+      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+      "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+      "desc": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped abi",
+      "published": "Wed, 16 Dec 2026 22:15:02 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-      "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-      "desc": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified ex",
-      "published": "Wed, 16 Dec 2026 13:01:02 +0000"
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+      "desc": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing a",
+      "published": "Wed, 16 Dec 2026 20:36:03 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-      "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-      "desc": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding.",
-      "published": "Tue, 15 Dec 2026 22:32:00 +0000"
+      "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+      "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+      "desc": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the d",
+      "published": "Wed, 16 Dec 2026 19:46:03 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-      "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
-      "desc": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retir",
-      "published": "Tue, 15 Dec 2026 20:46:03 +0000"
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+      "desc": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
+      "published": "Wed, 16 Dec 2026 19:17:12 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-      "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
-      "desc": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of re",
-      "published": "Tue, 15 Dec 2026 20:26:28 +0000"
+      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+      "desc": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate ",
+      "published": "Wed, 16 Dec 2026 18:19:29 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+      "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+      "desc": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
+      "published": "Wed, 16 Dec 2026 22:35:09 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+      "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+      "desc": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.",
+      "published": "Wed, 16 Dec 2026 19:21:42 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+      "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+      "desc": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
+      "published": "Wed, 16 Dec 2026 18:12:13 +0000"
     },
     {
       "source": "The Block",
@@ -277,60 +298,39 @@
       "published": "Wed, 16 Dec 2026 16:07:03 +0000"
     },
     {
-      "source": "The Block",
-      "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
-      "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-      "desc": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
-      "published": "Wed, 16 Dec 2026 15:15:50 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
-      "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-      "desc": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
-      "published": "Wed, 16 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
-      "desc": "Research generated largely by OpenAI's Codex claimed a theoretical advance in breaking elliptic curve cryptography used by Bitcoin.",
-      "published": "Wed, 16 Dec 2026 13:55:46 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
+      "link": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
+      "desc": "&#9654;Bitcoin Magazine Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shoc",
+      "published": "Wed, 16 Dec 2026 21:30:12 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
-      "link": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
-      "desc": "Bitcoin Magazine AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat Kaiyi Zhang of Tsinghua University posted a preprint, built wit",
-      "published": "Wed, 16 Dec 2026 16:44:54 +0000"
+      "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
+      "link": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
+      "desc": "&#9654;Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bott",
+      "published": "Wed, 16 Dec 2026 21:00:20 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
-      "link": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
-      "desc": "Bitcoin Magazine Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base Coinbase added 11 tokens referencing BlackRock’s iShares ETFs to its tokenized",
-      "published": "Wed, 16 Dec 2026 14:58:00 +0000"
+      "title": "Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC",
+      "link": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
+      "desc": "Bitcoin Magazine Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC Senate Democrats chose Sherrod Brown to lead the Agricul",
+      "published": "Wed, 16 Dec 2026 20:15:35 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
-      "link": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
-      "desc": "Bitcoin Magazine Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on ",
-      "published": "Wed, 16 Dec 2026 14:16:01 +0000"
+      "title": "Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event",
+      "link": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
+      "desc": "&#9654;Bitcoin Magazine Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event Strive Chairman and CEO Matt Cole explains why Bitcoin's quantum-resistant upgrade will be a \"buy the ne",
+      "published": "Wed, 16 Dec 2026 20:10:37 +0000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
-      "desc": "Bitcoin Magazine Bitcoin Price Falls Near $43,000 as ETF Outflows Continue The bitcoin price fell to $43,359.64 at 4:18 a.m. ET Wednesday, breaking below Tuesday’s overnight low of",
-      "published": "Wed, 16 Dec 2026 14:07:18 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
-      "link": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
-      "desc": "&#9654;Bitcoin Magazine Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe Yale cryptographer and Espresso Systems CEO Ben Fisch reveals how to make Bitcoin qu",
-      "published": "Tue, 15 Dec 2026 23:00:52 +0000"
+      "title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
+      "link": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
+      "desc": "Bitcoin Magazine Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave Hackers using AI-powered tools targeted the Justice Department’s emergency alert syste",
+      "published": "Wed, 16 Dec 2026 20:03:36 +0000"
     }
   ]
 }
