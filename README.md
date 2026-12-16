@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **16 Dec 2026, 23:53 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **17 Dec 2026, 01:48 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $44,505.00 | ▲ +0.41% |
-| Ethereum (ETH) | $1,395.62 | ▲ +1.91% |
-| Solana (SOL) | $55.60 | ▲ +0.72% |
-| BNB (BNB) | $432.35 | ▲ +2.43% |
-| XRP (XRP) | $0.7439 | ▲ +0.90% |
-| Dogecoin (DOGE) | $0.0445 | ▼ -0.06% |
-| Cardano (ADA) | $0.1208 | ▲ +2.91% |
+| Bitcoin (BTC) | $43,088.00 | ▼ -4.87% |
+| Ethereum (ETH) | $1,327.37 | ▼ -5.28% |
+| Solana (SOL) | $53.52 | ▼ -3.97% |
+| BNB (BNB) | $420.56 | ▼ -3.39% |
+| XRP (XRP) | $0.7233 | ▼ -3.56% |
+| Dogecoin (DOGE) | $0.0431 | ▼ -4.19% |
+| Cardano (ADA) | $0.1182 | ▼ -2.21% |
 
-_Prices as of 16 Dec 2026, 14:45 WIB._
+_Prices as of 17 Dec 2026, 01:48 WIB._
 
 **Fear & Greed Index: 6 (Extreme Fear)**
 
-**Total market cap:** $1,687,126,149,099 · **BTC dominance:** 53.0%
+**Total market cap:** $1,641,025,626,003 · **BTC dominance:** 52.7%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pearl (PEARL) | $1.63 | ▲ +14.39% | KuCoin (KCS) | $2.90 | ▼ -13.13% |
-| Venice Token (VVV) | $23.86 | ▲ +12.74% | MemeCore (M) | $0.5476 | ▼ -8.70% |
-| Lighter (LIT) | $2.15 | ▲ +11.18% | Pieverse (PIEVERSE) | $4.37 | ▼ -7.78% |
-| Litecoin (LTC) | $42.04 | ▲ +8.12% | Mantle (MNT) | $0.2060 | ▼ -5.77% |
-| Hyperliquid (HYPE) | $63.56 | ▲ +6.81% | Bitway (BTW) | $3.84 | ▼ -5.28% |
+| Venice Token (VVV) | $24.07 | ▲ +5.13% | MemeCore (M) | $0.5002 | ▼ -12.22% |
+| Pieverse (PIEVERSE) | $4.55 | ▲ +4.27% | NEAR Protocol (NEAR) | $2.15 | ▼ -6.86% |
+| Worldcoin (WLD) | $0.2001 | ▲ +3.24% | Midnight (NIGHT) | $0.0325 | ▼ -6.21% |
+| Pepe (PEPE) | $0.0000 | ▲ +2.43% | Internet Computer (ICP) | $1.35 | ▼ -6.15% |
+| LayerZero (ZRO) | $0.6309 | ▲ +1.74% | Stellar (XLM) | $0.1120 | ▼ -5.67% |
 
 ## Trending now
 
 - Bitcoin (BTC) (rank #1)
-- Lighter (LIT) (rank #88)
-- Pons (PONS) (rank #230)
-- Zcash (ZEC) (rank #11)
-- Peanut the Squirrel (PNUT) (rank #974)
-- Frax (prev. FXS) (FRAX) (rank #437)
-- NEAR Protocol (NEAR) (rank #24)
+- Solana (SOL) (rank #7)
+- Hyperliquid (HYPE) (rank #10)
+- NEAR Protocol (NEAR) (rank #27)
+- Sui (SUI) (rank #37)
+- Ethereum (ETH) (rank #3)
+- XRP (XRP) (rank #6)
 
 ## Latest headlines
 
@@ -100,7 +100,7 @@ _Headlines as of 16 Dec 2026, 23:53 WIB._
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-16.md)
+- [Today's full digest](digests/2026-12-17.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
