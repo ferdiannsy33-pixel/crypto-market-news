@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **17 Dec 2026, 07:50 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **17 Dec 2026, 12:13 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,7 +46,7 @@ _Prices as of 17 Dec 2026, 07:50 WIB._
 
 ## Latest headlines
 
-_Headlines as of 17 Dec 2026, 06:52 WIB._
+_Headlines as of 17 Dec 2026, 12:13 WIB._
 
 - [Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off](https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off) — _CoinDesk_
   > The incoming Speaker of the House, Hakeem Jeffries, circulated a document that he says will form the backbone of the new legislative agenda for AI.
@@ -57,16 +57,16 @@ _Headlines as of 17 Dec 2026, 06:52 WIB._
 - [Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto](https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto) — _CoinDesk_
   > Prosecutors plan to use the proceeds for Ukraine's defense and to compensate victims of a hacking group accused of causing over $100 million in losses.
 - [2026 in review: War in Iran, AI euphoria, and crypto capitulation](https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation) — _CoinDesk_
+- [SEC staff says certain DeFi lending activities don’t require registration](https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.
+- [Robinhood joins crypto firms seeking US national bank charters](https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
 - [Bitcoin mining could make a comeback as AI economics shift: Schwab strategist](https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.
 - [Commodity markets split on 24/7 trading as crypto platforms gain ground](https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.
-- [Drift Foundation says recovery efforts will continue despite Velocity closure](https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.
-- [Gemini seeks $50M debt raise, flags potential Bitcoin sales](https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.
 - [From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy](https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy) — _Decrypt_
   > Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped abi
 - [Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?](https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography) — _Decrypt_
@@ -77,16 +77,16 @@ _Headlines as of 17 Dec 2026, 06:52 WIB._
   > The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.
 - [US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw](https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw) — _Decrypt_
   > The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate 
+- [Nebraska sues Crypto.com and Underdog prediction markets over sports contracts](https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872) — _The Block_
+  > Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.
+- [BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more](https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864) — _The Block_
+  > In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography;
 - [SEC clarifies certain lending pools fall outside securities registration requirements](https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866) — _The Block_
   > The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.
 - [Robinhood seeks OCC national trust bank charter to provide crypto custody](https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856) — _The Block_
   > Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.
 - [Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant](https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839) — _The Block_
   > Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.
-- [Stablecoin Supply Lowest Level Since 2025](https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785) — _The Block_
-  > Stay Calm and Hyperliquid on Hyperliquid volume contracted sharply after posting a record-high-volume week on November 30th, with more than $108 billion in volume. This week, the e
-- [Initia hit with $3.5 million exploit in third attack in less than two months](https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821) — _The Block_
-  > Three exploits on Initia since late October have resulted in roughly $6.8 million in losses.
 - [Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade](https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shoc
 - [Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”](https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside) — _Bitcoin Magazine_

@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-17T00:50:43Z",
-  "updated_at_wib": "2026-12-17 07:50 WIB",
+  "updated_at_utc": "2026-12-17T05:13:55Z",
+  "updated_at_wib": "2026-12-17 12:13 WIB",
   "prices_updated_at_wib": "17 Dec 2026, 07:50 WIB",
-  "news_updated_at_wib": "17 Dec 2026, 06:52 WIB",
+  "news_updated_at_wib": "17 Dec 2026, 12:13 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -194,6 +194,20 @@
     },
     {
       "source": "Cointelegraph",
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+      "published": "Thu, 17 Dec 2026 00:44:15 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+      "published": "Wed, 16 Dec 2026 23:54:23 +0000"
+    },
+    {
+      "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -212,20 +226,6 @@
       "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
       "published": "Wed, 16 Dec 2026 21:19:53 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-      "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
-      "published": "Wed, 16 Dec 2026 20:20:56 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-      "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
-      "published": "Wed, 16 Dec 2026 18:54:11 +0000"
     },
     {
       "source": "Decrypt",
@@ -264,6 +264,20 @@
     },
     {
       "source": "The Block",
+      "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+      "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+      "desc": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
+      "published": "Thu, 17 Dec 2026 05:09:21 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+      "desc": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography;",
+      "published": "Thu, 17 Dec 2026 04:35:00 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
       "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
       "desc": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
@@ -282,20 +296,6 @@
       "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
       "desc": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
       "published": "Wed, 16 Dec 2026 18:12:13 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Stablecoin Supply Lowest Level Since 2025",
-      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
-      "desc": "Stay Calm and Hyperliquid on Hyperliquid volume contracted sharply after posting a record-high-volume week on November 30th, with more than $108 billion in volume. This week, the e",
-      "published": "Wed, 16 Dec 2026 16:45:04 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
-      "desc": "Three exploits on Initia since late October have resulted in roughly $6.8 million in losses.",
-      "published": "Wed, 16 Dec 2026 16:07:03 +0000"
     },
     {
       "source": "Bitcoin Magazine",
