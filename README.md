@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **17 Dec 2026, 06:52 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **17 Dec 2026, 07:50 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $43,088.00 | ▼ -4.87% |
-| Ethereum (ETH) | $1,327.37 | ▼ -5.28% |
-| Solana (SOL) | $53.52 | ▼ -3.97% |
-| BNB (BNB) | $420.56 | ▼ -3.39% |
-| XRP (XRP) | $0.7233 | ▼ -3.56% |
-| Dogecoin (DOGE) | $0.0431 | ▼ -4.19% |
-| Cardano (ADA) | $0.1182 | ▼ -2.21% |
+| Bitcoin (BTC) | $44,401.00 | ▼ -0.11% |
+| Ethereum (ETH) | $1,370.02 | ▼ -1.27% |
+| Solana (SOL) | $54.42 | ▼ -0.96% |
+| BNB (BNB) | $431.56 | ▲ +0.25% |
+| XRP (XRP) | $0.7342 | ▼ -0.39% |
+| Dogecoin (DOGE) | $0.0442 | ▼ -0.06% |
+| Cardano (ADA) | $0.1206 | ▲ +0.52% |
 
-_Prices as of 17 Dec 2026, 01:48 WIB._
+_Prices as of 17 Dec 2026, 07:50 WIB._
 
-**Fear & Greed Index: 6 (Extreme Fear)**
+**Fear & Greed Index: 8 (Extreme Fear)**
 
-**Total market cap:** $1,641,025,626,003 · **BTC dominance:** 52.7%
+**Total market cap:** $1,682,193,907,423 · **BTC dominance:** 53.1%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Venice Token (VVV) | $24.07 | ▲ +5.13% | MemeCore (M) | $0.5002 | ▼ -12.22% |
-| Pieverse (PIEVERSE) | $4.55 | ▲ +4.27% | NEAR Protocol (NEAR) | $2.15 | ▼ -6.86% |
-| Worldcoin (WLD) | $0.2001 | ▲ +3.24% | Midnight (NIGHT) | $0.0325 | ▼ -6.21% |
-| Pepe (PEPE) | $0.0000 | ▲ +2.43% | Internet Computer (ICP) | $1.35 | ▼ -6.15% |
-| LayerZero (ZRO) | $0.6309 | ▲ +1.74% | Stellar (XLM) | $0.1120 | ▼ -5.67% |
+| Bitway (BTW) | $3.80 | ▲ +17.19% | Midnight (NIGHT) | $0.0328 | ▼ -5.44% |
+| Venice Token (VVV) | $25.08 | ▲ +9.41% | Internet Computer (ICP) | $1.37 | ▼ -4.94% |
+| Lighter (LIT) | $2.34 | ▲ +8.43% | Figure Heloc (FIGR_HELOC) | $1.00 | ▼ -3.72% |
+| LayerZero (ZRO) | $0.6529 | ▲ +8.40% | LEO Token (LEO) | $9.12 | ▼ -3.64% |
+| Ethena (ENA) | $0.1021 | ▲ +6.02% | Stellar (XLM) | $0.1132 | ▼ -3.38% |
 
 ## Trending now
 
 - Bitcoin (BTC) (rank #1)
-- Solana (SOL) (rank #7)
-- Hyperliquid (HYPE) (rank #10)
-- NEAR Protocol (NEAR) (rank #27)
+- Lighter (LIT) (rank #85)
+- Pearl (PEARL) (rank #78)
 - Sui (SUI) (rank #37)
-- Ethereum (ETH) (rank #3)
-- XRP (XRP) (rank #6)
+- Starknet (STRK) (rank #113)
+- Venice Token (VVV) (rank #57)
+- NEAR Protocol (NEAR) (rank #24)
 
 ## Latest headlines
 
