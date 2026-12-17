@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-17T07:01:40Z",
-  "updated_at_wib": "2026-12-17 14:01 WIB",
+  "updated_at_utc": "2026-12-17T12:40:12Z",
+  "updated_at_wib": "2026-12-17 19:40 WIB",
   "prices_updated_at_wib": "17 Dec 2026, 14:01 WIB",
-  "news_updated_at_wib": "17 Dec 2026, 12:13 WIB",
+  "news_updated_at_wib": "17 Dec 2026, 19:40 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,73 +159,73 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Bitcoin's scariest signal is here and it has a bullish history",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+      "desc": "Your day-ahead look for Dec. 17, 2026",
+      "published": "Thu, 17 Dec 2026 12:22:17 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+      "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+      "desc": "Anthropic hits fresh highs as AI infrastructure stocks rally, while the Bank of England and European Central Bank are expected to raise interest rates by 25 basis points.",
+      "published": "Thu, 17 Dec 2026 11:06:15 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+      "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+      "desc": "Bitcoin is down 45% this quarter, yet futures open interest sits near a record high, setting up a collision between costly leverage and active hedging heading into year-end.",
+      "published": "Thu, 17 Dec 2026 09:38:54 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Major privacy coin debuts quantum defenses on its mainnet",
+      "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+      "desc": "Zcash's Network Upgrade 8 adds quantum-resistant protection to public wallets.",
+      "published": "Thu, 17 Dec 2026 05:19:56 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
       "link": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
       "desc": "The incoming Speaker of the House, Hakeem Jeffries, circulated a document that he says will form the backbone of the new legislative agenda for AI.",
       "published": "Wed, 16 Dec 2026 21:13:58 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
-      "desc": "The Ohio Democrat will run the Senate Agriculture Committee, which will play a major role in overseeing the CFTC's crypto and prediction market efforts.",
-      "published": "Wed, 16 Dec 2026 18:50:08 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "For the first time in three years, bitcoin is falling harder than other coins",
-      "link": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
-      "desc": "Quantum-computing fears and rising rates have hit every major token, but bitcoin has fallen hardest. Since at least mid-2024, that hasn’t happened in a sharp downturn.",
-      "published": "Wed, 16 Dec 2026 18:22:25 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
-      "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
-      "desc": "Prosecutors plan to use the proceeds for Ukraine's defense and to compensate victims of a hacking group accused of causing over $100 million in losses.",
-      "published": "Wed, 16 Dec 2026 17:53:34 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
-      "link": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
-      "desc": "",
-      "published": "Wed, 16 Dec 2026 16:01:47 +0000"
+      "source": "Cointelegraph",
+      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+      "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
+      "published": "Thu, 17 Dec 2026 12:30:46 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "SEC staff says certain DeFi lending activities don’t require registration",
-      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
-      "published": "Thu, 17 Dec 2026 00:44:15 +0000"
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
+      "published": "Thu, 17 Dec 2026 11:39:11 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Robinhood joins crypto firms seeking US national bank charters",
-      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
-      "published": "Wed, 16 Dec 2026 23:54:23 +0000"
+      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+      "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
+      "published": "Thu, 17 Dec 2026 10:51:54 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Wed, 16 Dec 2026 22:18:37 +0000"
+      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+      "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
+      "published": "Thu, 17 Dec 2026 09:26:02 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
-      "published": "Wed, 16 Dec 2026 21:44:46 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-      "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
-      "published": "Wed, 16 Dec 2026 21:19:53 +0000"
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+      "published": "Thu, 17 Dec 2026 08:17:35 +0000"
     },
     {
       "source": "Decrypt",
@@ -264,6 +264,27 @@
     },
     {
       "source": "The Block",
+      "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+      "desc": "Zcash has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.",
+      "published": "Thu, 17 Dec 2026 11:08:57 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+      "link": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
+      "desc": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
+      "published": "Thu, 17 Dec 2026 09:56:37 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+      "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+      "desc": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+      "published": "Thu, 17 Dec 2026 07:16:27 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
       "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
       "desc": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
@@ -275,27 +296,6 @@
       "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
       "desc": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography;",
       "published": "Thu, 17 Dec 2026 04:35:00 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
-      "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-      "desc": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
-      "published": "Wed, 16 Dec 2026 22:35:09 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
-      "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
-      "desc": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.",
-      "published": "Wed, 16 Dec 2026 19:21:42 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-      "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
-      "desc": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
-      "published": "Wed, 16 Dec 2026 18:12:13 +0000"
     },
     {
       "source": "Bitcoin Magazine",
