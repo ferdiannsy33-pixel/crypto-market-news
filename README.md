@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **17 Dec 2026, 12:13 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **17 Dec 2026, 14:01 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $44,401.00 | ▼ -0.11% |
-| Ethereum (ETH) | $1,370.02 | ▼ -1.27% |
-| Solana (SOL) | $54.42 | ▼ -0.96% |
-| BNB (BNB) | $431.56 | ▲ +0.25% |
-| XRP (XRP) | $0.7342 | ▼ -0.39% |
-| Dogecoin (DOGE) | $0.0442 | ▼ -0.06% |
-| Cardano (ADA) | $0.1206 | ▲ +0.52% |
+| Bitcoin (BTC) | $45,050.00 | ▲ +1.76% |
+| Ethereum (ETH) | $1,403.80 | ▲ +1.06% |
+| Solana (SOL) | $55.87 | ▲ +1.12% |
+| BNB (BNB) | $433.87 | ▲ +0.76% |
+| XRP (XRP) | $0.7534 | ▲ +2.13% |
+| Dogecoin (DOGE) | $0.0454 | ▲ +3.01% |
+| Cardano (ADA) | $0.1246 | ▲ +3.76% |
 
-_Prices as of 17 Dec 2026, 07:50 WIB._
+_Prices as of 17 Dec 2026, 14:01 WIB._
 
 **Fear & Greed Index: 8 (Extreme Fear)**
 
-**Total market cap:** $1,682,193,907,423 · **BTC dominance:** 53.1%
+**Total market cap:** $1,705,591,132,824 · **BTC dominance:** 53.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Bitway (BTW) | $3.80 | ▲ +17.19% | Midnight (NIGHT) | $0.0328 | ▼ -5.44% |
-| Venice Token (VVV) | $25.08 | ▲ +9.41% | Internet Computer (ICP) | $1.37 | ▼ -4.94% |
-| Lighter (LIT) | $2.34 | ▲ +8.43% | Figure Heloc (FIGR_HELOC) | $1.00 | ▼ -3.72% |
-| LayerZero (ZRO) | $0.6529 | ▲ +8.40% | LEO Token (LEO) | $9.12 | ▼ -3.64% |
-| Ethena (ENA) | $0.1021 | ▲ +6.02% | Stellar (XLM) | $0.1132 | ▼ -3.38% |
+| Lighter (LIT) | $2.44 | ▲ +13.34% | MemeCore (M) | $0.5072 | ▼ -7.33% |
+| Ethena (ENA) | $0.1076 | ▲ +11.33% | Litecoin (LTC) | $39.94 | ▼ -5.04% |
+| Pump.fun (PUMP) | $0.0025 | ▲ +8.72% | Bitway (BTW) | $3.65 | ▼ -3.47% |
+| Gram (prev. Toncoin) (GRAM) | $0.7588 | ▲ +7.42% | LEO Token (LEO) | $9.18 | ▼ -3.37% |
+| Pepe (PEPE) | $0.0000 | ▲ +6.99% | Mantle (MNT) | $0.1981 | ▼ -2.58% |
 
 ## Trending now
 
+- Notcoin (NOT) (rank #441)
 - Bitcoin (BTC) (rank #1)
-- Lighter (LIT) (rank #85)
-- Pearl (PEARL) (rank #78)
-- Sui (SUI) (rank #37)
-- Starknet (STRK) (rank #113)
-- Venice Token (VVV) (rank #57)
-- NEAR Protocol (NEAR) (rank #24)
+- Lighter (LIT) (rank #84)
+- GenLayer (GEN) (rank #422)
+- Hyperliquid (HYPE) (rank #10)
+- Pons (PONS) (rank #235)
+- Zcash (ZEC) (rank #11)
 
 ## Latest headlines
 
