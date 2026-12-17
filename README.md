@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **17 Dec 2026, 19:40 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **17 Dec 2026, 21:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $45,050.00 | ▲ +1.76% |
-| Ethereum (ETH) | $1,403.80 | ▲ +1.06% |
-| Solana (SOL) | $55.87 | ▲ +1.12% |
-| BNB (BNB) | $433.87 | ▲ +0.76% |
-| XRP (XRP) | $0.7534 | ▲ +2.13% |
-| Dogecoin (DOGE) | $0.0454 | ▲ +3.01% |
-| Cardano (ADA) | $0.1246 | ▲ +3.76% |
+| Bitcoin (BTC) | $45,237.00 | ▲ +3.95% |
+| Ethereum (ETH) | $1,441.08 | ▲ +7.00% |
+| Solana (SOL) | $56.73 | ▲ +3.77% |
+| BNB (BNB) | $435.51 | ▲ +2.85% |
+| XRP (XRP) | $0.7561 | ▲ +3.70% |
+| Dogecoin (DOGE) | $0.0458 | ▲ +5.47% |
+| Cardano (ADA) | $0.1273 | ▲ +6.70% |
 
-_Prices as of 17 Dec 2026, 14:01 WIB._
+_Prices as of 17 Dec 2026, 21:33 WIB._
 
 **Fear & Greed Index: 8 (Extreme Fear)**
 
-**Total market cap:** $1,705,591,132,824 · **BTC dominance:** 53.2%
+**Total market cap:** $1,713,703,138,178 · **BTC dominance:** 53.1%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Lighter (LIT) | $2.44 | ▲ +13.34% | MemeCore (M) | $0.5072 | ▼ -7.33% |
-| Ethena (ENA) | $0.1076 | ▲ +11.33% | Litecoin (LTC) | $39.94 | ▼ -5.04% |
-| Pump.fun (PUMP) | $0.0025 | ▲ +8.72% | Bitway (BTW) | $3.65 | ▼ -3.47% |
-| Gram (prev. Toncoin) (GRAM) | $0.7588 | ▲ +7.42% | LEO Token (LEO) | $9.18 | ▼ -3.37% |
-| Pepe (PEPE) | $0.0000 | ▲ +6.99% | Mantle (MNT) | $0.1981 | ▼ -2.58% |
+| Lighter (LIT) | $2.46 | ▲ +15.06% | Pieverse (PIEVERSE) | $4.04 | ▼ -9.94% |
+| Worldcoin (WLD) | $0.2151 | ▲ +14.22% | Mantle (MNT) | $0.1966 | ▼ -5.30% |
+| Ethena (ENA) | $0.1138 | ▲ +13.52% | LEO Token (LEO) | $9.00 | ▼ -4.78% |
+| Venice Token (VVV) | $26.07 | ▲ +9.50% | MemeCore (M) | $0.5016 | ▼ -4.23% |
+| Morpho (MORPHO) | $1.44 | ▲ +9.12% | Litecoin (LTC) | $40.59 | ▼ -0.74% |
 
 ## Trending now
 
-- Notcoin (NOT) (rank #441)
+- Notcoin (NOT) (rank #484)
 - Bitcoin (BTC) (rank #1)
-- Lighter (LIT) (rank #84)
-- GenLayer (GEN) (rank #422)
+- Pons (PONS) (rank #236)
+- Ethena (ENA) (rank #49)
 - Hyperliquid (HYPE) (rank #10)
-- Pons (PONS) (rank #235)
-- Zcash (ZEC) (rank #11)
+- GenLayer (GEN) (rank #679)
+- Initia (INIT) (rank #385)
 
 ## Latest headlines
 
