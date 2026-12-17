@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **18 Dec 2026, 02:36 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **18 Dec 2026, 02:38 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $45,237.00 | ▲ +3.95% |
-| Ethereum (ETH) | $1,441.08 | ▲ +7.00% |
-| Solana (SOL) | $56.73 | ▲ +3.77% |
-| BNB (BNB) | $435.51 | ▲ +2.85% |
-| XRP (XRP) | $0.7561 | ▲ +3.70% |
-| Dogecoin (DOGE) | $0.0458 | ▲ +5.47% |
-| Cardano (ADA) | $0.1273 | ▲ +6.70% |
+| Bitcoin (BTC) | $45,915.00 | ▲ +5.65% |
+| Ethereum (ETH) | $1,485.29 | ▲ +10.59% |
+| Solana (SOL) | $57.72 | ▲ +7.80% |
+| BNB (BNB) | $443.67 | ▲ +4.73% |
+| XRP (XRP) | $0.7816 | ▲ +7.43% |
+| Dogecoin (DOGE) | $0.0473 | ▲ +9.12% |
+| Cardano (ADA) | $0.1300 | ▲ +9.42% |
 
-_Prices as of 17 Dec 2026, 21:33 WIB._
+_Prices as of 18 Dec 2026, 02:38 WIB._
 
 **Fear & Greed Index: 8 (Extreme Fear)**
 
-**Total market cap:** $1,713,703,138,178 · **BTC dominance:** 53.1%
+**Total market cap:** $1,739,157,591,264 · **BTC dominance:** 53.1%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Lighter (LIT) | $2.46 | ▲ +15.06% | Pieverse (PIEVERSE) | $4.04 | ▼ -9.94% |
-| Worldcoin (WLD) | $0.2151 | ▲ +14.22% | Mantle (MNT) | $0.1966 | ▼ -5.30% |
-| Ethena (ENA) | $0.1138 | ▲ +13.52% | LEO Token (LEO) | $9.00 | ▼ -4.78% |
-| Venice Token (VVV) | $26.07 | ▲ +9.50% | MemeCore (M) | $0.5016 | ▼ -4.23% |
-| Morpho (MORPHO) | $1.44 | ▲ +9.12% | Litecoin (LTC) | $40.59 | ▼ -0.74% |
+| Ethena (ENA) | $0.1180 | ▲ +18.11% | Pieverse (PIEVERSE) | $3.99 | ▼ -13.50% |
+| Worldcoin (WLD) | $0.2282 | ▲ +16.08% | LEO Token (LEO) | $9.01 | ▼ -4.95% |
+| Chainlink (LINK) | $7.62 | ▲ +11.30% | HTX DAO (HTX) | $0.0000 | ▼ -0.20% |
+| Jupiter (JUP) | $0.2005 | ▲ +10.99% | Dai (DAI) | $1.00 | ▼ -0.02% |
+| Aave (AAVE) | $93.87 | ▲ +10.88% | PayPal USD (PYUSD) | $1.0000 | ▼ -0.00% |
 
 ## Trending now
 
-- Notcoin (NOT) (rank #484)
+- Ethena USDe (USDE) (rank #19)
+- Bittensor (TAO) (rank #42)
 - Bitcoin (BTC) (rank #1)
-- Pons (PONS) (rank #236)
-- Ethena (ENA) (rank #49)
-- Hyperliquid (HYPE) (rank #10)
-- GenLayer (GEN) (rank #679)
-- Initia (INIT) (rank #385)
+- Ethereum (ETH) (rank #2)
+- NATIX Network (NATIX) (rank #814)
+- Solana (SOL) (rank #7)
+- Zcash (ZEC) (rank #11)
 
 ## Latest headlines
 
