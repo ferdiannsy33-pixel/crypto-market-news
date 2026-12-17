@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **18 Dec 2026, 02:38 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **18 Dec 2026, 06:29 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $45,915.00 | ▲ +5.65% |
-| Ethereum (ETH) | $1,485.29 | ▲ +10.59% |
-| Solana (SOL) | $57.72 | ▲ +7.80% |
-| BNB (BNB) | $443.67 | ▲ +4.73% |
-| XRP (XRP) | $0.7816 | ▲ +7.43% |
-| Dogecoin (DOGE) | $0.0473 | ▲ +9.12% |
-| Cardano (ADA) | $0.1300 | ▲ +9.42% |
+| Bitcoin (BTC) | $45,249.00 | ▲ +2.71% |
+| Ethereum (ETH) | $1,452.62 | ▲ +7.04% |
+| Solana (SOL) | $56.58 | ▲ +4.23% |
+| BNB (BNB) | $438.39 | ▲ +2.15% |
+| XRP (XRP) | $0.7680 | ▲ +4.71% |
+| Dogecoin (DOGE) | $0.0461 | ▲ +4.81% |
+| Cardano (ADA) | $0.1277 | ▲ +6.52% |
 
-_Prices as of 18 Dec 2026, 02:38 WIB._
+_Prices as of 18 Dec 2026, 06:29 WIB._
 
 **Fear & Greed Index: 8 (Extreme Fear)**
 
-**Total market cap:** $1,739,157,591,264 · **BTC dominance:** 53.1%
+**Total market cap:** $1,716,785,129,056 · **BTC dominance:** 53.0%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Ethena (ENA) | $0.1180 | ▲ +18.11% | Pieverse (PIEVERSE) | $3.99 | ▼ -13.50% |
-| Worldcoin (WLD) | $0.2282 | ▲ +16.08% | LEO Token (LEO) | $9.01 | ▼ -4.95% |
-| Chainlink (LINK) | $7.62 | ▲ +11.30% | HTX DAO (HTX) | $0.0000 | ▼ -0.20% |
-| Jupiter (JUP) | $0.2005 | ▲ +10.99% | Dai (DAI) | $1.00 | ▼ -0.02% |
-| Aave (AAVE) | $93.87 | ▲ +10.88% | PayPal USD (PYUSD) | $1.0000 | ▼ -0.00% |
+| Worldcoin (WLD) | $0.2229 | ▲ +16.95% | Pieverse (PIEVERSE) | $4.00 | ▼ -16.19% |
+| Ethena (ENA) | $0.1174 | ▲ +15.90% | LEO Token (LEO) | $9.01 | ▼ -1.70% |
+| Sky (SKY) | $0.0480 | ▲ +15.45% | Beldex (BDX) | $0.0683 | ▼ -1.38% |
+| Polkadot (DOT) | $0.5771 | ▲ +8.88% | HTX DAO (HTX) | $0.0000 | ▼ -0.49% |
+| Midnight (NIGHT) | $0.0351 | ▲ +8.78% | TRON (TRX) | $0.2786 | ▼ -0.47% |
 
 ## Trending now
 
-- Ethena USDe (USDE) (rank #19)
-- Bittensor (TAO) (rank #42)
+- NATIX Network (NATIX) (rank #816)
 - Bitcoin (BTC) (rank #1)
+- Venice Token (VVV) (rank #55)
+- Velo (VELO) (rank #651)
 - Ethereum (ETH) (rank #2)
-- NATIX Network (NATIX) (rank #814)
-- Solana (SOL) (rank #7)
-- Zcash (ZEC) (rank #11)
+- Kinetiq (KNTQ) (rank #300)
+- Bittensor (TAO) (rank #42)
 
 ## Latest headlines
 
