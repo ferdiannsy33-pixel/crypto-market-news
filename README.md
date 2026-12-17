@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **17 Dec 2026, 21:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **18 Dec 2026, 02:36 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,62 +46,61 @@ _Prices as of 17 Dec 2026, 21:33 WIB._
 
 ## Latest headlines
 
-_Headlines as of 17 Dec 2026, 19:40 WIB._
+_Headlines as of 18 Dec 2026, 02:36 WIB._
 
+- [Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats](https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats) — _CoinDesk_
+  > The Ethereum layer-2 network is targeting the first quarter of 2027 for accounts that can use quantum-resistant signatures.
+- [Crypto for Advisors: Payments, trust and AI: the year in digital assets](https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets) — _CoinDesk_
+- [EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package](https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package) — _CoinDesk_
+  > Crypto exchange KuCoin rejected the allegations that it had undermined EU sanctions and reiterated its intention to challenge the decision.
+- [Kraken's parent bets on tokenization to help private companies raise capital without an IPO](https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public) — _CoinDesk_
+  > Payward's xPO platform extends its tokenized stock business into private markets, with three firms already lined up as first issuers aiming to raise $1 billion.
 - [Bitcoin's scariest signal is here and it has a bullish history](https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history) — _CoinDesk_
   > Your day-ahead look for Dec. 17, 2026
-- [Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally](https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally) — _CoinDesk_
-  > Anthropic hits fresh highs as AI infrastructure stocks rally, while the Bank of England and European Central Bank are expected to raise interest rates by 25 basis points.
-- [Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters](https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters) — _CoinDesk_
-  > Bitcoin is down 45% this quarter, yet futures open interest sits near a record high, setting up a collision between costly leverage and active hedging heading into year-end.
-- [Major privacy coin debuts quantum defenses on its mainnet](https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch) — _CoinDesk_
-  > Zcash's Network Upgrade 8 adds quantum-resistant protection to public wallets.
-- [Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off](https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off) — _CoinDesk_
-  > The incoming Speaker of the House, Hakeem Jeffries, circulated a document that he says will form the backbone of the new legislative agenda for AI.
-- [Fireblocks claims its security tool prevented $500M in potential crypto theft](https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.
-- [Solana co-founder eyes quantum-resistant block finality in Q1 2027](https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.
-- [EU adopts 22nd Russia sanctions package targeting crypto firms](https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.
-- [Zcash activates quantum-resistant payments in latest network upgrade](https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.
-- [Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism](https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.
-- [From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy](https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy) — _Decrypt_
-  > Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped abi
-- [Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?](https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography) — _Decrypt_
-  > A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing a
-- [Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence](https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers) — _Decrypt_
-  > The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the d
-- [Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows](https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle) — _Decrypt_
-  > The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.
-- [US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw](https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw) — _Decrypt_
-  > The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate 
-- [Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions](https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903) — _The Block_
-  > Zcash has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.
-- [Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next](https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896) — _The Block_
-  > xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.
-- [Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’](https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887) — _The Block_
-  > However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.
-- [Nebraska sues Crypto.com and Underdog prediction markets over sports contracts](https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872) — _The Block_
-  > Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.
-- [BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more](https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864) — _The Block_
-  > In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography;
-- [Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade](https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shoc
-- [Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”](https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bott
-- [Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC](https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown) — _Bitcoin Magazine_
-  > Bitcoin Magazine Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC Senate Democrats chose Sherrod Brown to lead the Agricul
-- [Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event](https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event Strive Chairman and CEO Matt Cole explains why Bitcoin's quantum-resistant upgrade will be a "buy the ne
-- [Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave](https://bitcoinmagazine.com/news/justice-department-emergency-alert-system) — _Bitcoin Magazine_
-  > Bitcoin Magazine Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave Hackers using AI-powered tools targeted the Justice Department’s emergency alert syste
+- [Russia, Brazil move to close gaps in crypto regulation](https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.
+- [Bitcoin holds above $45K as tech stocks rally, ECB raises rates](https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.
+- [Crypto lobby resets Washington strategy as Democrats take Congress](https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.
+- [Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis](https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.
+- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+- [The SEC Just Blessed DeFi Lending—Without Writing a Rule](https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule) — _Decrypt_
+  > A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos resh
+- [Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?](https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming) — _Decrypt_
+  > Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.
+- [Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO](https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo) — _Decrypt_
+  > The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the f
+- [Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography](https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin) — _Decrypt_
+  > Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects
+- [Morning Minute: AI Takes Aim at Bitcoin’s Cryptography](https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography) — _Decrypt_
+  > Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?
+- [Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding](https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008) — _The Block_
+  > Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.
+- [Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla](https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969) — _The Block_
+  > Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage.
+- [Bitcoin Fell 32%. Tokenized Assets Grew 65%](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688) — _The Block_
+  > The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Divis
+- [Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI](https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974) — _The Block_
+  > Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.
+- [Ethereum earns top score in S&P Global blockchain risk report, Base ranks last](https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943) — _The Block_
+  > S&amp;P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.
+- [Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%](https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000) — _Bitcoin Magazine_
+  > Bitcoin Magazine Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% The bitcoin price held above $46,000 Thursday afternoon after reaching $46,444.44 a
+- [Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds](https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block) — _Bitcoin Magazine_
+  > Bitcoin Magazine Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds A solo miner running a Bitaxe, an open-source home mining device, found&#160;Bit
+- [Bitcoin’s “Existential Crisis” is A Buying Opportunity / Frank Corva](https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Bitcoin’s “Existential Crisis” is A Buying Opportunity / Frank Corva Bitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin commu
+- [European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin](https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england) — _Bitcoin Magazine_
+  > Bitcoin Magazine European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin The European Central Bank raised its deposit rate to 2.75% on Thu
+- [US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000](https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000) — _Bitcoin Magazine_
+  > Bitcoin Magazine US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000 Initial jobless claims fell by 14,000 to 181,000 last week, while November housing 
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-17.md)
+- [Today's full digest](digests/2026-12-18.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
