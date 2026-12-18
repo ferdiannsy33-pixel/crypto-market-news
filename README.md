@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **18 Dec 2026, 16:18 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **18 Dec 2026, 16:21 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $44,469.00 | ▼ -0.95% |
-| Ethereum (ETH) | $1,423.45 | ▲ +2.23% |
-| Solana (SOL) | $55.29 | ▼ -0.08% |
-| BNB (BNB) | $433.34 | ▼ -0.22% |
-| XRP (XRP) | $0.7614 | ▲ +2.61% |
-| Dogecoin (DOGE) | $0.0456 | ▲ +2.15% |
-| Cardano (ADA) | $0.1281 | ▲ +5.63% |
+| Bitcoin (BTC) | $44,530.00 | ▼ -0.78% |
+| Ethereum (ETH) | $1,428.23 | ▲ +1.71% |
+| Solana (SOL) | $55.18 | ▼ -1.95% |
+| BNB (BNB) | $431.51 | ▼ -0.05% |
+| XRP (XRP) | $0.7555 | ▼ -0.09% |
+| Dogecoin (DOGE) | $0.0458 | ▲ +0.81% |
+| Cardano (ADA) | $0.1261 | ▲ +0.44% |
 
-_Prices as of 18 Dec 2026, 09:40 WIB._
+_Prices as of 18 Dec 2026, 16:21 WIB._
 
-**Fear & Greed Index: 8 (Extreme Fear)**
+**Fear & Greed Index: 10 (Extreme Fear)**
 
-**Total market cap:** $1,694,664,578,092 · **BTC dominance:** 52.8%
+**Total market cap:** $1,697,785,632,497 · **BTC dominance:** 52.8%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Worldcoin (WLD) | $0.2275 | ▲ +16.48% | Pieverse (PIEVERSE) | $3.99 | ▼ -11.01% |
-| Ethena (ENA) | $0.1160 | ▲ +11.35% | Hyperliquid (HYPE) | $62.29 | ▼ -5.93% |
-| Sky (SKY) | $0.0461 | ▲ +8.73% | Pi Network (PI) | $0.0503 | ▼ -3.01% |
-| MemeCore (M) | $0.5556 | ▲ +7.20% | Bitway (BTW) | $3.57 | ▼ -2.43% |
-| Morpho (MORPHO) | $1.44 | ▲ +6.46% | NEAR Protocol (NEAR) | $2.23 | ▼ -2.26% |
+| Worldcoin (WLD) | $0.2245 | ▲ +12.46% | Mantle (MNT) | $0.1887 | ▼ -6.69% |
+| MemeCore (M) | $0.5500 | ▲ +8.43% | Pieverse (PIEVERSE) | $4.14 | ▼ -5.21% |
+| Algorand (ALGO) | $0.1051 | ▲ +8.06% | Injective (INJ) | $4.73 | ▼ -4.56% |
+| Ethena (ENA) | $0.1147 | ▲ +4.53% | Bitcoin Cash (BCH) | $174.93 | ▼ -4.37% |
+| Sky (SKY) | $0.0451 | ▲ +4.46% | Bitway (BTW) | $3.52 | ▼ -3.59% |
 
 ## Trending now
 
+- MultiversX (EGLD) (rank #276)
 - Bitcoin (BTC) (rank #1)
-- NATIX Network (NATIX) (rank #793)
-- Akedo (AKE) (rank #886)
-- XRP (XRP) (rank #6)
-- Velo (VELO) (rank #524)
-- Solana (SOL) (rank #7)
-- Bittensor (TAO) (rank #43)
+- FLOKI (FLOKI) (rank #168)
+- EigenCloud (prev. EigenLayer) (EIGEN) (rank #267)
+- Monad (MON) (rank #132)
+- Bitway (BTW) (rank #31)
+- Bittensor (TAO) (rank #42)
 
 ## Latest headlines
 
