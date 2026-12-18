@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **18 Dec 2026, 16:21 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **18 Dec 2026, 22:54 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $44,530.00 | ▼ -0.78% |
-| Ethereum (ETH) | $1,428.23 | ▲ +1.71% |
-| Solana (SOL) | $55.18 | ▼ -1.95% |
-| BNB (BNB) | $431.51 | ▼ -0.05% |
-| XRP (XRP) | $0.7555 | ▼ -0.09% |
-| Dogecoin (DOGE) | $0.0458 | ▲ +0.81% |
-| Cardano (ADA) | $0.1261 | ▲ +0.44% |
+| Bitcoin (BTC) | $44,998.00 | ▼ -1.06% |
+| Ethereum (ETH) | $1,479.84 | ▲ +0.95% |
+| Solana (SOL) | $56.00 | ▼ -1.98% |
+| BNB (BNB) | $438.88 | ▼ -0.19% |
+| XRP (XRP) | $0.7604 | ▼ -0.97% |
+| Dogecoin (DOGE) | $0.0465 | ▼ -0.13% |
+| Cardano (ADA) | $0.1285 | ▲ +0.07% |
 
-_Prices as of 18 Dec 2026, 16:21 WIB._
+_Prices as of 18 Dec 2026, 22:54 WIB._
 
 **Fear & Greed Index: 10 (Extreme Fear)**
 
-**Total market cap:** $1,697,785,632,497 · **BTC dominance:** 52.8%
+**Total market cap:** $1,717,271,118,877 · **BTC dominance:** 52.8%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Worldcoin (WLD) | $0.2245 | ▲ +12.46% | Mantle (MNT) | $0.1887 | ▼ -6.69% |
-| MemeCore (M) | $0.5500 | ▲ +8.43% | Pieverse (PIEVERSE) | $4.14 | ▼ -5.21% |
-| Algorand (ALGO) | $0.1051 | ▲ +8.06% | Injective (INJ) | $4.73 | ▼ -4.56% |
-| Ethena (ENA) | $0.1147 | ▲ +4.53% | Bitcoin Cash (BCH) | $174.93 | ▼ -4.37% |
-| Sky (SKY) | $0.0451 | ▲ +4.46% | Bitway (BTW) | $3.52 | ▼ -3.59% |
+| Sky (SKY) | $0.0464 | ▲ +7.41% | Bitway (BTW) | $3.52 | ▼ -5.22% |
+| Venice Token (VVV) | $27.59 | ▲ +6.53% | Bitcoin Cash (BCH) | $175.53 | ▼ -4.66% |
+| MemeCore (M) | $0.5474 | ▲ +4.37% | 币安人生 (BinanceLife) (币安人生) | $0.4782 | ▼ -4.18% |
+| Pump.fun (PUMP) | $0.0026 | ▲ +3.40% | Injective (INJ) | $4.81 | ▼ -3.92% |
+| Quant (QNT) | $118.79 | ▲ +3.38% | XDC Network (XDC) | $0.0249 | ▼ -3.39% |
 
 ## Trending now
 
-- MultiversX (EGLD) (rank #276)
+- NATIX Network (NATIX) (rank #816)
+- AntSeed (ANTS) (rank #924)
+- Monad (MON) (rank #134)
+- Hyperliquid (HYPE) (rank #10)
 - Bitcoin (BTC) (rank #1)
-- FLOKI (FLOKI) (rank #168)
-- EigenCloud (prev. EigenLayer) (EIGEN) (rank #267)
-- Monad (MON) (rank #132)
-- Bitway (BTW) (rank #31)
-- Bittensor (TAO) (rank #42)
+- Bittensor (TAO) (rank #41)
+- Solana (SOL) (rank #7)
 
 ## Latest headlines
 
