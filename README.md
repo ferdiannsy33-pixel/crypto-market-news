@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **18 Dec 2026, 07:19 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **18 Dec 2026, 09:40 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $45,249.00 | ▲ +2.71% |
-| Ethereum (ETH) | $1,452.62 | ▲ +7.04% |
-| Solana (SOL) | $56.58 | ▲ +4.23% |
-| BNB (BNB) | $438.39 | ▲ +2.15% |
-| XRP (XRP) | $0.7680 | ▲ +4.71% |
-| Dogecoin (DOGE) | $0.0461 | ▲ +4.81% |
-| Cardano (ADA) | $0.1277 | ▲ +6.52% |
+| Bitcoin (BTC) | $44,469.00 | ▼ -0.95% |
+| Ethereum (ETH) | $1,423.45 | ▲ +2.23% |
+| Solana (SOL) | $55.29 | ▼ -0.08% |
+| BNB (BNB) | $433.34 | ▼ -0.22% |
+| XRP (XRP) | $0.7614 | ▲ +2.61% |
+| Dogecoin (DOGE) | $0.0456 | ▲ +2.15% |
+| Cardano (ADA) | $0.1281 | ▲ +5.63% |
 
-_Prices as of 18 Dec 2026, 06:29 WIB._
+_Prices as of 18 Dec 2026, 09:40 WIB._
 
 **Fear & Greed Index: 8 (Extreme Fear)**
 
-**Total market cap:** $1,716,785,129,056 · **BTC dominance:** 53.0%
+**Total market cap:** $1,694,664,578,092 · **BTC dominance:** 52.8%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Worldcoin (WLD) | $0.2229 | ▲ +16.95% | Pieverse (PIEVERSE) | $4.00 | ▼ -16.19% |
-| Ethena (ENA) | $0.1174 | ▲ +15.90% | LEO Token (LEO) | $9.01 | ▼ -1.70% |
-| Sky (SKY) | $0.0480 | ▲ +15.45% | Beldex (BDX) | $0.0683 | ▼ -1.38% |
-| Polkadot (DOT) | $0.5771 | ▲ +8.88% | HTX DAO (HTX) | $0.0000 | ▼ -0.49% |
-| Midnight (NIGHT) | $0.0351 | ▲ +8.78% | TRON (TRX) | $0.2786 | ▼ -0.47% |
+| Worldcoin (WLD) | $0.2275 | ▲ +16.48% | Pieverse (PIEVERSE) | $3.99 | ▼ -11.01% |
+| Ethena (ENA) | $0.1160 | ▲ +11.35% | Hyperliquid (HYPE) | $62.29 | ▼ -5.93% |
+| Sky (SKY) | $0.0461 | ▲ +8.73% | Pi Network (PI) | $0.0503 | ▼ -3.01% |
+| MemeCore (M) | $0.5556 | ▲ +7.20% | Bitway (BTW) | $3.57 | ▼ -2.43% |
+| Morpho (MORPHO) | $1.44 | ▲ +6.46% | NEAR Protocol (NEAR) | $2.23 | ▼ -2.26% |
 
 ## Trending now
 
-- NATIX Network (NATIX) (rank #816)
 - Bitcoin (BTC) (rank #1)
-- Venice Token (VVV) (rank #55)
-- Velo (VELO) (rank #651)
-- Ethereum (ETH) (rank #2)
-- Kinetiq (KNTQ) (rank #300)
-- Bittensor (TAO) (rank #42)
+- NATIX Network (NATIX) (rank #793)
+- Akedo (AKE) (rank #886)
+- XRP (XRP) (rank #6)
+- Velo (VELO) (rank #524)
+- Solana (SOL) (rank #7)
+- Bittensor (TAO) (rank #43)
 
 ## Latest headlines
 
