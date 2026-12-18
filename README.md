@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **18 Dec 2026, 22:54 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **19 Dec 2026, 00:31 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,62 +46,62 @@ _Prices as of 18 Dec 2026, 22:54 WIB._
 
 ## Latest headlines
 
-_Headlines as of 18 Dec 2026, 16:18 WIB._
+_Headlines as of 19 Dec 2026, 00:31 WIB._
 
-- [Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.](https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges) — _CoinDesk_
-  > Bitcoin held steady while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.
+- [Bitcoin’s year in summary: More pain, less gain](https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain) — _CoinDesk_
+  > Your day-ahead look for Dec. 18, 2026
+- [Live updates: Bitcoin pulls off worst levels as stocks edge higher](https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains) — _CoinDesk_
+  > Micron is down 10% after earnings results last night, but gains in many of the Mag 7 are helping the Nasdaq to a small advance.
+- [Bank of Japan lifts rates to 31-year high as global tightening picks up](https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges) — _CoinDesk_
+  > Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and 
 - [Bitcoin developers pitch 'Waystone' to guard against quantum computers](https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers) — _CoinDesk_
   > The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.
 - [Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations](https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations) — _CoinDesk_
   > Block didn’t maintain an effective anti-money laundering program, the DOJ said.
-- [UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027](https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027) — _CoinDesk_
-  > The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.
-- [Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats](https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats) — _CoinDesk_
-  > The Ethereum layer-2 network is targeting the first quarter of 2027 for accounts that can use quantum-resistant signatures.
-- [Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K](https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [Crypto firms make case for flexibility in Ethereum’s quantum upgrade](https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.
-- [Coinbase joins OKX in offering retail perpetual futures in Australia](https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.
-- [Block agrees to $964M penalty over Cash App anti-money laundering failures](https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.
-- [Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor](https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach) — _Decrypt_
-  > Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s
-- [Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures](https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures) — _Decrypt_
-  > Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years
-- [Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China](https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china) — _Decrypt_
-  > Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach C
-- [Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack](https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack) — _Decrypt_
-  > The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.
-- [The SEC Just Blessed DeFi Lending—Without Writing a Rule](https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule) — _Decrypt_
-  > A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos resh
-- [Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges](https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074) — _The Block_
-  > The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.
-- [JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more](https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033) — _The Block_
-  > In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and
-- [Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback](https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053) — _The Block_
-  > Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.
-- [‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus](https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043) — _The Block_
-  > Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.
-- [JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears](https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018) — _The Block_
-  > Several of JPMorgan's bitcoin positioning and flow indicators have moved into "extreme bearish territory" amid concerns over the threat quantum computing could pose to Bitcoin.
-- [Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin](https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in com
-- [Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027](https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the “Fastest Horse” in 2027 Theya head of growth Joe Consorti warns the Fed risks a massi
-- [Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%](https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000) — _Bitcoin Magazine_
-  > Bitcoin Magazine Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% The bitcoin price held above $46,000 Thursday afternoon after reaching $46,444.44 a
-- [Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds](https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block) — _Bitcoin Magazine_
-  > Bitcoin Magazine Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds A solo miner running a Bitaxe, an open-source home mining device, found&#160;Bit
-- [Bitcoin’s “Existential Crisis” is A Buying Opportunity / Frank Corva](https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Bitcoin’s “Existential Crisis” is A Buying Opportunity / Frank Corva Bitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin commu
+- [Bitget secures Dubai license for spot and margin crypto trading](https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.
+- [World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs](https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.
+- [Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum](https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.
+- [OKX credits regulated derivatives for its European volume surge](https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.
+- [Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy](https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy) — _Decrypt_
+  > The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.
+- [North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI](https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi) — _Decrypt_
+  > The FBI said North Korea's TraderTraitor used fake job listings and "code review tests" to plant malware and steal crypto from companies.
+- [Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas](https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas) — _Decrypt_
+  > The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.
+- [Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'](https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend) — _Decrypt_
+  > Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.
+- [Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'](https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone) — _Decrypt_
+  > Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.
+- [Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security](https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159) — _The Block_
+  > Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.
+- [Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff](https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108) — _The Block_
+  > Standard Chartered's Geoffrey Kendrick maintained his bullish view on Arbitrum despite recently slashing his bitcoin price forecasts.
+- [Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes](https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121) — _The Block_
+  > Bittensor can restrict transfers using legacy signatures within minutes of a governance decision, its co-founder said.
+- [Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation](https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092) — _The Block_
+  > Existing tax reporting requirements have hindered efforts to make trust-based yen stablecoins freely transferable between external wallets.
+- [Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade](https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093) — _The Block_
+  > Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.
+- [UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin](https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire) — _Bitcoin Magazine_
+  > Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptograp
+- [Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire](https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone) — _Bitcoin Magazine_
+  > Bitcoin Magazine Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire Several Bitcoin developers published Waystone, a revised proposal
+- [Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal](https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy) — _Bitcoin Magazine_
+  > Bitcoin Magazine Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal Block (XYZ) was charged with a willful violation of the Bank Secrecy Act 
+- [VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation](https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying) — _Bitcoin Magazine_
+  > Bitcoin Magazine VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation VanEck’s ChainCheck read 1.01 million BTC of aged coins moving in 30 days as a shift to new
+- [Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates](https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron) — _Bitcoin Magazine_
+  > Bitcoin Magazine Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates The bitcoin price fell to $43,773.67 at 8:36 a.m. ET Friday, its lowest level sinc
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-18.md)
+- [Today's full digest](digests/2026-12-19.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
