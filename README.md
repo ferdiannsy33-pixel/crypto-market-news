@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **18 Dec 2026, 06:29 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **18 Dec 2026, 07:19 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,37 +46,39 @@ _Prices as of 18 Dec 2026, 06:29 WIB._
 
 ## Latest headlines
 
-_Headlines as of 18 Dec 2026, 02:36 WIB._
+_Headlines as of 18 Dec 2026, 07:19 WIB._
 
+- [Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations](https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations) — _CoinDesk_
+  > Block didn’t maintain an effective anti-money laundering program, the DOJ said.
+- [UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027](https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027) — _CoinDesk_
+  > The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.
 - [Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats](https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats) — _CoinDesk_
   > The Ethereum layer-2 network is targeting the first quarter of 2027 for accounts that can use quantum-resistant signatures.
 - [Crypto for Advisors: Payments, trust and AI: the year in digital assets](https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets) — _CoinDesk_
 - [EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package](https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package) — _CoinDesk_
   > Crypto exchange KuCoin rejected the allegations that it had undermined EU sanctions and reiterated its intention to challenge the decision.
-- [Kraken's parent bets on tokenization to help private companies raise capital without an IPO](https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public) — _CoinDesk_
-  > Payward's xPO platform extends its tokenized stock business into private markets, with three firms already lined up as first issuers aiming to raise $1 billion.
-- [Bitcoin's scariest signal is here and it has a bullish history](https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history) — _CoinDesk_
-  > Your day-ahead look for Dec. 17, 2026
-- [Russia, Brazil move to close gaps in crypto regulation](https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.
-- [Bitcoin holds above $45K as tech stocks rally, ECB raises rates](https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.
-- [Crypto lobby resets Washington strategy as Democrats take Congress](https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.
-- [Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis](https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.
+- [North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express](https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+- [Base forms quantum security group with Coinbase, Ledger and Uniswap](https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.
+- [Japan’s megabanks near stablecoin trading approval: Report](https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.
+- [S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base](https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.
+- [Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor](https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach) — _Decrypt_
+  > Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s
+- [Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures](https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures) — _Decrypt_
+  > Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years
+- [Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China](https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china) — _Decrypt_
+  > Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach C
+- [Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack](https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack) — _Decrypt_
+  > The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.
 - [The SEC Just Blessed DeFi Lending—Without Writing a Rule](https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule) — _Decrypt_
   > A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos resh
-- [Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?](https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming) — _Decrypt_
-  > Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.
-- [Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO](https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo) — _Decrypt_
-  > The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the f
-- [Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography](https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin) — _Decrypt_
-  > Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects
-- [Morning Minute: AI Takes Aim at Bitcoin’s Cryptography](https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography) — _Decrypt_
-  > Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?
+- [JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears](https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018) — _The Block_
+  > Several of JPMorgan's bitcoin positioning and flow indicators have moved into "extreme bearish territory" amid concerns over the threat quantum computing could pose to Bitcoin.
 - [Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding](https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008) — _The Block_
   > Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.
 - [Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla](https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969) — _The Block_
@@ -85,18 +87,16 @@ _Headlines as of 18 Dec 2026, 02:36 WIB._
   > The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Divis
 - [Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI](https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974) — _The Block_
   > Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.
-- [Ethereum earns top score in S&P Global blockchain risk report, Base ranks last](https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943) — _The Block_
-  > S&amp;P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.
+- [Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin](https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in com
+- [Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027](https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the “Fastest Horse” in 2027 Theya head of growth Joe Consorti warns the Fed risks a massi
 - [Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%](https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000) — _Bitcoin Magazine_
   > Bitcoin Magazine Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% The bitcoin price held above $46,000 Thursday afternoon after reaching $46,444.44 a
 - [Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds](https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block) — _Bitcoin Magazine_
   > Bitcoin Magazine Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds A solo miner running a Bitaxe, an open-source home mining device, found&#160;Bit
 - [Bitcoin’s “Existential Crisis” is A Buying Opportunity / Frank Corva](https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Bitcoin’s “Existential Crisis” is A Buying Opportunity / Frank Corva Bitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin commu
-- [European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin](https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england) — _Bitcoin Magazine_
-  > Bitcoin Magazine European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin The European Central Bank raised its deposit rate to 2.75% on Thu
-- [US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000](https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000) — _Bitcoin Magazine_
-  > Bitcoin Magazine US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000 Initial jobless claims fell by 14,000 to 181,000 last week, while November housing 
 
 ## Archive
 

@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-17T23:29:09Z",
-  "updated_at_wib": "2026-12-18 06:29 WIB",
+  "updated_at_utc": "2026-12-18T00:19:27Z",
+  "updated_at_wib": "2026-12-18 07:19 WIB",
   "prices_updated_at_wib": "18 Dec 2026, 06:29 WIB",
-  "news_updated_at_wib": "18 Dec 2026, 02:36 WIB",
+  "news_updated_at_wib": "18 Dec 2026, 07:19 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,20 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+      "desc": "Block didn’t maintain an effective anti-money laundering program, the DOJ said.",
+      "published": "Thu, 17 Dec 2026 21:47:02 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+      "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "desc": "The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.",
+      "published": "Thu, 17 Dec 2026 20:44:33 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
       "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
       "desc": "The Ethereum layer-2 network is targeting the first quarter of 2027 for accounts that can use quantum-resistant signatures.",
@@ -179,53 +193,67 @@
       "published": "Thu, 17 Dec 2026 16:09:17 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-      "desc": "Payward's xPO platform extends its tokenized stock business into private markets, with three firms already lined up as first issuers aiming to raise $1 billion.",
-      "published": "Thu, 17 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin's scariest signal is here and it has a bullish history",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
-      "desc": "Your day-ahead look for Dec. 17, 2026",
-      "published": "Thu, 17 Dec 2026 12:22:17 +0000"
-    },
-    {
       "source": "Cointelegraph",
-      "title": "Russia, Brazil move to close gaps in crypto regulation",
-      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
-      "published": "Thu, 17 Dec 2026 18:45:33 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
-      "published": "Thu, 17 Dec 2026 17:35:38 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-      "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
-      "published": "Thu, 17 Dec 2026 17:12:06 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
-      "published": "Thu, 17 Dec 2026 14:00:00 +0000"
+      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
+      "published": "Thu, 17 Dec 2026 22:02:28 +0000"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Thu, 17 Dec 2026 13:20:38 +0000"
+      "published": "Thu, 17 Dec 2026 21:59:21 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+      "published": "Thu, 17 Dec 2026 21:44:08 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Japan’s megabanks near stablecoin trading approval: Report",
+      "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
+      "published": "Thu, 17 Dec 2026 20:55:43 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
+      "published": "Thu, 17 Dec 2026 20:05:06 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "desc": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s",
+      "published": "Thu, 17 Dec 2026 22:59:41 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "desc": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years",
+      "published": "Thu, 17 Dec 2026 22:41:13 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+      "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+      "desc": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach C",
+      "published": "Thu, 17 Dec 2026 21:35:52 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "desc": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+      "published": "Thu, 17 Dec 2026 20:05:41 +0000"
     },
     {
       "source": "Decrypt",
@@ -235,32 +263,11 @@
       "published": "Thu, 17 Dec 2026 18:46:03 +0000"
     },
     {
-      "source": "Decrypt",
-      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-      "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-      "desc": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
-      "published": "Thu, 17 Dec 2026 18:01:58 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-      "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
-      "desc": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the f",
-      "published": "Thu, 17 Dec 2026 17:06:05 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-      "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-      "desc": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects",
-      "published": "Thu, 17 Dec 2026 16:26:58 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
-      "desc": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
-      "published": "Thu, 17 Dec 2026 15:27:34 +0000"
+      "source": "The Block",
+      "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
+      "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+      "desc": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
+      "published": "Thu, 17 Dec 2026 20:22:00 +0000"
     },
     {
       "source": "The Block",
@@ -291,11 +298,18 @@
       "published": "Thu, 17 Dec 2026 16:55:02 +0000"
     },
     {
-      "source": "The Block",
-      "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-      "desc": "S&amp;P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
-      "published": "Thu, 17 Dec 2026 16:28:17 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+      "link": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+      "desc": "&#9654;Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in com",
+      "published": "Thu, 17 Dec 2026 22:27:14 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
+      "link": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+      "desc": "&#9654;Bitcoin Magazine Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the “Fastest Horse” in 2027 Theya head of growth Joe Consorti warns the Fed risks a massi",
+      "published": "Thu, 17 Dec 2026 20:35:38 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -317,20 +331,6 @@
       "link": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
       "desc": "&#9654;Bitcoin Magazine Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva Bitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin commu",
       "published": "Thu, 17 Dec 2026 18:35:29 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
-      "link": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
-      "desc": "Bitcoin Magazine European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin The European Central Bank raised its deposit rate to 2.75% on Thu",
-      "published": "Thu, 17 Dec 2026 16:55:00 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000",
-      "link": "https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000",
-      "desc": "Bitcoin Magazine US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000 Initial jobless claims fell by 14,000 to 181,000 last week, while November housing ",
-      "published": "Thu, 17 Dec 2026 15:45:00 +0000"
     }
   ]
 }
