@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **19 Dec 2026, 00:31 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **19 Dec 2026, 03:26 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $44,998.00 | ▼ -1.06% |
-| Ethereum (ETH) | $1,479.84 | ▲ +0.95% |
-| Solana (SOL) | $56.00 | ▼ -1.98% |
-| BNB (BNB) | $438.88 | ▼ -0.19% |
-| XRP (XRP) | $0.7604 | ▼ -0.97% |
-| Dogecoin (DOGE) | $0.0465 | ▼ -0.13% |
-| Cardano (ADA) | $0.1285 | ▲ +0.07% |
+| Bitcoin (BTC) | $45,608.00 | ▼ -1.09% |
+| Ethereum (ETH) | $1,497.36 | ▲ +0.34% |
+| Solana (SOL) | $57.44 | ▼ -1.04% |
+| BNB (BNB) | $443.21 | ▼ -0.83% |
+| XRP (XRP) | $0.7694 | ▼ -2.41% |
+| Dogecoin (DOGE) | $0.0474 | ▲ +0.19% |
+| Cardano (ADA) | $0.1298 | ▼ -0.39% |
 
-_Prices as of 18 Dec 2026, 22:54 WIB._
+_Prices as of 19 Dec 2026, 03:26 WIB._
 
 **Fear & Greed Index: 10 (Extreme Fear)**
 
-**Total market cap:** $1,717,271,118,877 · **BTC dominance:** 52.8%
+**Total market cap:** $1,733,943,675,970 · **BTC dominance:** 52.9%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Sky (SKY) | $0.0464 | ▲ +7.41% | Bitway (BTW) | $3.52 | ▼ -5.22% |
-| Venice Token (VVV) | $27.59 | ▲ +6.53% | Bitcoin Cash (BCH) | $175.53 | ▼ -4.66% |
-| MemeCore (M) | $0.5474 | ▲ +4.37% | 币安人生 (BinanceLife) (币安人生) | $0.4782 | ▼ -4.18% |
-| Pump.fun (PUMP) | $0.0026 | ▲ +3.40% | Injective (INJ) | $4.81 | ▼ -3.92% |
-| Quant (QNT) | $118.79 | ▲ +3.38% | XDC Network (XDC) | $0.0249 | ▼ -3.39% |
+| Pump.fun (PUMP) | $0.0028 | ▲ +8.14% | Mantle (MNT) | $0.1968 | ▼ -5.24% |
+| MemeCore (M) | $0.5791 | ▲ +7.56% | Pearl (PEARL) | $1.60 | ▼ -4.07% |
+| Venice Token (VVV) | $27.43 | ▲ +4.50% | Kaspa (KAS) | $0.0220 | ▼ -3.79% |
+| Worldcoin (WLD) | $0.2325 | ▲ +3.02% | Stellar (XLM) | $0.1170 | ▼ -3.73% |
+| Uniswap (UNI) | $4.24 | ▲ +2.82% | Bitcoin Cash (BCH) | $178.44 | ▼ -3.60% |
 
 ## Trending now
 
-- NATIX Network (NATIX) (rank #816)
-- AntSeed (ANTS) (rank #924)
-- Monad (MON) (rank #134)
-- Hyperliquid (HYPE) (rank #10)
+- NATIX Network (NATIX) (rank #786)
+- GALA (GALA) (rank #348)
 - Bitcoin (BTC) (rank #1)
-- Bittensor (TAO) (rank #41)
-- Solana (SOL) (rank #7)
+- Pump.fun (PUMP) (rank #68)
+- Venice Token (VVV) (rank #54)
+- Zcash (ZEC) (rank #11)
+- Extended (XTEN) (rank #363)
 
 ## Latest headlines
 
