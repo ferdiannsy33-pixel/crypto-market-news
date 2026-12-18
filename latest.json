@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-18T02:40:21Z",
-  "updated_at_wib": "2026-12-18 09:40 WIB",
+  "updated_at_utc": "2026-12-18T09:18:09Z",
+  "updated_at_wib": "2026-12-18 16:18 WIB",
   "prices_updated_at_wib": "18 Dec 2026, 09:40 WIB",
-  "news_updated_at_wib": "18 Dec 2026, 07:19 WIB",
+  "news_updated_at_wib": "18 Dec 2026, 16:18 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,20 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+      "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "desc": "Bitcoin held steady while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.",
+      "published": "Fri, 18 Dec 2026 07:52:10 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+      "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "desc": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
+      "published": "Fri, 18 Dec 2026 05:30:56 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
       "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
       "desc": "Block didn’t maintain an effective anti-money laundering program, the DOJ said.",
@@ -179,53 +193,39 @@
       "published": "Thu, 17 Dec 2026 18:00:00 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
-      "desc": "",
-      "published": "Thu, 17 Dec 2026 16:11:38 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-      "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
-      "desc": "Crypto exchange KuCoin rejected the allegations that it had undermined EU sanctions and reiterated its intention to challenge the decision.",
-      "published": "Thu, 17 Dec 2026 16:09:17 +0000"
-    },
-    {
       "source": "Cointelegraph",
-      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
-      "published": "Thu, 17 Dec 2026 22:02:28 +0000"
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+      "published": "Fri, 18 Dec 2026 07:24:15 +0000"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Thu, 17 Dec 2026 21:59:21 +0000"
+      "published": "Fri, 18 Dec 2026 06:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
-      "published": "Thu, 17 Dec 2026 21:44:08 +0000"
+      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+      "published": "Fri, 18 Dec 2026 04:43:46 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Japan’s megabanks near stablecoin trading approval: Report",
-      "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
-      "published": "Thu, 17 Dec 2026 20:55:43 +0000"
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+      "published": "Fri, 18 Dec 2026 01:45:14 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
-      "published": "Thu, 17 Dec 2026 20:05:06 +0000"
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+      "published": "Fri, 18 Dec 2026 00:18:02 +0000"
     },
     {
       "source": "Decrypt",
@@ -264,38 +264,38 @@
     },
     {
       "source": "The Block",
+      "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+      "desc": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
+      "published": "Fri, 18 Dec 2026 06:12:39 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+      "desc": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and",
+      "published": "Fri, 18 Dec 2026 05:40:00 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+      "desc": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
+      "published": "Fri, 18 Dec 2026 04:44:13 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+      "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+      "desc": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
+      "published": "Fri, 18 Dec 2026 02:36:49 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
       "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
       "desc": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
       "published": "Thu, 17 Dec 2026 20:22:00 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
-      "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
-      "desc": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
-      "published": "Thu, 17 Dec 2026 19:08:48 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-      "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-      "desc": "Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage.",
-      "published": "Thu, 17 Dec 2026 18:05:02 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-      "desc": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Divis",
-      "published": "Thu, 17 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
-      "link": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-      "desc": "Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.",
-      "published": "Thu, 17 Dec 2026 16:55:02 +0000"
     },
     {
       "source": "Bitcoin Magazine",
