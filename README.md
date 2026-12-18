@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **19 Dec 2026, 04:43 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **19 Dec 2026, 06:51 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $45,608.00 | ▼ -1.09% |
-| Ethereum (ETH) | $1,497.36 | ▲ +0.34% |
-| Solana (SOL) | $57.44 | ▼ -1.04% |
-| BNB (BNB) | $443.21 | ▼ -0.83% |
-| XRP (XRP) | $0.7694 | ▼ -2.41% |
-| Dogecoin (DOGE) | $0.0474 | ▲ +0.19% |
-| Cardano (ADA) | $0.1298 | ▼ -0.39% |
+| Bitcoin (BTC) | $45,768.00 | ▲ +2.42% |
+| Ethereum (ETH) | $1,515.47 | ▲ +5.66% |
+| Solana (SOL) | $57.72 | ▲ +3.14% |
+| BNB (BNB) | $442.80 | ▲ +1.84% |
+| XRP (XRP) | $0.7700 | ▲ +1.19% |
+| Dogecoin (DOGE) | $0.0479 | ▲ +5.23% |
+| Cardano (ADA) | $0.1308 | ▲ +3.05% |
 
-_Prices as of 19 Dec 2026, 03:26 WIB._
+_Prices as of 19 Dec 2026, 06:51 WIB._
 
 **Fear & Greed Index: 10 (Extreme Fear)**
 
-**Total market cap:** $1,733,943,675,970 · **BTC dominance:** 52.9%
+**Total market cap:** $1,739,428,640,946 · **BTC dominance:** 52.9%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pump.fun (PUMP) | $0.0028 | ▲ +8.14% | Mantle (MNT) | $0.1968 | ▼ -5.24% |
-| MemeCore (M) | $0.5791 | ▲ +7.56% | Pearl (PEARL) | $1.60 | ▼ -4.07% |
-| Venice Token (VVV) | $27.43 | ▲ +4.50% | Kaspa (KAS) | $0.0220 | ▼ -3.79% |
-| Worldcoin (WLD) | $0.2325 | ▲ +3.02% | Stellar (XLM) | $0.1170 | ▼ -3.73% |
-| Uniswap (UNI) | $4.24 | ▲ +2.82% | Bitcoin Cash (BCH) | $178.44 | ▼ -3.60% |
+| Uniswap (UNI) | $4.35 | ▲ +9.47% | Pearl (PEARL) | $1.59 | ▼ -3.94% |
+| Pump.fun (PUMP) | $0.0028 | ▲ +9.19% | Sky (SKY) | $0.0459 | ▼ -3.60% |
+| Venice Token (VVV) | $28.06 | ▲ +7.46% | Beldex (BDX) | $0.0674 | ▼ -1.51% |
+| Morpho (MORPHO) | $1.53 | ▲ +6.98% | PAX Gold (PAXG) | $3,631.37 | ▼ -1.14% |
+| Quant (QNT) | $123.18 | ▲ +6.82% | Kaspa (KAS) | $0.0220 | ▼ -1.13% |
 
 ## Trending now
 
-- NATIX Network (NATIX) (rank #786)
-- GALA (GALA) (rank #348)
-- Bitcoin (BTC) (rank #1)
-- Pump.fun (PUMP) (rank #68)
+- GALA (GALA) (rank #372)
+- Solana (SOL) (rank #7)
+- Extended (XTEN) (rank #355)
 - Venice Token (VVV) (rank #54)
-- Zcash (ZEC) (rank #11)
-- Extended (XTEN) (rank #363)
+- Monad (MON) (rank #129)
+- XRP (XRP) (rank #6)
+- Algorand (ALGO) (rank #68)
 
 ## Latest headlines
 
