@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **20 Dec 2026, 02:41 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **20 Dec 2026, 04:00 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,13 +46,13 @@ _Prices as of 20 Dec 2026, 02:41 WIB._
 
 ## Latest headlines
 
-_Headlines as of 19 Dec 2026, 23:45 WIB._
+_Headlines as of 20 Dec 2026, 04:00 WIB._
 
 - [Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million](https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million) — _CoinDesk_
   > An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.
 - [Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny](https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny) — _CoinDesk_
   > Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source.
-- [Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts](https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts) — _CoinDesk_
+- [Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts](https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts) — _CoinDesk_
   > Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.
 - [Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud](https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud) — _CoinDesk_
   > Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of "nonpublic government information" and commodities fraud.
@@ -78,6 +78,8 @@ _Headlines as of 19 Dec 2026, 23:45 WIB._
   > Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of 
 - [Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy](https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy) — _Decrypt_
   > The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.
+- [Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack](https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215) — _The Block_
+  > Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.
 - [Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197) — _The Block_
   > In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.
 - [SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens](https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203) — _The Block_
@@ -86,8 +88,8 @@ _Headlines as of 19 Dec 2026, 23:45 WIB._
   > Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.
 - [Kalshi and five Native American tribes launch prediction-markets consortium](https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187) — _The Block_
   > The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.
-- [‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin](https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171) — _The Block_
-  > Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a "serial liar." USD1 supply has fallen ~51% in two months.
+- [America’s Energy Bottleneck is Forcing a Race for the Arctic](https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand
 - [Playing the Fed Pivot: Bitcoin Will BEAT Real Estate / Leon Wankum](https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate / Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin wil
 - [Marty Bent: The Real Endgame Behind the AI and Quantum Panic](https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic) — _Bitcoin Magazine_
@@ -96,8 +98,6 @@ _Headlines as of 19 Dec 2026, 23:45 WIB._
   > &#9654;Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital 
 - [UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin](https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire) — _Bitcoin Magazine_
   > Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptograp
-- [Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire](https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone) — _Bitcoin Magazine_
-  > Bitcoin Magazine Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire Several Bitcoin developers published Waystone, a revised proposal
 
 ## Archive
 

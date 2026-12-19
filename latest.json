@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-19T19:41:31Z",
-  "updated_at_wib": "2026-12-20 02:41 WIB",
+  "updated_at_utc": "2026-12-19T21:00:25Z",
+  "updated_at_wib": "2026-12-20 04:00 WIB",
   "prices_updated_at_wib": "20 Dec 2026, 02:41 WIB",
-  "news_updated_at_wib": "19 Dec 2026, 23:45 WIB",
+  "news_updated_at_wib": "20 Dec 2026, 04:00 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -173,7 +173,7 @@
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
       "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
       "desc": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
       "published": "Sat, 19 Dec 2026 12:39:00 +0000"
@@ -264,6 +264,13 @@
     },
     {
       "source": "The Block",
+      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+      "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+      "desc": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
+      "published": "Sat, 19 Dec 2026 18:32:21 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
       "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
       "desc": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
@@ -291,11 +298,11 @@
       "published": "Fri, 18 Dec 2026 20:48:09 +0000"
     },
     {
-      "source": "The Block",
-      "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
-      "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
-      "desc": "Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a \"serial liar.\" USD1 supply has fallen ~51% in two months.",
-      "published": "Fri, 18 Dec 2026 18:06:12 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
+      "link": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+      "desc": "&#9654;Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand",
+      "published": "Sat, 19 Dec 2026 18:30:04 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -324,13 +331,6 @@
       "link": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
       "desc": "Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptograp",
       "published": "Fri, 18 Dec 2026 16:55:00 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire",
-      "link": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
-      "desc": "Bitcoin Magazine Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire Several Bitcoin developers published Waystone, a revised proposal",
-      "published": "Fri, 18 Dec 2026 16:30:00 +0000"
     }
   ]
 }
