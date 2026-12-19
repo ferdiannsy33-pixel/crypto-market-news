@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **19 Dec 2026, 11:32 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **19 Dec 2026, 11:48 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $45,768.00 | ▲ +2.42% |
-| Ethereum (ETH) | $1,515.47 | ▲ +5.66% |
-| Solana (SOL) | $57.72 | ▲ +3.14% |
-| BNB (BNB) | $442.80 | ▲ +1.84% |
-| XRP (XRP) | $0.7700 | ▲ +1.19% |
-| Dogecoin (DOGE) | $0.0479 | ▲ +5.23% |
-| Cardano (ADA) | $0.1308 | ▲ +3.05% |
+| Bitcoin (BTC) | $46,919.00 | ▲ +5.30% |
+| Ethereum (ETH) | $1,555.88 | ▲ +9.24% |
+| Solana (SOL) | $59.67 | ▲ +7.66% |
+| BNB (BNB) | $452.16 | ▲ +4.58% |
+| XRP (XRP) | $0.7921 | ▲ +3.97% |
+| Dogecoin (DOGE) | $0.0493 | ▲ +8.10% |
+| Cardano (ADA) | $0.1349 | ▲ +5.47% |
 
-_Prices as of 19 Dec 2026, 06:51 WIB._
+_Prices as of 19 Dec 2026, 11:48 WIB._
 
-**Fear & Greed Index: 10 (Extreme Fear)**
+**Fear & Greed Index: 12 (Extreme Fear)**
 
-**Total market cap:** $1,739,428,640,946 · **BTC dominance:** 52.9%
+**Total market cap:** $1,774,189,917,336 · **BTC dominance:** 53.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Uniswap (UNI) | $4.35 | ▲ +9.47% | Pearl (PEARL) | $1.59 | ▼ -3.94% |
-| Pump.fun (PUMP) | $0.0028 | ▲ +9.19% | Sky (SKY) | $0.0459 | ▼ -3.60% |
-| Venice Token (VVV) | $28.06 | ▲ +7.46% | Beldex (BDX) | $0.0674 | ▼ -1.51% |
-| Morpho (MORPHO) | $1.53 | ▲ +6.98% | PAX Gold (PAXG) | $3,631.37 | ▼ -1.14% |
-| Quant (QNT) | $123.18 | ▲ +6.82% | Kaspa (KAS) | $0.0220 | ▼ -1.13% |
+| Worldcoin (WLD) | $0.2562 | ▲ +12.30% | Pearl (PEARL) | $1.59 | ▼ -2.43% |
+| Pump.fun (PUMP) | $0.0029 | ▲ +11.88% | Rain (RAIN) | $0.0017 | ▼ -2.07% |
+| Morpho (MORPHO) | $1.60 | ▲ +11.13% | Beldex (BDX) | $0.0674 | ▼ -2.05% |
+| Uniswap (UNI) | $4.43 | ▲ +11.04% | Sky (SKY) | $0.0450 | ▼ -1.52% |
+| Venice Token (VVV) | $28.43 | ▲ +10.61% | Pieverse (PIEVERSE) | $3.98 | ▼ -0.83% |
 
 ## Trending now
 
-- GALA (GALA) (rank #372)
-- Solana (SOL) (rank #7)
-- Extended (XTEN) (rank #355)
-- Venice Token (VVV) (rank #54)
-- Monad (MON) (rank #129)
+- Bitcoin (BTC) (rank #1)
+- GALA (GALA) (rank #368)
+- Monad (MON) (rank #131)
+- Pepe (PEPE) (rank #47)
 - XRP (XRP) (rank #6)
-- Algorand (ALGO) (rank #68)
+- NEAR Protocol (NEAR) (rank #24)
+- Ethereum (ETH) (rank #2)
 
 ## Latest headlines
 
