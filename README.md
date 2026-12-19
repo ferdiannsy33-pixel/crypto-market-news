@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **19 Dec 2026, 11:48 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **19 Dec 2026, 17:35 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $46,919.00 | ▲ +5.30% |
-| Ethereum (ETH) | $1,555.88 | ▲ +9.24% |
-| Solana (SOL) | $59.67 | ▲ +7.66% |
-| BNB (BNB) | $452.16 | ▲ +4.58% |
-| XRP (XRP) | $0.7921 | ▲ +3.97% |
-| Dogecoin (DOGE) | $0.0493 | ▲ +8.10% |
-| Cardano (ADA) | $0.1349 | ▲ +5.47% |
+| Bitcoin (BTC) | $46,982.00 | ▲ +6.21% |
+| Ethereum (ETH) | $1,564.36 | ▲ +9.86% |
+| Solana (SOL) | $59.96 | ▲ +9.12% |
+| BNB (BNB) | $455.18 | ▲ +5.95% |
+| XRP (XRP) | $0.7964 | ▲ +5.30% |
+| Dogecoin (DOGE) | $0.0504 | ▲ +10.22% |
+| Cardano (ADA) | $0.1355 | ▲ +7.54% |
 
-_Prices as of 19 Dec 2026, 11:48 WIB._
+_Prices as of 19 Dec 2026, 17:35 WIB._
 
 **Fear & Greed Index: 12 (Extreme Fear)**
 
-**Total market cap:** $1,774,189,917,336 · **BTC dominance:** 53.2%
+**Total market cap:** $1,777,695,688,524 · **BTC dominance:** 53.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Worldcoin (WLD) | $0.2562 | ▲ +12.30% | Pearl (PEARL) | $1.59 | ▼ -2.43% |
-| Pump.fun (PUMP) | $0.0029 | ▲ +11.88% | Rain (RAIN) | $0.0017 | ▼ -2.07% |
-| Morpho (MORPHO) | $1.60 | ▲ +11.13% | Beldex (BDX) | $0.0674 | ▼ -2.05% |
-| Uniswap (UNI) | $4.43 | ▲ +11.04% | Sky (SKY) | $0.0450 | ▼ -1.52% |
-| Venice Token (VVV) | $28.43 | ▲ +10.61% | Pieverse (PIEVERSE) | $3.98 | ▼ -0.83% |
+| Midnight (NIGHT) | $0.0397 | ▲ +16.96% | Pieverse (PIEVERSE) | $3.72 | ▼ -8.88% |
+| Worldcoin (WLD) | $0.2591 | ▲ +16.28% | Pearl (PEARL) | $1.58 | ▼ -2.19% |
+| Morpho (MORPHO) | $1.68 | ▲ +16.21% | Beldex (BDX) | $0.0678 | ▼ -0.67% |
+| Bittensor (TAO) | $179.93 | ▲ +14.06% | EUR CoinVertible (EURCV) | $1.07 | ▼ -0.52% |
+| LayerZero (ZRO) | $0.7436 | ▲ +13.65% | EURC (EURC) | $1.07 | ▼ -0.52% |
 
 ## Trending now
 
-- Bitcoin (BTC) (rank #1)
-- GALA (GALA) (rank #368)
-- Monad (MON) (rank #131)
-- Pepe (PEPE) (rank #47)
-- XRP (XRP) (rank #6)
-- NEAR Protocol (NEAR) (rank #24)
 - Ethereum (ETH) (rank #2)
+- Bittensor (TAO) (rank #40)
+- Bitcoin (BTC) (rank #1)
+- GALA (GALA) (rank #364)
+- Ethena (ENA) (rank #48)
+- Starknet (STRK) (rank #110)
+- Algorand (ALGO) (rank #69)
 
 ## Latest headlines
 
