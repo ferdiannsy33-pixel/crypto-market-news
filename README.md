@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **19 Dec 2026, 06:51 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **19 Dec 2026, 11:32 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,8 +46,10 @@ _Prices as of 19 Dec 2026, 06:51 WIB._
 
 ## Latest headlines
 
-_Headlines as of 19 Dec 2026, 04:43 WIB._
+_Headlines as of 19 Dec 2026, 11:32 WIB._
 
+- [Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud](https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud) — _CoinDesk_
+  > Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of "nonpublic government information" and commodities fraud.
 - [Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock](https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares) — _CoinDesk_
   > The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership 
 - [Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization](https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization) — _CoinDesk_
@@ -56,18 +58,16 @@ _Headlines as of 19 Dec 2026, 04:43 WIB._
   > Your day-ahead look for Dec. 18, 2026
 - [Live updates: Bitcoin pulls off worst levels as stocks move higher](https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains) — _CoinDesk_
   > After a shaky start to the week, the Nasdaq was on track for a second straight day of big gains.
-- [Bank of Japan lifts rates to 31-year high as global tightening picks up](https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges) — _CoinDesk_
-  > Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and 
+- [Binance restricts KuCoin transactions following EU sanctions](https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.
+- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
 - [Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’](https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.
 - [Texas adopts new power grid fees for Bitcoin miners, AI data centers](https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.
 - [French Parliament passes 2027 budget without stablecoin swap tax](https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.
-- [SEC staff grants relief for Bullish, Equiniti stock tokenization](https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.
-- [Bitcoin reclaims $45K as Japan raises interest rates to 31-year high](https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.
 - [Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It](https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea) — _Decrypt_
   > Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.
 - [13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?](https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling) — _Decrypt_
@@ -78,6 +78,8 @@ _Headlines as of 19 Dec 2026, 04:43 WIB._
   > The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.
 - [North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI](https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi) — _Decrypt_
   > The FBI said North Korea's TraderTraitor used fake job listings and "code review tests" to plant malware and steal crypto from companies.
+- [SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens](https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203) — _The Block_
+  > The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.
 - [Binance adds USDC-settled perpetuals for chip stocks, gold and silver](https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186) — _The Block_
   > Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.
 - [Kalshi and five Native American tribes launch prediction-markets consortium](https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187) — _The Block_
@@ -86,8 +88,6 @@ _Headlines as of 19 Dec 2026, 04:43 WIB._
   > Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a "serial liar." USD1 supply has fallen ~51% in two months.
 - [Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security](https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159) — _The Block_
   > Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.
-- [Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff](https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108) — _The Block_
-  > Standard Chartered's Geoffrey Kendrick maintained his bullish view on Arbitrum despite recently slashing his bitcoin price forecasts.
 - [Marty Bent: The Real Endgame Behind the AI and Quantum Panic](https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Marty Bent: The Real Endgame Behind the AI and Quantum Panic TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to f
 - [Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades](https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades) — _Bitcoin Magazine_
