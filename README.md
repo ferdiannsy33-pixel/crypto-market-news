@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **19 Dec 2026, 22:46 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **19 Dec 2026, 23:45 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,18 +46,18 @@ _Prices as of 19 Dec 2026, 22:46 WIB._
 
 ## Latest headlines
 
-_Headlines as of 19 Dec 2026, 18:42 WIB._
+_Headlines as of 19 Dec 2026, 23:45 WIB._
 
+- [Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million](https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million) — _CoinDesk_
+  > An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.
+- [Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny](https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny) — _CoinDesk_
+  > Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source.
+- [Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts](https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts) — _CoinDesk_
+  > Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.
 - [Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud](https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud) — _CoinDesk_
   > Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of "nonpublic government information" and commodities fraud.
 - [Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock](https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares) — _CoinDesk_
   > The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership 
-- [Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization](https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization) — _CoinDesk_
-  > Strijers will report directly to CEO Brian Armstrong as Coinbase moves the exchange out of its institutional division. Two senior executives have also left the company.
-- [Bitcoin’s year in summary: More pain, less gain](https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain) — _CoinDesk_
-  > Your day-ahead look for Dec. 18, 2026
-- [Live updates: Bitcoin pulls off worst levels as stocks move higher](https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains) — _CoinDesk_
-  > After a shaky start to the week, the Nasdaq was on track for a second straight day of big gains.
 - [Binance restricts KuCoin transactions following EU sanctions](https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
@@ -68,6 +68,8 @@ _Headlines as of 19 Dec 2026, 18:42 WIB._
   > The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.
 - [French Parliament passes 2027 budget without stablecoin swap tax](https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.
+- [Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027](https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027) — _Decrypt_
+  > Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.
 - [Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It](https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea) — _Decrypt_
   > Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.
 - [13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?](https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling) — _Decrypt_
@@ -76,8 +78,6 @@ _Headlines as of 19 Dec 2026, 18:42 WIB._
   > Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of 
 - [Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy](https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy) — _Decrypt_
   > The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.
-- [North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI](https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi) — _Decrypt_
-  > The FBI said North Korea's TraderTraitor used fake job listings and "code review tests" to plant malware and steal crypto from companies.
 - [Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197) — _The Block_
   > In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.
 - [SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens](https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203) — _The Block_
@@ -88,6 +88,8 @@ _Headlines as of 19 Dec 2026, 18:42 WIB._
   > The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.
 - [‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin](https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171) — _The Block_
   > Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a "serial liar." USD1 supply has fallen ~51% in two months.
+- [Playing the Fed Pivot: Bitcoin Will BEAT Real Estate / Leon Wankum](https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate / Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin wil
 - [Marty Bent: The Real Endgame Behind the AI and Quantum Panic](https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Marty Bent: The Real Endgame Behind the AI and Quantum Panic TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to f
 - [Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades](https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades) — _Bitcoin Magazine_
@@ -96,8 +98,6 @@ _Headlines as of 19 Dec 2026, 18:42 WIB._
   > Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptograp
 - [Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire](https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone) — _Bitcoin Magazine_
   > Bitcoin Magazine Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire Several Bitcoin developers published Waystone, a revised proposal
-- [Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal](https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy) — _Bitcoin Magazine_
-  > Bitcoin Magazine Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal Block (XYZ) was charged with a willful violation of the Bank Secrecy Act 
 
 ## Archive
 

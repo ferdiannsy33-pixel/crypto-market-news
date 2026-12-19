@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-19T15:46:47Z",
-  "updated_at_wib": "2026-12-19 22:46 WIB",
+  "updated_at_utc": "2026-12-19T16:45:35Z",
+  "updated_at_wib": "2026-12-19 23:45 WIB",
   "prices_updated_at_wib": "19 Dec 2026, 22:46 WIB",
-  "news_updated_at_wib": "19 Dec 2026, 18:42 WIB",
+  "news_updated_at_wib": "19 Dec 2026, 23:45 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,27 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "desc": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.",
+      "published": "Sat, 19 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "desc": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source.",
+      "published": "Sat, 19 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "desc": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
+      "published": "Sat, 19 Dec 2026 12:39:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
       "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
       "desc": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud.",
@@ -170,27 +191,6 @@
       "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
       "desc": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership ",
       "published": "Fri, 18 Dec 2026 19:09:13 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-      "desc": "Strijers will report directly to CEO Brian Armstrong as Coinbase moves the exchange out of its institutional division. Two senior executives have also left the company.",
-      "published": "Fri, 18 Dec 2026 19:02:37 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin’s year in summary: More pain, less gain",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-      "desc": "Your day-ahead look for Dec. 18, 2026",
-      "published": "Fri, 18 Dec 2026 12:22:40 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-      "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-      "desc": "After a shaky start to the week, the Nasdaq was on track for a second straight day of big gains.",
-      "published": "Fri, 18 Dec 2026 10:37:46 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -229,6 +229,13 @@
     },
     {
       "source": "Decrypt",
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "desc": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+      "published": "Sat, 19 Dec 2026 15:01:03 +0000"
+    },
+    {
+      "source": "Decrypt",
       "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
       "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
       "desc": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
@@ -254,13 +261,6 @@
       "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
       "desc": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
       "published": "Fri, 18 Dec 2026 17:08:44 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-      "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-      "desc": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
-      "published": "Fri, 18 Dec 2026 13:18:36 +0000"
     },
     {
       "source": "The Block",
@@ -299,6 +299,13 @@
     },
     {
       "source": "Bitcoin Magazine",
+      "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+      "link": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+      "desc": "&#9654;Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin wil",
+      "published": "Sat, 19 Dec 2026 16:00:11 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
       "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
       "link": "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
       "desc": "&#9654;Bitcoin Magazine Marty Bent: The Real Endgame Behind the AI and Quantum Panic TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to f",
@@ -324,13 +331,6 @@
       "link": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
       "desc": "Bitcoin Magazine Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire Several Bitcoin developers published Waystone, a revised proposal",
       "published": "Fri, 18 Dec 2026 16:30:00 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
-      "link": "https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy",
-      "desc": "Bitcoin Magazine Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal Block (XYZ) was charged with a willful violation of the Bank Secrecy Act ",
-      "published": "Fri, 18 Dec 2026 15:45:00 +0000"
     }
   ]
 }
