@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-19T10:35:40Z",
-  "updated_at_wib": "2026-12-19 17:35 WIB",
+  "updated_at_utc": "2026-12-19T11:42:05Z",
+  "updated_at_wib": "2026-12-19 18:42 WIB",
   "prices_updated_at_wib": "19 Dec 2026, 17:35 WIB",
-  "news_updated_at_wib": "19 Dec 2026, 11:32 WIB",
+  "news_updated_at_wib": "19 Dec 2026, 18:42 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -264,6 +264,13 @@
     },
     {
       "source": "The Block",
+      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+      "desc": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+      "published": "Sat, 19 Dec 2026 05:30:00 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
       "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
       "desc": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
@@ -289,13 +296,6 @@
       "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
       "desc": "Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a \"serial liar.\" USD1 supply has fallen ~51% in two months.",
       "published": "Fri, 18 Dec 2026 18:06:12 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-      "desc": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.",
-      "published": "Fri, 18 Dec 2026 16:53:55 +0000"
     },
     {
       "source": "Bitcoin Magazine",

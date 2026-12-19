@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **19 Dec 2026, 17:35 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **19 Dec 2026, 18:42 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,7 +46,7 @@ _Prices as of 19 Dec 2026, 17:35 WIB._
 
 ## Latest headlines
 
-_Headlines as of 19 Dec 2026, 11:32 WIB._
+_Headlines as of 19 Dec 2026, 18:42 WIB._
 
 - [Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud](https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud) — _CoinDesk_
   > Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of "nonpublic government information" and commodities fraud.
@@ -78,6 +78,8 @@ _Headlines as of 19 Dec 2026, 11:32 WIB._
   > The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.
 - [North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI](https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi) — _Decrypt_
   > The FBI said North Korea's TraderTraitor used fake job listings and "code review tests" to plant malware and steal crypto from companies.
+- [Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197) — _The Block_
+  > In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.
 - [SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens](https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203) — _The Block_
   > The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.
 - [Binance adds USDC-settled perpetuals for chip stocks, gold and silver](https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186) — _The Block_
@@ -86,8 +88,6 @@ _Headlines as of 19 Dec 2026, 11:32 WIB._
   > The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.
 - [‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin](https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171) — _The Block_
   > Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a "serial liar." USD1 supply has fallen ~51% in two months.
-- [Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security](https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159) — _The Block_
-  > Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.
 - [Marty Bent: The Real Endgame Behind the AI and Quantum Panic](https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Marty Bent: The Real Endgame Behind the AI and Quantum Panic TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to f
 - [Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades](https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades) — _Bitcoin Magazine_
