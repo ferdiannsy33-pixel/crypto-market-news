@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **20 Dec 2026, 11:19 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **20 Dec 2026, 14:50 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $46,986.00 | ▼ -0.26% |
-| Ethereum (ETH) | $1,564.12 | ▼ -0.16% |
-| Solana (SOL) | $60.02 | ▲ +0.74% |
-| BNB (BNB) | $452.68 | ▼ -0.19% |
-| XRP (XRP) | $0.7888 | ▼ -0.41% |
-| Dogecoin (DOGE) | $0.0498 | ▲ +0.17% |
-| Cardano (ADA) | $0.1325 | ▼ -1.36% |
+| Bitcoin (BTC) | $46,560.00 | ▼ -1.27% |
+| Ethereum (ETH) | $1,550.40 | ▼ -1.33% |
+| Solana (SOL) | $59.74 | ▼ -0.92% |
+| BNB (BNB) | $451.43 | ▼ -0.98% |
+| XRP (XRP) | $0.7839 | ▼ -1.74% |
+| Dogecoin (DOGE) | $0.0498 | ▼ -0.31% |
+| Cardano (ADA) | $0.1320 | ▼ -2.33% |
 
-_Prices as of 20 Dec 2026, 08:45 WIB._
+_Prices as of 20 Dec 2026, 14:50 WIB._
 
 **Fear & Greed Index: 13 (Extreme Fear)**
 
-**Total market cap:** $1,778,118,504,864 · **BTC dominance:** 53.2%
+**Total market cap:** $1,764,826,397,454 · **BTC dominance:** 53.1%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Morpho (MORPHO) | $1.73 | ▲ +9.99% | Bitway (BTW) | $3.10 | ▼ -14.68% |
-| Ethena (ENA) | $0.1309 | ▲ +7.22% | Pieverse (PIEVERSE) | $3.60 | ▼ -9.79% |
-| Worldcoin (WLD) | $0.2600 | ▲ +6.99% | Pearl (PEARL) | $1.45 | ▼ -8.35% |
-| Bittensor (TAO) | $177.65 | ▲ +4.98% | Pi Network (PI) | $0.0511 | ▼ -5.98% |
-| Midnight (NIGHT) | $0.0390 | ▲ +3.83% | NEXO (NEXO) | $0.5153 | ▼ -4.93% |
+| Morpho (MORPHO) | $1.75 | ▲ +5.62% | Bitway (BTW) | $2.89 | ▼ -17.65% |
+| Venice Token (VVV) | $29.35 | ▲ +4.59% | Pearl (PEARL) | $1.46 | ▼ -7.86% |
+| Sky (SKY) | $0.0468 | ▲ +4.20% | Cronos (CRO) | $0.0330 | ▼ -6.15% |
+| Figure Heloc (FIGR_HELOC) | $1.06 | ▲ +4.01% | Worldcoin (WLD) | $0.2554 | ▼ -5.22% |
+| Ethena (ENA) | $0.1270 | ▲ +3.01% | Pi Network (PI) | $0.0520 | ▼ -5.17% |
 
 ## Trending now
 
-- NATIX Network (NATIX) (rank #834)
-- Solana (SOL) (rank #7)
-- Starknet (STRK) (rank #111)
 - Bitcoin (BTC) (rank #1)
-- Ethena (ENA) (rank #45)
-- Hyperliquid (HYPE) (rank #10)
-- Monero (XMR) (rank #15)
+- Starknet (STRK) (rank #101)
+- peaq (PEAQ) (rank #409)
+- Zcash (ZEC) (rank #11)
+- Venice Token (VVV) (rank #54)
+- Solana (SOL) (rank #7)
+- MultiversX (EGLD) (rank #237)
 
 ## Latest headlines
 
