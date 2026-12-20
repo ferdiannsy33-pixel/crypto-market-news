@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **20 Dec 2026, 14:50 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **20 Dec 2026, 18:49 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,7 +46,7 @@ _Prices as of 20 Dec 2026, 14:50 WIB._
 
 ## Latest headlines
 
-_Headlines as of 20 Dec 2026, 11:19 WIB._
+_Headlines as of 20 Dec 2026, 18:49 WIB._
 
 - [Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million](https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million) — _CoinDesk_
   > An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.
@@ -58,16 +58,16 @@ _Headlines as of 20 Dec 2026, 11:19 WIB._
   > Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of "nonpublic government information" and commodities fraud.
 - [Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock](https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares) — _CoinDesk_
   > The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership 
+- [Ethereum wallets should be quantum-safe without moving funds in 2027](https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Developers have scheduled two upgrades for the Hegótá fork next year
+- [Korean crypto investors feeling quantum anxiety as they near retirement: Report](https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Investors 40 and above make up about 80 percent of crypto holdings in Korea.
 - [Binance restricts KuCoin transactions following EU sanctions](https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
 - [Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’](https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.
-- [Texas adopts new power grid fees for Bitcoin miners, AI data centers](https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.
-- [French Parliament passes 2027 budget without stablecoin swap tax](https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.
 - [Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027](https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027) — _Decrypt_
   > Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.
 - [Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It](https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea) — _Decrypt_

@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-20T07:50:56Z",
-  "updated_at_wib": "2026-12-20 14:50 WIB",
+  "updated_at_utc": "2026-12-20T11:49:58Z",
+  "updated_at_wib": "2026-12-20 18:49 WIB",
   "prices_updated_at_wib": "20 Dec 2026, 14:50 WIB",
-  "news_updated_at_wib": "20 Dec 2026, 11:19 WIB",
+  "news_updated_at_wib": "20 Dec 2026, 18:49 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -194,6 +194,20 @@
     },
     {
       "source": "Cointelegraph",
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Developers have scheduled two upgrades for the Hegótá fork next year",
+      "published": "Sun, 20 Dec 2026 09:05:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+      "published": "Sun, 20 Dec 2026 07:43:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
       "title": "Binance restricts KuCoin transactions following EU sanctions",
       "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
@@ -212,20 +226,6 @@
       "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
       "published": "Fri, 18 Dec 2026 21:31:21 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
-      "published": "Fri, 18 Dec 2026 21:09:22 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
-      "published": "Fri, 18 Dec 2026 20:49:01 +0000"
     },
     {
       "source": "Decrypt",
