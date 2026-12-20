@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-20T18:44:51Z",
-  "updated_at_wib": "2026-12-21 01:44 WIB",
+  "updated_at_utc": "2026-12-20T21:17:34Z",
+  "updated_at_wib": "2026-12-21 04:17 WIB",
   "prices_updated_at_wib": "21 Dec 2026, 01:44 WIB",
-  "news_updated_at_wib": "21 Dec 2026, 00:02 WIB",
+  "news_updated_at_wib": "21 Dec 2026, 04:17 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -194,6 +194,13 @@
     },
     {
       "source": "Cointelegraph",
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
+      "published": "Sun, 20 Dec 2026 19:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
       "title": "How the fight against financial crime is helping criminals",
       "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
@@ -219,13 +226,6 @@
       "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Developers have scheduled two upgrades for the Hegótá fork next year",
       "published": "Sun, 20 Dec 2026 09:05:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
-      "published": "Sun, 20 Dec 2026 07:43:00 +0000"
     },
     {
       "source": "Decrypt",
@@ -264,6 +264,20 @@
     },
     {
       "source": "The Block",
+      "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+      "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+      "desc": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
+      "published": "Sun, 20 Dec 2026 21:13:10 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+      "desc": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
+      "published": "Sun, 20 Dec 2026 18:12:08 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
       "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
       "desc": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
@@ -282,20 +296,6 @@
       "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
       "desc": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
       "published": "Sat, 19 Dec 2026 21:47:34 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-      "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-      "desc": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
-      "published": "Sat, 19 Dec 2026 18:32:21 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-      "desc": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
-      "published": "Sat, 19 Dec 2026 05:30:00 +0000"
     },
     {
       "source": "Bitcoin Magazine",
