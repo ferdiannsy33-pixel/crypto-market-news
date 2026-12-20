@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **21 Dec 2026, 00:02 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **21 Dec 2026, 01:44 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $46,504.00 | ▼ -1.59% |
-| Ethereum (ETH) | $1,539.09 | ▼ -1.53% |
-| Solana (SOL) | $60.34 | ▲ +0.02% |
-| BNB (BNB) | $450.71 | ▼ -0.93% |
-| XRP (XRP) | $0.7845 | ▼ -1.52% |
-| Dogecoin (DOGE) | $0.0499 | ▼ -0.28% |
-| Cardano (ADA) | $0.1332 | ▼ -0.44% |
+| Bitcoin (BTC) | $46,731.00 | ▼ -0.13% |
+| Ethereum (ETH) | $1,544.66 | ▲ +0.33% |
+| Solana (SOL) | $59.96 | ▲ +0.61% |
+| BNB (BNB) | $452.27 | ▲ +0.35% |
+| XRP (XRP) | $0.7859 | ▼ -0.16% |
+| Dogecoin (DOGE) | $0.0495 | ▼ -0.08% |
+| Cardano (ADA) | $0.1330 | ▲ +0.10% |
 
-_Prices as of 20 Dec 2026, 21:16 WIB._
+_Prices as of 21 Dec 2026, 01:44 WIB._
 
 **Fear & Greed Index: 13 (Extreme Fear)**
 
-**Total market cap:** $1,763,626,859,962 · **BTC dominance:** 53.1%
+**Total market cap:** $1,768,325,358,445 · **BTC dominance:** 53.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Venice Token (VVV) | $31.59 | ▲ +11.05% | Bitway (BTW) | $1.77 | ▼ -50.18% |
-| Midnight (NIGHT) | $0.0415 | ▲ +8.51% | Sky (SKY) | $0.0459 | ▼ -5.84% |
-| Pieverse (PIEVERSE) | $3.85 | ▲ +6.31% | Pearl (PEARL) | $1.49 | ▼ -4.79% |
-| Arbitrum (ARB) | $0.1148 | ▲ +4.16% | Cronos (CRO) | $0.0331 | ▼ -4.64% |
-| Figure Heloc (FIGR_HELOC) | $1.07 | ▲ +4.08% | Bittensor (TAO) | $173.78 | ▼ -3.08% |
+| Venice Token (VVV) | $31.06 | ▲ +11.72% | Bitway (BTW) | $2.10 | ▼ -38.18% |
+| Algorand (ALGO) | $0.1145 | ▲ +10.48% | Ondo (ONDO) | $0.2010 | ▼ -8.32% |
+| Pieverse (PIEVERSE) | $3.97 | ▲ +9.38% | Sky (SKY) | $0.0452 | ▼ -6.67% |
+| Midnight (NIGHT) | $0.0410 | ▲ +7.64% | Worldcoin (WLD) | $0.2448 | ▼ -6.57% |
+| Arbitrum (ARB) | $0.1112 | ▲ +3.41% | Cronos (CRO) | $0.0332 | ▼ -4.40% |
 
 ## Trending now
 
-- NATIX Network (NATIX) (rank #901)
-- SkyAI (SKYAI) (rank #210)
-- Venice Token (VVV) (rank #50)
-- Solana (SOL) (rank #7)
-- Bitcoin (BTC) (rank #1)
-- Lighter (LIT) (rank #82)
+- Ondo (ONDO) (rank #68)
 - Starknet (STRK) (rank #101)
+- Bitway (BTW) (rank #54)
+- Bitcoin (BTC) (rank #1)
+- Venice Token (VVV) (rank #50)
+- Dogecoin (DOGE) (rank #13)
+- Algorand (ALGO) (rank #64)
 
 ## Latest headlines
 
