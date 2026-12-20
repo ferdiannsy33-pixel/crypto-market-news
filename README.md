@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **21 Dec 2026, 04:17 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **21 Dec 2026, 05:13 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $46,731.00 | ▼ -0.13% |
-| Ethereum (ETH) | $1,544.66 | ▲ +0.33% |
-| Solana (SOL) | $59.96 | ▲ +0.61% |
-| BNB (BNB) | $452.27 | ▲ +0.35% |
-| XRP (XRP) | $0.7859 | ▼ -0.16% |
-| Dogecoin (DOGE) | $0.0495 | ▼ -0.08% |
-| Cardano (ADA) | $0.1330 | ▲ +0.10% |
+| Bitcoin (BTC) | $46,404.00 | ▼ -1.35% |
+| Ethereum (ETH) | $1,538.66 | ▼ -1.11% |
+| Solana (SOL) | $59.52 | ▼ -0.97% |
+| BNB (BNB) | $450.71 | ▼ -0.77% |
+| XRP (XRP) | $0.7794 | ▼ -1.70% |
+| Dogecoin (DOGE) | $0.0489 | ▼ -2.19% |
+| Cardano (ADA) | $0.1323 | ▼ -1.06% |
 
-_Prices as of 21 Dec 2026, 01:44 WIB._
+_Prices as of 21 Dec 2026, 05:13 WIB._
 
 **Fear & Greed Index: 13 (Extreme Fear)**
 
-**Total market cap:** $1,768,325,358,445 · **BTC dominance:** 53.2%
+**Total market cap:** $1,758,336,435,361 · **BTC dominance:** 53.0%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Venice Token (VVV) | $31.06 | ▲ +11.72% | Bitway (BTW) | $2.10 | ▼ -38.18% |
-| Algorand (ALGO) | $0.1145 | ▲ +10.48% | Ondo (ONDO) | $0.2010 | ▼ -8.32% |
-| Pieverse (PIEVERSE) | $3.97 | ▲ +9.38% | Sky (SKY) | $0.0452 | ▼ -6.67% |
-| Midnight (NIGHT) | $0.0410 | ▲ +7.64% | Worldcoin (WLD) | $0.2448 | ▼ -6.57% |
-| Arbitrum (ARB) | $0.1112 | ▲ +3.41% | Cronos (CRO) | $0.0332 | ▼ -4.40% |
+| Venice Token (VVV) | $31.27 | ▲ +7.70% | Bitway (BTW) | $2.06 | ▼ -37.43% |
+| Pieverse (PIEVERSE) | $3.88 | ▲ +6.90% | Ondo (ONDO) | $0.1894 | ▼ -15.09% |
+| Midnight (NIGHT) | $0.0409 | ▲ +5.82% | Ethena (ENA) | $0.1253 | ▼ -8.74% |
+| Pearl (PEARL) | $1.52 | ▲ +4.23% | Worldcoin (WLD) | $0.2416 | ▼ -7.32% |
+| Algorand (ALGO) | $0.1084 | ▲ +4.18% | Internet Computer (ICP) | $1.49 | ▼ -5.71% |
 
 ## Trending now
 
-- Ondo (ONDO) (rank #68)
-- Starknet (STRK) (rank #101)
-- Bitway (BTW) (rank #54)
-- Bitcoin (BTC) (rank #1)
 - Venice Token (VVV) (rank #50)
-- Dogecoin (DOGE) (rank #13)
-- Algorand (ALGO) (rank #64)
+- Ondo (ONDO) (rank #69)
+- Starknet (STRK) (rank #101)
+- Bitcoin (BTC) (rank #1)
+- Bittensor (TAO) (rank #39)
+- Solana (SOL) (rank #7)
+- Useless Coin (USELESS) (rank #186)
 
 ## Latest headlines
 
