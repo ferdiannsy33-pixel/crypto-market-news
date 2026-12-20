@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **20 Dec 2026, 08:45 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **20 Dec 2026, 11:19 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,7 +46,7 @@ _Prices as of 20 Dec 2026, 08:45 WIB._
 
 ## Latest headlines
 
-_Headlines as of 20 Dec 2026, 04:00 WIB._
+_Headlines as of 20 Dec 2026, 11:19 WIB._
 
 - [Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million](https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million) — _CoinDesk_
   > An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.
@@ -78,16 +78,16 @@ _Headlines as of 20 Dec 2026, 04:00 WIB._
   > Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of 
 - [Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy](https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy) — _Decrypt_
   > The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.
+- [Canton Network activates post-quantum signatures 11 days after fast-tracking rollout](https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221) — _The Block_
+  > Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.
+- [Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits](https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225) — _The Block_
+  > The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.
 - [Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack](https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215) — _The Block_
   > Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.
 - [Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197) — _The Block_
   > In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.
 - [SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens](https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203) — _The Block_
   > The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.
-- [Binance adds USDC-settled perpetuals for chip stocks, gold and silver](https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186) — _The Block_
-  > Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.
-- [Kalshi and five Native American tribes launch prediction-markets consortium](https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187) — _The Block_
-  > The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.
 - [America’s Energy Bottleneck is Forcing a Race for the Arctic](https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand
 - [Playing the Fed Pivot: Bitcoin Will BEAT Real Estate / Leon Wankum](https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum) — _Bitcoin Magazine_

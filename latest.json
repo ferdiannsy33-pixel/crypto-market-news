@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-20T01:45:50Z",
-  "updated_at_wib": "2026-12-20 08:45 WIB",
+  "updated_at_utc": "2026-12-20T04:19:29Z",
+  "updated_at_wib": "2026-12-20 11:19 WIB",
   "prices_updated_at_wib": "20 Dec 2026, 08:45 WIB",
-  "news_updated_at_wib": "20 Dec 2026, 04:00 WIB",
+  "news_updated_at_wib": "20 Dec 2026, 11:19 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -264,6 +264,20 @@
     },
     {
       "source": "The Block",
+      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "desc": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
+      "published": "Sat, 19 Dec 2026 23:08:53 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "desc": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+      "published": "Sat, 19 Dec 2026 21:47:34 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
       "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
       "desc": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
@@ -282,20 +296,6 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
       "desc": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
       "published": "Fri, 18 Dec 2026 22:09:09 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-      "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-      "desc": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
-      "published": "Fri, 18 Dec 2026 21:16:29 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
-      "link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
-      "desc": "The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.",
-      "published": "Fri, 18 Dec 2026 20:48:09 +0000"
     },
     {
       "source": "Bitcoin Magazine",
