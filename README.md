@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **20 Dec 2026, 05:54 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **20 Dec 2026, 08:45 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,166.00 | ▲ +3.15% |
-| Ethereum (ETH) | $1,560.31 | ▲ +2.46% |
-| Solana (SOL) | $60.18 | ▲ +4.01% |
-| BNB (BNB) | $454.25 | ▲ +2.40% |
-| XRP (XRP) | $0.7944 | ▲ +2.90% |
-| Dogecoin (DOGE) | $0.0501 | ▲ +4.39% |
-| Cardano (ADA) | $0.1342 | ▲ +2.50% |
+| Bitcoin (BTC) | $46,986.00 | ▼ -0.26% |
+| Ethereum (ETH) | $1,564.12 | ▼ -0.16% |
+| Solana (SOL) | $60.02 | ▲ +0.74% |
+| BNB (BNB) | $452.68 | ▼ -0.19% |
+| XRP (XRP) | $0.7888 | ▼ -0.41% |
+| Dogecoin (DOGE) | $0.0498 | ▲ +0.17% |
+| Cardano (ADA) | $0.1325 | ▼ -1.36% |
 
-_Prices as of 20 Dec 2026, 05:54 WIB._
+_Prices as of 20 Dec 2026, 08:45 WIB._
 
-**Fear & Greed Index: 12 (Extreme Fear)**
+**Fear & Greed Index: 13 (Extreme Fear)**
 
-**Total market cap:** $1,782,817,168,745 · **BTC dominance:** 53.2%
+**Total market cap:** $1,778,118,504,864 · **BTC dominance:** 53.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Ethena (ENA) | $0.1363 | ▲ +14.11% | Pieverse (PIEVERSE) | $3.60 | ▼ -12.26% |
-| Worldcoin (WLD) | $0.2622 | ▲ +11.73% | Pearl (PEARL) | $1.45 | ▼ -9.87% |
-| Morpho (MORPHO) | $1.70 | ▲ +11.23% | Bitway (BTW) | $3.33 | ▼ -8.83% |
-| Bittensor (TAO) | $179.60 | ▲ +9.18% | Rain (RAIN) | $0.0017 | ▼ -3.37% |
-| Midnight (NIGHT) | $0.0387 | ▲ +8.15% | NEXO (NEXO) | $0.5173 | ▼ -2.25% |
+| Morpho (MORPHO) | $1.73 | ▲ +9.99% | Bitway (BTW) | $3.10 | ▼ -14.68% |
+| Ethena (ENA) | $0.1309 | ▲ +7.22% | Pieverse (PIEVERSE) | $3.60 | ▼ -9.79% |
+| Worldcoin (WLD) | $0.2600 | ▲ +6.99% | Pearl (PEARL) | $1.45 | ▼ -8.35% |
+| Bittensor (TAO) | $177.65 | ▲ +4.98% | Pi Network (PI) | $0.0511 | ▼ -5.98% |
+| Midnight (NIGHT) | $0.0390 | ▲ +3.83% | NEXO (NEXO) | $0.5153 | ▼ -4.93% |
 
 ## Trending now
 
-- Starknet (STRK) (rank #112)
-- Bitcoin (BTC) (rank #1)
-- NATIX Network (NATIX) (rank #826)
+- NATIX Network (NATIX) (rank #834)
 - Solana (SOL) (rank #7)
-- Ethereum (ETH) (rank #2)
-- Ethena (ENA) (rank #43)
-- Jelly-My-Jelly (JELLYJELLY) (rank #632)
+- Starknet (STRK) (rank #111)
+- Bitcoin (BTC) (rank #1)
+- Ethena (ENA) (rank #45)
+- Hyperliquid (HYPE) (rank #10)
+- Monero (XMR) (rank #15)
 
 ## Latest headlines
 
