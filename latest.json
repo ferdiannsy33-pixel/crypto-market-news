@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-20T14:16:04Z",
-  "updated_at_wib": "2026-12-20 21:16 WIB",
+  "updated_at_utc": "2026-12-20T17:02:33Z",
+  "updated_at_wib": "2026-12-21 00:02 WIB",
   "prices_updated_at_wib": "20 Dec 2026, 21:16 WIB",
-  "news_updated_at_wib": "20 Dec 2026, 18:49 WIB",
+  "news_updated_at_wib": "21 Dec 2026, 00:02 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -194,6 +194,27 @@
     },
     {
       "source": "Cointelegraph",
+      "title": "How the fight against financial crime is helping criminals",
+      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+      "published": "Sun, 20 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published": "Sun, 20 Dec 2026 12:15:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
+      "published": "Sun, 20 Dec 2026 11:53:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
       "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
       "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Developers have scheduled two upgrades for the Hegótá fork next year",
@@ -207,25 +228,11 @@
       "published": "Sun, 20 Dec 2026 07:43:00 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
-      "published": "Fri, 18 Dec 2026 22:05:48 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Fri, 18 Dec 2026 21:58:56 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
-      "published": "Fri, 18 Dec 2026 21:31:21 +0000"
+      "source": "Decrypt",
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "desc": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binan",
+      "published": "Sun, 20 Dec 2026 15:01:04 +0000"
     },
     {
       "source": "Decrypt",
@@ -256,11 +263,11 @@
       "published": "Fri, 18 Dec 2026 17:52:03 +0000"
     },
     {
-      "source": "Decrypt",
-      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-      "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-      "desc": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
-      "published": "Fri, 18 Dec 2026 17:08:44 +0000"
+      "source": "The Block",
+      "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+      "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+      "desc": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
+      "published": "Sun, 20 Dec 2026 14:53:50 +0000"
     },
     {
       "source": "The Block",
@@ -289,13 +296,6 @@
       "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
       "desc": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
       "published": "Sat, 19 Dec 2026 05:30:00 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
-      "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
-      "desc": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
-      "published": "Fri, 18 Dec 2026 22:09:09 +0000"
     },
     {
       "source": "Bitcoin Magazine",
