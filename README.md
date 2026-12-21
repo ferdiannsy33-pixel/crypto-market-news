@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **21 Dec 2026, 11:47 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **21 Dec 2026, 15:41 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $45,942.00 | ▼ -2.10% |
-| Ethereum (ETH) | $1,517.39 | ▼ -2.88% |
-| Solana (SOL) | $58.72 | ▼ -2.15% |
-| BNB (BNB) | $446.78 | ▼ -1.20% |
-| XRP (XRP) | $0.7684 | ▼ -2.53% |
-| Dogecoin (DOGE) | $0.0481 | ▼ -3.32% |
-| Cardano (ADA) | $0.1310 | ▼ -1.02% |
+| Bitcoin (BTC) | $45,568.00 | ▼ -2.19% |
+| Ethereum (ETH) | $1,505.55 | ▼ -2.91% |
+| Solana (SOL) | $58.37 | ▼ -2.20% |
+| BNB (BNB) | $443.63 | ▼ -1.66% |
+| XRP (XRP) | $0.7652 | ▼ -2.19% |
+| Dogecoin (DOGE) | $0.0481 | ▼ -3.70% |
+| Cardano (ADA) | $0.1292 | ▼ -2.23% |
 
-_Prices as of 21 Dec 2026, 08:30 WIB._
+_Prices as of 21 Dec 2026, 15:41 WIB._
 
 **Fear & Greed Index: 14 (Extreme Fear)**
 
-**Total market cap:** $1,743,887,494,648 · **BTC dominance:** 53.0%
+**Total market cap:** $1,732,785,232,202 · **BTC dominance:** 52.9%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pieverse (PIEVERSE) | $3.78 | ▲ +5.16% | Bitway (BTW) | $1.90 | ▼ -34.35% |
-| Algorand (ALGO) | $0.1084 | ▲ +4.67% | Ondo (ONDO) | $0.1833 | ▼ -17.45% |
-| Pearl (PEARL) | $1.53 | ▲ +4.62% | Sky (SKY) | $0.0437 | ▼ -8.47% |
-| Midnight (NIGHT) | $0.0404 | ▲ +3.87% | Worldcoin (WLD) | $0.2384 | ▼ -8.10% |
-| Venice Token (VVV) | $30.32 | ▲ +1.82% | Lighter (LIT) | $2.44 | ▼ -7.37% |
+| Pieverse (PIEVERSE) | $3.81 | ▲ +4.28% | Bitway (BTW) | $1.72 | ▼ -41.49% |
+| JUST (JST) | $0.1593 | ▲ +2.36% | Ondo (ONDO) | $0.1850 | ▼ -15.43% |
+| Rain (RAIN) | $0.0017 | ▲ +1.79% | Morpho (MORPHO) | $1.64 | ▼ -6.89% |
+| Midnight (NIGHT) | $0.0400 | ▲ +1.48% | LayerZero (ZRO) | $0.6682 | ▼ -6.79% |
+| Venice Token (VVV) | $30.04 | ▲ +1.46% | Worldcoin (WLD) | $0.2388 | ▼ -5.97% |
 
 ## Trending now
 
-- Bitcoin (BTC) (rank #1)
+- Solana (SOL) (rank #7)
 - Ondo (ONDO) (rank #69)
-- Zcash (ZEC) (rank #11)
-- NEAR Protocol (NEAR) (rank #26)
-- Pons (PONS) (rank #224)
+- Bitcoin (BTC) (rank #1)
 - Venice Token (VVV) (rank #51)
-- Pump.fun (PUMP) (rank #67)
+- Ethereum (ETH) (rank #2)
+- Bittensor (TAO) (rank #39)
+- Pi Network (PI) (rank #86)
 
 ## Latest headlines
 
