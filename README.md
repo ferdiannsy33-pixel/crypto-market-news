@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **21 Dec 2026, 05:13 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **21 Dec 2026, 08:30 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $46,404.00 | ▼ -1.35% |
-| Ethereum (ETH) | $1,538.66 | ▼ -1.11% |
-| Solana (SOL) | $59.52 | ▼ -0.97% |
-| BNB (BNB) | $450.71 | ▼ -0.77% |
-| XRP (XRP) | $0.7794 | ▼ -1.70% |
-| Dogecoin (DOGE) | $0.0489 | ▼ -2.19% |
-| Cardano (ADA) | $0.1323 | ▼ -1.06% |
+| Bitcoin (BTC) | $45,942.00 | ▼ -2.10% |
+| Ethereum (ETH) | $1,517.39 | ▼ -2.88% |
+| Solana (SOL) | $58.72 | ▼ -2.15% |
+| BNB (BNB) | $446.78 | ▼ -1.20% |
+| XRP (XRP) | $0.7684 | ▼ -2.53% |
+| Dogecoin (DOGE) | $0.0481 | ▼ -3.32% |
+| Cardano (ADA) | $0.1310 | ▼ -1.02% |
 
-_Prices as of 21 Dec 2026, 05:13 WIB._
+_Prices as of 21 Dec 2026, 08:30 WIB._
 
-**Fear & Greed Index: 13 (Extreme Fear)**
+**Fear & Greed Index: 14 (Extreme Fear)**
 
-**Total market cap:** $1,758,336,435,361 · **BTC dominance:** 53.0%
+**Total market cap:** $1,743,887,494,648 · **BTC dominance:** 53.0%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Venice Token (VVV) | $31.27 | ▲ +7.70% | Bitway (BTW) | $2.06 | ▼ -37.43% |
-| Pieverse (PIEVERSE) | $3.88 | ▲ +6.90% | Ondo (ONDO) | $0.1894 | ▼ -15.09% |
-| Midnight (NIGHT) | $0.0409 | ▲ +5.82% | Ethena (ENA) | $0.1253 | ▼ -8.74% |
-| Pearl (PEARL) | $1.52 | ▲ +4.23% | Worldcoin (WLD) | $0.2416 | ▼ -7.32% |
-| Algorand (ALGO) | $0.1084 | ▲ +4.18% | Internet Computer (ICP) | $1.49 | ▼ -5.71% |
+| Pieverse (PIEVERSE) | $3.78 | ▲ +5.16% | Bitway (BTW) | $1.90 | ▼ -34.35% |
+| Algorand (ALGO) | $0.1084 | ▲ +4.67% | Ondo (ONDO) | $0.1833 | ▼ -17.45% |
+| Pearl (PEARL) | $1.53 | ▲ +4.62% | Sky (SKY) | $0.0437 | ▼ -8.47% |
+| Midnight (NIGHT) | $0.0404 | ▲ +3.87% | Worldcoin (WLD) | $0.2384 | ▼ -8.10% |
+| Venice Token (VVV) | $30.32 | ▲ +1.82% | Lighter (LIT) | $2.44 | ▼ -7.37% |
 
 ## Trending now
 
-- Venice Token (VVV) (rank #50)
-- Ondo (ONDO) (rank #69)
-- Starknet (STRK) (rank #101)
 - Bitcoin (BTC) (rank #1)
-- Bittensor (TAO) (rank #39)
-- Solana (SOL) (rank #7)
-- Useless Coin (USELESS) (rank #186)
+- Ondo (ONDO) (rank #69)
+- Zcash (ZEC) (rank #11)
+- NEAR Protocol (NEAR) (rank #26)
+- Pons (PONS) (rank #224)
+- Venice Token (VVV) (rank #51)
+- Pump.fun (PUMP) (rank #67)
 
 ## Latest headlines
 
