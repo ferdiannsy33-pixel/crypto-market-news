@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **22 Dec 2026, 01:48 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **22 Dec 2026, 05:26 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,57 +46,58 @@ _Prices as of 22 Dec 2026, 01:48 WIB._
 
 ## Latest headlines
 
-_Headlines as of 21 Dec 2026, 21:39 WIB._
+_Headlines as of 22 Dec 2026, 05:26 WIB._
 
+- [Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban](https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban) — _CoinDesk_
+  > The legislation is on its way to President Trump's desk, but it doesn't address popular sports betting, focusing only on death, war, terrorism and assassination.
+- [SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets](https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets) — _CoinDesk_
+  > The SEC's overhaul could make it easier for onchain markets to compete with traditional platforms.
+- [Tom Lee says Bitmine is done buying ether after amassing 5% of its supply](https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss) — _CoinDesk_
+  > The Ethereum treasury's 76-week ether buying spree is over, Lee confirmed to CoinDesk.
 - [Bitcoin developers propose new ways to protect BTC without retiring existing security](https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security) — _CoinDesk_
   > A new proposal would allow bitcoin holders to keep using today's cheaper digital signatures while keeping quantum-resistant methods in reserve, an approach some developers say coul
 - [Ethereum plans to suspend security penalty over quantum attack concerns](https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns) — _CoinDesk_
   > Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000 innocent validators penalized
-- [Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.](https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree) — _CoinDesk_
-  > Crypto’s days of token launches and hype-driven trading may be winding down as biggest industry participants pivot toward real-world financial products.
-- [Live updates: Bitcoin is heading for its first-ever back-to-back annual loss](https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss) — _CoinDesk_
-- [Bitcoin is again struggling to join the Wall Street recovery. Here's why](https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why) — _CoinDesk_
-  > The Nasdaq 100 and S&P 500 indexes surged last week, yet bitcoin slipped 2%. Institutional withdrawals and options market mechanics explain the divergence.
-- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [Aptos community approves post-quantum signatures with 100% support](https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.
-- [Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M](https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.
-- [Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards](https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.
-- [Coinbase, Kakao Pay partner on Korean won stablecoin business](https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.
+- [US Congress passes bill to ban prediction market bets on war, death](https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.
+- [AI models cast doubt on agentic payments gaining traction in 2027](https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.
+- [JPMorgan extends blockchain deposit services to Japanese lenders: Report](https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.
+- [BlackRock, VanEck funds rank highest in Solana token risk assessment](https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.
+- [Bitmine reaches 5% of Ether supply despite $11B in paper losses](https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.
+- [Top 10 Best-Performing Crypto Assets of 2026](https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026) — _Decrypt_
+  > Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.
+- [Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose](https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang) — _Decrypt_
+  > From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a le
 - [Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase](https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase) — _Decrypt_
-  > Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop.
+  > Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.
 - [Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?](https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move) — _Decrypt_
   > Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?
 - ['An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase](https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase) — _Decrypt_
   > Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.
-- [Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote](https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote) — _Decrypt_
-  > Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.
-- [Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'](https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation) — _Decrypt_
-  > "That phase is over," Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what "actually works."
-- [MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs](https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292) — _The Block_
-  > MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.
-- [Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades](https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273) — _The Block_
-  > The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.
-- [Ethereum OG moves $152 million in ETH after six years of dormancy](https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264) — _The Block_
-  > The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.
-- [South Korea’s Kakao Pay partners with Coinbase on won stablecoin push](https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255) — _The Block_
-  > The two companies plan to collaborate on strategic initiatives and examine ways to expand the stablecoin's global market access.
-- [ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ](https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249) — _The Block_
-  > The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.
-- [Bitcoin Price Falls Below $45,000 as Weekend Rally Fades](https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend) — _Bitcoin Magazine_
-  > Bitcoin Magazine Bitcoin Price Falls Below $45,000 as Weekend Rally Fades The bitcoin price fell to $44,823.88 at 9:12 a.m. ET on Monday, down 5.5% from a weekend high of $47,437.5
-- [Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase](https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551) — _Bitcoin Magazine_
-  > Bitcoin Magazine Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase Strategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at 
-- [Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught](https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught Hydra Host co-founder and CEO Ariel Deschapell warns that every bank you've ever h
-- [America’s Energy Bottleneck is Forcing a Race for the Arctic](https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand
-- [Playing the Fed Pivot: Bitcoin Will BEAT Real Estate / Leon Wankum](https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate / Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin wil
+- [DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme](https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459) — _The Block_
+  > The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.
+- [House passes bill banning prediction market bets on war and death, sending it to Trump’s desk](https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425) — _The Block_
+  > For the better part of the year, the CFTC has said it has "exclusive jurisdiction" over prediction markets, but some states disagree.
+- [Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million](https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339) — _The Block_
+  > Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading.
+- [Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks](https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325) — _The Block_
+  > Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.
+- [Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more](https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324) — _The Block_
+  > The largest bitcoin treasury companies continued their buying ways, heading into the year’s shortened holiday trading weeks. Strategy (MSTR) purchased 1,500 BTC for $68.3 million a
+- [Coinbase CTO Responds to Bitcoin AI & Quantum Threats / Rob Witoff](https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Coinbase CTO Responds to Bitcoin AI &amp; Quantum Threats / Rob Witoff Coinbase CTO Rob Witoff responds to the quantum and AI threats facing Bitcoin, saying
+- [David Zell: Anthropic’s Dangerous Power Games Risk the World](https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine David Zell: Anthropic’s Dangerous Power Games Risk the World David Zell, president of the Finney Foundation, warns Anthropic's new policy shows how much pow
+- [BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin](https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap) — _Bitcoin Magazine_
+  > Bitcoin Magazine BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin BitGo said it plans automated migration in the first quarter of 2027 to hel
+- [Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%](https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds) — _Bitcoin Magazine_
+  > Bitcoin Magazine Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60% Bitwise said Polymarket odds of a quantum-resistant Bitcoin upgrade by the end of
+- [Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC](https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million) — _Bitcoin Magazine_
+  > Bitcoin Magazine Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC Strive bought 40 bitcoin for $1.8 million at an average of $45,541 per coin between 
 
 ## Archive
 
