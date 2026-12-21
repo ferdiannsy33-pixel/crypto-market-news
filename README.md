@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **21 Dec 2026, 21:39 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **22 Dec 2026, 01:48 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $45,568.00 | ▼ -2.19% |
-| Ethereum (ETH) | $1,505.55 | ▼ -2.91% |
-| Solana (SOL) | $58.37 | ▼ -2.20% |
-| BNB (BNB) | $443.63 | ▼ -1.66% |
-| XRP (XRP) | $0.7652 | ▼ -2.19% |
-| Dogecoin (DOGE) | $0.0481 | ▼ -3.70% |
-| Cardano (ADA) | $0.1292 | ▼ -2.23% |
+| Bitcoin (BTC) | $44,780.00 | ▼ -4.41% |
+| Ethereum (ETH) | $1,478.05 | ▼ -4.73% |
+| Solana (SOL) | $57.29 | ▼ -4.89% |
+| BNB (BNB) | $438.38 | ▼ -3.31% |
+| XRP (XRP) | $0.7499 | ▼ -4.85% |
+| Dogecoin (DOGE) | $0.0478 | ▼ -3.94% |
+| Cardano (ADA) | $0.1258 | ▼ -5.77% |
 
-_Prices as of 21 Dec 2026, 15:41 WIB._
+_Prices as of 22 Dec 2026, 01:48 WIB._
 
 **Fear & Greed Index: 14 (Extreme Fear)**
 
-**Total market cap:** $1,732,785,232,202 · **BTC dominance:** 52.9%
+**Total market cap:** $1,709,116,545,254 · **BTC dominance:** 52.7%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pieverse (PIEVERSE) | $3.81 | ▲ +4.28% | Bitway (BTW) | $1.72 | ▼ -41.49% |
-| JUST (JST) | $0.1593 | ▲ +2.36% | Ondo (ONDO) | $0.1850 | ▼ -15.43% |
-| Rain (RAIN) | $0.0017 | ▲ +1.79% | Morpho (MORPHO) | $1.64 | ▼ -6.89% |
-| Midnight (NIGHT) | $0.0400 | ▲ +1.48% | LayerZero (ZRO) | $0.6682 | ▼ -6.79% |
-| Venice Token (VVV) | $30.04 | ▲ +1.46% | Worldcoin (WLD) | $0.2388 | ▼ -5.97% |
+| 币安人生 (BinanceLife) (币安人生) | $0.5083 | ▲ +3.40% | Bitway (BTW) | $1.54 | ▼ -24.30% |
+| Sky (SKY) | $0.0465 | ▲ +2.61% | Ondo (ONDO) | $0.1581 | ▼ -21.59% |
+| JUST (JST) | $0.1606 | ▲ +0.97% | Algorand (ALGO) | $0.0982 | ▼ -14.52% |
+| EUR CoinVertible (EURCV) | $1.07 | ▲ +0.29% | LayerZero (ZRO) | $0.6427 | ▼ -9.15% |
+| EURC (EURC) | $1.07 | ▲ +0.27% | Pump.fun (PUMP) | $0.0026 | ▼ -8.92% |
 
 ## Trending now
 
-- Solana (SOL) (rank #7)
-- Ondo (ONDO) (rank #69)
+- Ondo (ONDO) (rank #71)
 - Bitcoin (BTC) (rank #1)
-- Venice Token (VVV) (rank #51)
-- Ethereum (ETH) (rank #2)
-- Bittensor (TAO) (rank #39)
-- Pi Network (PI) (rank #86)
+- HOME (HOME) (rank #516)
+- Zcash (ZEC) (rank #11)
+- Hyperliquid (HYPE) (rank #10)
+- Solana (SOL) (rank #7)
+- Venice Token (VVV) (rank #52)
 
 ## Latest headlines
 
@@ -100,7 +100,7 @@ _Headlines as of 21 Dec 2026, 21:39 WIB._
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-21.md)
+- [Today's full digest](digests/2026-12-22.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
