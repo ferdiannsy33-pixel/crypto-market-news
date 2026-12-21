@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-21T01:30:22Z",
-  "updated_at_wib": "2026-12-21 08:30 WIB",
+  "updated_at_utc": "2026-12-21T04:47:22Z",
+  "updated_at_wib": "2026-12-21 11:47 WIB",
   "prices_updated_at_wib": "21 Dec 2026, 08:30 WIB",
-  "news_updated_at_wib": "21 Dec 2026, 04:17 WIB",
+  "news_updated_at_wib": "21 Dec 2026, 11:47 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,20 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "desc": "\"The idea that he's dead, or burned his keys, because lots of old coins didn’t move - pure speculation,\" said legendary cypherpunk Adam Back.",
+      "published": "Mon, 21 Dec 2026 00:22:02 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "desc": "The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors.",
+      "published": "Sun, 20 Dec 2026 22:21:27 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
       "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
       "desc": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.",
@@ -179,18 +193,18 @@
       "published": "Sat, 19 Dec 2026 12:39:00 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-      "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-      "desc": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud.",
-      "published": "Fri, 18 Dec 2026 23:42:28 +0000"
+      "source": "Cointelegraph",
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+      "published": "Mon, 21 Dec 2026 03:52:03 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-      "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-      "desc": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership ",
-      "published": "Fri, 18 Dec 2026 19:09:13 +0000"
+      "source": "Cointelegraph",
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+      "published": "Mon, 21 Dec 2026 01:32:03 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -212,20 +226,6 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "published": "Sun, 20 Dec 2026 12:15:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
-      "published": "Sun, 20 Dec 2026 11:53:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Developers have scheduled two upgrades for the Hegótá fork next year",
-      "published": "Sun, 20 Dec 2026 09:05:00 +0000"
     },
     {
       "source": "Decrypt",
@@ -264,6 +264,13 @@
     },
     {
       "source": "The Block",
+      "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+      "desc": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.",
+      "published": "Sun, 20 Dec 2026 21:48:21 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
       "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
       "desc": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
@@ -289,13 +296,6 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
       "desc": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
       "published": "Sat, 19 Dec 2026 23:08:53 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-      "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
-      "desc": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
-      "published": "Sat, 19 Dec 2026 21:47:34 +0000"
     },
     {
       "source": "Bitcoin Magazine",

@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **21 Dec 2026, 08:30 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **21 Dec 2026, 11:47 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,28 +46,28 @@ _Prices as of 21 Dec 2026, 08:30 WIB._
 
 ## Latest headlines
 
-_Headlines as of 21 Dec 2026, 04:17 WIB._
+_Headlines as of 21 Dec 2026, 11:47 WIB._
 
+- [Adam Back sparks speculation with comment about Satoshi moving bitcoin](https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations) — _CoinDesk_
+  > "The idea that he's dead, or burned his keys, because lots of old coins didn’t move - pure speculation," said legendary cypherpunk Adam Back.
+- [U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules](https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules) — _CoinDesk_
+  > The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors.
 - [Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million](https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million) — _CoinDesk_
   > An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.
 - [Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny](https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny) — _CoinDesk_
   > Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source.
 - [Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts](https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts) — _CoinDesk_
   > Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.
-- [Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud](https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud) — _CoinDesk_
-  > Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of "nonpublic government information" and commodities fraud.
-- [Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock](https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares) — _CoinDesk_
-  > The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership 
+- [Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate](https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.
+- [Microsoft CEO warns AI risks tipping the scales in favor of hackers](https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.
 - [Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything](https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.
 - [How the fight against financial crime is helping criminals](https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [Microsoft accelerates post-quantum encryption development: Reuters](https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.
-- [Ethereum wallets should be quantum-safe without moving funds in 2027](https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Developers have scheduled two upgrades for the Hegótá fork next year
 - [North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months](https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months) — _Decrypt_
   > Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binan
 - [Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027](https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027) — _Decrypt_
@@ -78,6 +78,8 @@ _Headlines as of 21 Dec 2026, 04:17 WIB._
   > One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.
 - [Coinbase Drops Identity Verification Provider After Customer Data Breach](https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach) — _Decrypt_
   > Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of 
+- [ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ](https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249) — _The Block_
+  > The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.
 - [Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million](https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245) — _The Block_
   > The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.
 - [Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’](https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236) — _The Block_
@@ -86,8 +88,6 @@ _Headlines as of 21 Dec 2026, 04:17 WIB._
   > On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.
 - [Canton Network activates post-quantum signatures 11 days after fast-tracking rollout](https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221) — _The Block_
   > Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.
-- [Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits](https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225) — _The Block_
-  > The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.
 - [America’s Energy Bottleneck is Forcing a Race for the Arctic](https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand
 - [Playing the Fed Pivot: Bitcoin Will BEAT Real Estate / Leon Wankum](https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum) — _Bitcoin Magazine_
