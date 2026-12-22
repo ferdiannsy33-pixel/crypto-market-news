@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-22T01:16:32Z",
-  "updated_at_wib": "2026-12-22 08:16 WIB",
+  "updated_at_utc": "2026-12-22T06:01:46Z",
+  "updated_at_wib": "2026-12-22 13:01 WIB",
   "prices_updated_at_wib": "22 Dec 2026, 08:16 WIB",
-  "news_updated_at_wib": "22 Dec 2026, 05:26 WIB",
+  "news_updated_at_wib": "22 Dec 2026, 13:01 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,20 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+      "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+      "desc": "The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet.",
+      "published": "Tue, 22 Dec 2026 05:28:05 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+      "desc": "Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier",
+      "published": "Tue, 22 Dec 2026 05:21:53 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
       "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
       "desc": "The legislation is on its way to President Trump's desk, but it doesn't address popular sports betting, focusing only on death, war, terrorism and assassination.",
@@ -179,18 +193,32 @@
       "published": "Mon, 21 Dec 2026 16:45:59 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-      "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
-      "desc": "A new proposal would allow bitcoin holders to keep using today's cheaper digital signatures while keeping quantum-resistant methods in reserve, an approach some developers say coul",
-      "published": "Mon, 21 Dec 2026 13:59:30 +0000"
+      "source": "Cointelegraph",
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+      "published": "Tue, 22 Dec 2026 03:36:21 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-      "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-      "desc": "Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000 innocent validators penalized",
-      "published": "Mon, 21 Dec 2026 12:49:28 +0000"
+      "source": "Cointelegraph",
+      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+      "published": "Tue, 22 Dec 2026 00:25:54 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+      "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+      "published": "Mon, 21 Dec 2026 23:56:36 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+      "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+      "published": "Mon, 21 Dec 2026 23:08:15 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -198,34 +226,6 @@
       "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
       "published": "Mon, 21 Dec 2026 21:40:33 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
-      "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
-      "published": "Mon, 21 Dec 2026 21:00:29 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-      "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
-      "published": "Mon, 21 Dec 2026 20:38:35 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
-      "published": "Mon, 21 Dec 2026 19:25:26 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
-      "published": "Mon, 21 Dec 2026 18:26:41 +0000"
     },
     {
       "source": "Decrypt",
@@ -264,6 +264,13 @@
     },
     {
       "source": "The Block",
+      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+      "desc": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
+      "published": "Tue, 22 Dec 2026 04:45:00 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
       "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
       "desc": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.",
@@ -291,11 +298,25 @@
       "published": "Mon, 21 Dec 2026 16:30:54 +0000"
     },
     {
-      "source": "The Block",
-      "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-      "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-      "desc": "The largest bitcoin treasury companies continued their buying ways, heading into the year’s shortened holiday trading weeks. Strategy (MSTR) purchased 1,500 BTC for $68.3 million a",
-      "published": "Mon, 21 Dec 2026 15:57:35 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
+      "link": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
+      "desc": "Bitcoin Magazine Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’ Coinbase CEO Brian Armstrong wrote on X on Sunday that most cr",
+      "published": "Tue, 22 Dec 2026 00:45:45 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
+      "link": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
+      "desc": "&#9654;Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Googl",
+      "published": "Mon, 21 Dec 2026 23:46:24 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
+      "link": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
+      "desc": "&#9654;Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Googl",
+      "published": "Mon, 21 Dec 2026 22:00:12 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -310,27 +331,6 @@
       "link": "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world",
       "desc": "&#9654;Bitcoin Magazine David Zell: Anthropic’s Dangerous Power Games Risk the World David Zell, president of the Finney Foundation, warns Anthropic's new policy shows how much pow",
       "published": "Mon, 21 Dec 2026 20:18:06 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
-      "link": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
-      "desc": "Bitcoin Magazine BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin BitGo said it plans automated migration in the first quarter of 2027 to hel",
-      "published": "Mon, 21 Dec 2026 17:51:41 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
-      "link": "https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds",
-      "desc": "Bitcoin Magazine Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60% Bitwise said Polymarket odds of a quantum-resistant Bitcoin upgrade by the end of",
-      "published": "Mon, 21 Dec 2026 15:45:00 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC",
-      "link": "https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million",
-      "desc": "Bitcoin Magazine Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC Strive bought 40 bitcoin for $1.8 million at an average of $45,541 per coin between ",
-      "published": "Mon, 21 Dec 2026 14:55:00 +0000"
     }
   ]
 }
