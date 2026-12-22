@@ -1,50 +1,50 @@
 {
-  "updated_at_utc": "2026-12-22T07:53:12Z",
-  "updated_at_wib": "2026-12-22 14:53 WIB",
-  "prices_updated_at_wib": "22 Dec 2026, 14:53 WIB",
+  "updated_at_utc": "2026-12-22T15:43:27Z",
+  "updated_at_wib": "2026-12-22 22:43 WIB",
+  "prices_updated_at_wib": "22 Dec 2026, 22:43 WIB",
   "news_updated_at_wib": "22 Dec 2026, 13:01 WIB",
   "prices": [
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "usd": 44893,
-      "change_24h": -2.3029610147356645
+      "usd": 45528,
+      "change_24h": 0.8701207247249382
     },
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "usd": 1451.07,
-      "change_24h": -4.6849947073926765
+      "usd": 1473.97,
+      "change_24h": -0.3072929842544152
     },
     {
       "name": "Solana",
       "symbol": "SOL",
-      "usd": 56.97,
-      "change_24h": -3.4470935630460886
+      "usd": 57.5,
+      "change_24h": -0.3035045042491885
     },
     {
       "name": "BNB",
       "symbol": "BNB",
-      "usd": 438.35,
-      "change_24h": -2.0061173388542874
+      "usd": 443.88,
+      "change_24h": 0.9789098690286026
     },
     {
       "name": "XRP",
       "symbol": "XRP",
-      "usd": 0.741008,
-      "change_24h": -3.782831204295693
+      "usd": 0.742943,
+      "change_24h": -0.6806569171546052
     },
     {
       "name": "Dogecoin",
       "symbol": "DOGE",
-      "usd": 0.04704737,
-      "change_24h": -2.9648442104961585
+      "usd": 0.04758031,
+      "change_24h": -0.47797423977827885
     },
     {
       "name": "Cardano",
       "symbol": "ADA",
-      "usd": 0.123065,
-      "change_24h": -5.326869009136754
+      "usd": 0.123912,
+      "change_24h": -1.8044163613474637
     }
   ],
   "fear_greed": {
@@ -52,70 +52,70 @@
     "label": "Extreme Fear"
   },
   "market": {
-    "total_market_cap_usd": 1703048952397,
-    "btc_dominance_pct": 53.02261675332631,
+    "total_market_cap_usd": 1722369209765,
+    "btc_dominance_pct": 53.24575229036563,
     "gainers": [
       {
         "name": "Canton",
         "symbol": "CC",
-        "usd": 0.082129,
-        "change_24h": 8.64462
+        "usd": 0.082175,
+        "change_24h": 7.77773
       },
       {
-        "name": "币安人生 (BinanceLife)",
-        "symbol": "币安人生",
-        "usd": 0.509303,
-        "change_24h": 3.82245
+        "name": "Algorand",
+        "symbol": "ALGO",
+        "usd": 0.103681,
+        "change_24h": 4.89779
       },
       {
-        "name": "LEO Token",
-        "symbol": "LEO",
-        "usd": 9.2,
-        "change_24h": 3.43309
+        "name": "Bitcoin Cash",
+        "symbol": "BCH",
+        "usd": 177.38,
+        "change_24h": 2.63773
       },
       {
-        "name": "JUST",
-        "symbol": "JST",
-        "usd": 0.161976,
-        "change_24h": 1.36871
+        "name": "Worldcoin",
+        "symbol": "WLD",
+        "usd": 0.240921,
+        "change_24h": 2.50264
       },
       {
-        "name": "Pieverse",
-        "symbol": "PIEVERSE",
-        "usd": 3.85,
-        "change_24h": 1.03363
+        "name": "Monero",
+        "symbol": "XMR",
+        "usd": 372.25,
+        "change_24h": 1.81956
       }
     ],
     "losers": [
       {
-        "name": "Ondo",
-        "symbol": "ONDO",
-        "usd": 0.151431,
-        "change_24h": -17.72373
-      },
-      {
         "name": "Bitway",
         "symbol": "BTW",
-        "usd": 1.43,
-        "change_24h": -14.61542
+        "usd": 1.12,
+        "change_24h": -22.0413
       },
       {
-        "name": "NEAR Protocol",
-        "symbol": "NEAR",
-        "usd": 2.09,
-        "change_24h": -9.02547
+        "name": "Lighter",
+        "symbol": "LIT",
+        "usd": 2.25,
+        "change_24h": -7.72669
       },
       {
-        "name": "Zcash",
-        "symbol": "ZEC",
-        "usd": 597.02,
-        "change_24h": -8.53382
+        "name": "Figure Heloc",
+        "symbol": "FIGR_HELOC",
+        "usd": 1.002,
+        "change_24h": -6.15884
       },
       {
         "name": "Morpho",
         "symbol": "MORPHO",
-        "usd": 1.52,
-        "change_24h": -8.30567
+        "usd": 1.51,
+        "change_24h": -5.35468
+      },
+      {
+        "name": "NEAR Protocol",
+        "symbol": "NEAR",
+        "usd": 2.1,
+        "change_24h": -5.33305
       }
     ]
   },
@@ -123,17 +123,7 @@
     {
       "name": "Ondo",
       "symbol": "ONDO",
-      "market_cap_rank": 73
-    },
-    {
-      "name": "Solana",
-      "symbol": "SOL",
-      "market_cap_rank": 7
-    },
-    {
-      "name": "Initia",
-      "symbol": "INIT",
-      "market_cap_rank": 346
+      "market_cap_rank": 72
     },
     {
       "name": "Bitcoin",
@@ -141,19 +131,29 @@
       "market_cap_rank": 1
     },
     {
-      "name": "Starknet",
-      "symbol": "STRK",
-      "market_cap_rank": 101
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "market_cap_rank": 27
     },
     {
-      "name": "Sui",
-      "symbol": "SUI",
-      "market_cap_rank": 36
+      "name": "Solana",
+      "symbol": "SOL",
+      "market_cap_rank": 7
     },
     {
-      "name": "Ethereum",
-      "symbol": "ETH",
-      "market_cap_rank": 2
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "market_cap_rank": 40
+    },
+    {
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "market_cap_rank": 52
+    },
+    {
+      "name": "Lighter",
+      "symbol": "LIT",
+      "market_cap_rank": 83
     }
   ],
   "headlines": [

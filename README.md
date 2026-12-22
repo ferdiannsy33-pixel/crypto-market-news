@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **22 Dec 2026, 14:53 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **22 Dec 2026, 22:43 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $44,893.00 | ▼ -2.30% |
-| Ethereum (ETH) | $1,451.07 | ▼ -4.68% |
-| Solana (SOL) | $56.97 | ▼ -3.45% |
-| BNB (BNB) | $438.35 | ▼ -2.01% |
-| XRP (XRP) | $0.7410 | ▼ -3.78% |
-| Dogecoin (DOGE) | $0.0470 | ▼ -2.96% |
-| Cardano (ADA) | $0.1231 | ▼ -5.33% |
+| Bitcoin (BTC) | $45,528.00 | ▲ +0.87% |
+| Ethereum (ETH) | $1,473.97 | ▼ -0.31% |
+| Solana (SOL) | $57.50 | ▼ -0.30% |
+| BNB (BNB) | $443.88 | ▲ +0.98% |
+| XRP (XRP) | $0.7429 | ▼ -0.68% |
+| Dogecoin (DOGE) | $0.0476 | ▼ -0.48% |
+| Cardano (ADA) | $0.1239 | ▼ -1.80% |
 
-_Prices as of 22 Dec 2026, 14:53 WIB._
+_Prices as of 22 Dec 2026, 22:43 WIB._
 
 **Fear & Greed Index: 12 (Extreme Fear)**
 
-**Total market cap:** $1,703,048,952,397 · **BTC dominance:** 53.0%
+**Total market cap:** $1,722,369,209,765 · **BTC dominance:** 53.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Canton (CC) | $0.0821 | ▲ +8.64% | Ondo (ONDO) | $0.1514 | ▼ -17.72% |
-| 币安人生 (BinanceLife) (币安人生) | $0.5093 | ▲ +3.82% | Bitway (BTW) | $1.43 | ▼ -14.62% |
-| LEO Token (LEO) | $9.20 | ▲ +3.43% | NEAR Protocol (NEAR) | $2.09 | ▼ -9.03% |
-| JUST (JST) | $0.1620 | ▲ +1.37% | Zcash (ZEC) | $597.02 | ▼ -8.53% |
-| Pieverse (PIEVERSE) | $3.85 | ▲ +1.03% | Morpho (MORPHO) | $1.52 | ▼ -8.31% |
+| Canton (CC) | $0.0822 | ▲ +7.78% | Bitway (BTW) | $1.12 | ▼ -22.04% |
+| Algorand (ALGO) | $0.1037 | ▲ +4.90% | Lighter (LIT) | $2.25 | ▼ -7.73% |
+| Bitcoin Cash (BCH) | $177.38 | ▲ +2.64% | Figure Heloc (FIGR_HELOC) | $1.00 | ▼ -6.16% |
+| Worldcoin (WLD) | $0.2409 | ▲ +2.50% | Morpho (MORPHO) | $1.51 | ▼ -5.35% |
+| Monero (XMR) | $372.25 | ▲ +1.82% | NEAR Protocol (NEAR) | $2.10 | ▼ -5.33% |
 
 ## Trending now
 
-- Ondo (ONDO) (rank #73)
-- Solana (SOL) (rank #7)
-- Initia (INIT) (rank #346)
+- Ondo (ONDO) (rank #72)
 - Bitcoin (BTC) (rank #1)
-- Starknet (STRK) (rank #101)
-- Sui (SUI) (rank #36)
-- Ethereum (ETH) (rank #2)
+- NEAR Protocol (NEAR) (rank #27)
+- Solana (SOL) (rank #7)
+- Bittensor (TAO) (rank #40)
+- Venice Token (VVV) (rank #52)
+- Lighter (LIT) (rank #83)
 
 ## Latest headlines
 
