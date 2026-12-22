@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **22 Dec 2026, 22:43 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **22 Dec 2026, 23:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,58 +46,58 @@ _Prices as of 22 Dec 2026, 22:43 WIB._
 
 ## Latest headlines
 
-_Headlines as of 22 Dec 2026, 13:01 WIB._
+_Headlines as of 22 Dec 2026, 23:33 WIB._
 
-- [Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years](https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years) — _CoinDesk_
-  > The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet.
-- [Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs](https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs) — _CoinDesk_
-  > Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier
-- [Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban](https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban) — _CoinDesk_
-  > The legislation is on its way to President Trump's desk, but it doesn't address popular sports betting, focusing only on death, war, terrorism and assassination.
-- [SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets](https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets) — _CoinDesk_
-  > The SEC's overhaul could make it easier for onchain markets to compete with traditional platforms.
-- [Tom Lee says Bitmine is done buying ether after amassing 5% of its supply](https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss) — _CoinDesk_
-  > The Ethereum treasury's 76-week ether buying spree is over, Lee confirmed to CoinDesk.
-- [BitGo wins $100M ruling against Galaxy Digital over failed merger](https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.
-- [Bitcoin wallet provider Casa warns of phishing after customer data breach](https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.
-- [Bangladesh banks begin restoring online services after cyberattack fears](https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.
-- [Bank cyber incidents double in Europe as ECB flags AI, crypto risks](https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.
-- [US Congress passes bill to ban prediction market bets on war, death](https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.
-- [Top 10 Best-Performing Crypto Assets of 2026](https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026) — _Decrypt_
-  > Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.
-- [Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose](https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang) — _Decrypt_
-  > From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a le
-- [Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase](https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase) — _Decrypt_
-  > Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.
-- [Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?](https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move) — _Decrypt_
-  > Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?
-- ['An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase](https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase) — _Decrypt_
-  > Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.
+- [Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal](https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal) — _CoinDesk_
+  > The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC.
+- [Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform](https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform) — _CoinDesk_
+  > Payward said earlier it is targeting more than $1 billion in combined fundraising across three token offerings planned for January.
+- [Live updates: Bitcoin steady near $45,000 as tech sector stumbles](https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles) — _CoinDesk_
+  > After a dramatic four-day run higher, Nasdaq-100 futures are down nearly 1.5%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron.
+- [VanEck targets fintechs, stablecoin firms with new tokenized money market fund](https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund) — _CoinDesk_
+  > The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digita
+- [BitGo wins $100 million in lawsuit against Galaxy Digital](https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital) — _CoinDesk_
+  > The payout follows Galaxy's decision to pull out of a $1.2 million acquisition in 2022 as crypto markets crumbled.
+- [USDC issuer Circle commits $300M to Arc derivatives deal with Variational](https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.
+- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+- [Stacks moves up post-quantum upgrade target to Q1 2027](https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.
+- [Bitcoin’s quantum dilemma could split the network in two, Shaulov says](https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.
+- [Russia passes bill with up to 5 years in prison for illegal crypto mining](https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.
+- [Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet](https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet) — _Decrypt_
+  > The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.
+- ['Leverage Has Not Left the Market' as Bitcoin Holds Near $45K](https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k) — _Decrypt_
+  > Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.
+- [Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?](https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what) — _Decrypt_
+  > Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?
+- [Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules](https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules) — _Decrypt_
+  > The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.
+- [DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme](https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme) — _Decrypt_
+  > The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.
+- [CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’](https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593) — _The Block_
+  > The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.
+- [Circle backs Variational with $300 million as Omni moves to Arc](https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579) — _The Block_
+  > Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.
+- [BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger](https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490) — _The Block_
+  > Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.
 - [Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446) — _The Block_
   > In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.
 - [DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme](https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459) — _The Block_
   > The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.
-- [House passes bill banning prediction market bets on war and death, sending it to Trump’s desk](https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425) — _The Block_
-  > For the better part of the year, the CFTC has said it has "exclusive jurisdiction" over prediction markets, but some states disagree.
-- [Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million](https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339) — _The Block_
-  > Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading.
-- [Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks](https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325) — _The Block_
-  > Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.
+- [South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit](https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all) — _Bitcoin Magazine_
+  > Bitcoin Magazine South Korea&#8217;s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit Bitmax said it plans to sell its 551.5 bitcoin for 25.77 million USDT
+- [DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans](https://bitcoinmagazine.com/news/doj-seizes-48-web-domains-used-in-crypto) — _Bitcoin Magazine_
+  > Bitcoin Magazine DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans The Justice Department’s Scam Center Strike Force seized 48 domains tied to the PO Wealth
+- [BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger](https://bitcoinmagazine.com/news/bitgo-btgo-wins-100-million-judgment) — _Bitcoin Magazine_
+  > Bitcoin Magazine BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger A Delaware court ruled that Galaxy breached its agreement when it ended 
+- [Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022](https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads) — _Bitcoin Magazine_
+  > Bitcoin Magazine Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 The bitcoin price traded near $45,100 Tuesday morning after a drop to $44,586.90 at 1:42 a.
 - [Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’](https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin) — _Bitcoin Magazine_
   > Bitcoin Magazine Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’ Coinbase CEO Brian Armstrong wrote on X on Sunday that most cr
-- [Former Bitcoin Core Dev Responds to Google’s Cryptography Warning](https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Googl
-- [Former Bitcoin Core Dev Responds to Google’s Cryptography Warning](https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Googl
-- [Coinbase CTO Responds to Bitcoin AI & Quantum Threats / Rob Witoff](https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Coinbase CTO Responds to Bitcoin AI &amp; Quantum Threats / Rob Witoff Coinbase CTO Rob Witoff responds to the quantum and AI threats facing Bitcoin, saying
-- [David Zell: Anthropic’s Dangerous Power Games Risk the World](https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine David Zell: Anthropic’s Dangerous Power Games Risk the World David Zell, president of the Finney Foundation, warns Anthropic's new policy shows how much pow
 
 ## Archive
 
