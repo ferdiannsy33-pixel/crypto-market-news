@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **23 Dec 2026, 04:21 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **23 Dec 2026, 05:51 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,38 +46,40 @@ _Prices as of 23 Dec 2026, 04:21 WIB._
 
 ## Latest headlines
 
-_Headlines as of 22 Dec 2026, 23:33 WIB._
+_Headlines as of 23 Dec 2026, 05:51 WIB._
 
+- [Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades](https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades) — _CoinDesk_
+  > The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cr
+- [CFTC sues California over Kalshi legal action, adding to slate of states it's fighting](https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting) — _CoinDesk_
+  > The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets.
 - [Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal](https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal) — _CoinDesk_
   > The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC.
 - [Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform](https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform) — _CoinDesk_
   > Payward said earlier it is targeting more than $1 billion in combined fundraising across three token offerings planned for January.
-- [Live updates: Bitcoin steady near $45,000 as tech sector stumbles](https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles) — _CoinDesk_
-  > After a dramatic four-day run higher, Nasdaq-100 futures are down nearly 1.5%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron.
-- [VanEck targets fintechs, stablecoin firms with new tokenized money market fund](https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund) — _CoinDesk_
-  > The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digita
-- [BitGo wins $100 million in lawsuit against Galaxy Digital](https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital) — _CoinDesk_
-  > The payout follows Galaxy's decision to pull out of a $1.2 million acquisition in 2022 as crypto markets crumbled.
-- [USDC issuer Circle commits $300M to Arc derivatives deal with Variational](https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.
+- [Live updates: Bitcoin jolted higher after Anthropic research note on cryptography](https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles) — _CoinDesk_
+  > After a dramatic four-day run higher, the Nasdaq is down nearly 2%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [Stacks moves up post-quantum upgrade target to Q1 2027](https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.
-- [Bitcoin’s quantum dilemma could split the network in two, Shaulov says](https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.
-- [Russia passes bill with up to 5 years in prison for illegal crypto mining](https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.
+- [Gemini expands prediction market business as crypto trading slows](https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.
+- [Nomura’s crypto trading freeze sends staff to padel courts: Report](https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.
+- [CoinDesk sale talk surfaces 3 years after Bullish takeover](https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in a
+- [VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout](https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.
+- [Five of the Best-Performing Crypto Stocks of 2026](https://decrypt.co/385506/five-best-performing-crypto-stocks-2026) — _Decrypt_
+  > Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments,
+- [Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI](https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai) — _Decrypt_
+  > OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even 
 - [Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet](https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet) — _Decrypt_
   > The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.
 - ['Leverage Has Not Left the Market' as Bitcoin Holds Near $45K](https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k) — _Decrypt_
   > Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.
 - [Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?](https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what) — _Decrypt_
   > Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?
-- [Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules](https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules) — _Decrypt_
-  > The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.
-- [DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme](https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme) — _Decrypt_
-  > The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.
+- [Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes](https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611) — _The Block_
+  > Zcash rallied
 - [CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’](https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593) — _The Block_
   > The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.
 - [Circle backs Variational with $300 million as Omni moves to Arc](https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579) — _The Block_
@@ -86,18 +88,16 @@ _Headlines as of 22 Dec 2026, 23:33 WIB._
   > Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.
 - [Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446) — _The Block_
   > In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.
-- [DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme](https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459) — _The Block_
-  > The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.
-- [South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit](https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all) — _Bitcoin Magazine_
-  > Bitcoin Magazine South Korea&#8217;s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit Bitmax said it plans to sell its 551.5 bitcoin for 25.77 million USDT
-- [DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans](https://bitcoinmagazine.com/news/doj-seizes-48-web-domains-used-in-crypto) — _Bitcoin Magazine_
-  > Bitcoin Magazine DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans The Justice Department’s Scam Center Strike Force seized 48 domains tied to the PO Wealth
-- [BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger](https://bitcoinmagazine.com/news/bitgo-btgo-wins-100-million-judgment) — _Bitcoin Magazine_
-  > Bitcoin Magazine BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger A Delaware court ruled that Galaxy breached its agreement when it ended 
-- [Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022](https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads) — _Bitcoin Magazine_
-  > Bitcoin Magazine Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 The bitcoin price traded near $45,100 Tuesday morning after a drop to $44,586.90 at 1:42 a.
-- [Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’](https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin) — _Bitcoin Magazine_
-  > Bitcoin Magazine Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’ Coinbase CEO Brian Armstrong wrote on X on Sunday that most cr
+- [Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin](https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering) — _Bitcoin Magazine_
+  > Bitcoin Magazine Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC a
+- [Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses](https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000) — _Bitcoin Magazine_
+  > Bitcoin Magazine Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses The bitcoin price climbed from $45,502.09 at 3:24 p.m. ET to over
+- [Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy](https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness) — _Bitcoin Magazine_
+  > Bitcoin Magazine Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated cipherte
+- [Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap](https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Lyn Alden &amp; Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap Lyn Alden, founder of Lyn Alden Investment Strategy, and Nic
+- [Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade](https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes) — _Bitcoin Magazine_
+  > Bitcoin Magazine Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked “By Claude,” includi
 
 ## Archive
 
