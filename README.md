@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **22 Dec 2026, 13:01 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **22 Dec 2026, 14:53 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $44,849.00 | ▼ -2.25% |
-| Ethereum (ETH) | $1,479.64 | ▼ -2.38% |
-| Solana (SOL) | $57.58 | ▼ -1.88% |
-| BNB (BNB) | $439.75 | ▼ -1.55% |
-| XRP (XRP) | $0.7509 | ▼ -2.16% |
-| Dogecoin (DOGE) | $0.0473 | ▼ -1.41% |
-| Cardano (ADA) | $0.1255 | ▼ -3.95% |
+| Bitcoin (BTC) | $44,893.00 | ▼ -2.30% |
+| Ethereum (ETH) | $1,451.07 | ▼ -4.68% |
+| Solana (SOL) | $56.97 | ▼ -3.45% |
+| BNB (BNB) | $438.35 | ▼ -2.01% |
+| XRP (XRP) | $0.7410 | ▼ -3.78% |
+| Dogecoin (DOGE) | $0.0470 | ▼ -2.96% |
+| Cardano (ADA) | $0.1231 | ▼ -5.33% |
 
-_Prices as of 22 Dec 2026, 08:16 WIB._
+_Prices as of 22 Dec 2026, 14:53 WIB._
 
 **Fear & Greed Index: 12 (Extreme Fear)**
 
-**Total market cap:** $1,708,344,140,894 · **BTC dominance:** 52.8%
+**Total market cap:** $1,703,048,952,397 · **BTC dominance:** 53.0%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| 币安人生 (BinanceLife) (币安人生) | $0.5256 | ▲ +7.63% | Bitway (BTW) | $1.57 | ▼ -19.62% |
-| Canton (CC) | $0.0791 | ▲ +3.82% | Ondo (ONDO) | $0.1554 | ▼ -15.45% |
-| JUST (JST) | $0.1611 | ▲ +1.63% | Algorand (ALGO) | $0.0958 | ▼ -12.18% |
-| Pieverse (PIEVERSE) | $3.83 | ▲ +0.98% | Pearl (PEARL) | $1.40 | ▼ -8.69% |
-| Injective (INJ) | $4.90 | ▲ +0.64% | Zcash (ZEC) | $605.06 | ▼ -7.50% |
+| Canton (CC) | $0.0821 | ▲ +8.64% | Ondo (ONDO) | $0.1514 | ▼ -17.72% |
+| 币安人生 (BinanceLife) (币安人生) | $0.5093 | ▲ +3.82% | Bitway (BTW) | $1.43 | ▼ -14.62% |
+| LEO Token (LEO) | $9.20 | ▲ +3.43% | NEAR Protocol (NEAR) | $2.09 | ▼ -9.03% |
+| JUST (JST) | $0.1620 | ▲ +1.37% | Zcash (ZEC) | $597.02 | ▼ -8.53% |
+| Pieverse (PIEVERSE) | $3.85 | ▲ +1.03% | Morpho (MORPHO) | $1.52 | ▼ -8.31% |
 
 ## Trending now
 
-- Ondo (ONDO) (rank #71)
-- Bitcoin (BTC) (rank #1)
-- Starknet (STRK) (rank #102)
+- Ondo (ONDO) (rank #73)
 - Solana (SOL) (rank #7)
-- Hyperliquid (HYPE) (rank #10)
-- GenLayer (GEN) (rank #628)
-- Venice Token (VVV) (rank #52)
+- Initia (INIT) (rank #346)
+- Bitcoin (BTC) (rank #1)
+- Starknet (STRK) (rank #101)
+- Sui (SUI) (rank #36)
+- Ethereum (ETH) (rank #2)
 
 ## Latest headlines
 
