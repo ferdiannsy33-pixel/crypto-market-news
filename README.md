@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **22 Dec 2026, 23:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **23 Dec 2026, 04:21 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $45,528.00 | ▲ +0.87% |
-| Ethereum (ETH) | $1,473.97 | ▼ -0.31% |
-| Solana (SOL) | $57.50 | ▼ -0.30% |
-| BNB (BNB) | $443.88 | ▲ +0.98% |
-| XRP (XRP) | $0.7429 | ▼ -0.68% |
-| Dogecoin (DOGE) | $0.0476 | ▼ -0.48% |
-| Cardano (ADA) | $0.1239 | ▼ -1.80% |
+| Bitcoin (BTC) | $47,194.00 | ▲ +5.18% |
+| Ethereum (ETH) | $1,524.09 | ▲ +3.28% |
+| Solana (SOL) | $59.89 | ▲ +4.41% |
+| BNB (BNB) | $455.28 | ▲ +3.76% |
+| XRP (XRP) | $0.7728 | ▲ +3.15% |
+| Dogecoin (DOGE) | $0.0505 | ▲ +6.41% |
+| Cardano (ADA) | $0.1276 | ▲ +2.01% |
 
-_Prices as of 22 Dec 2026, 22:43 WIB._
+_Prices as of 23 Dec 2026, 04:21 WIB._
 
 **Fear & Greed Index: 12 (Extreme Fear)**
 
-**Total market cap:** $1,722,369,209,765 · **BTC dominance:** 53.2%
+**Total market cap:** $1,770,846,096,274 · **BTC dominance:** 53.6%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Canton (CC) | $0.0822 | ▲ +7.78% | Bitway (BTW) | $1.12 | ▼ -22.04% |
-| Algorand (ALGO) | $0.1037 | ▲ +4.90% | Lighter (LIT) | $2.25 | ▼ -7.73% |
-| Bitcoin Cash (BCH) | $177.38 | ▲ +2.64% | Figure Heloc (FIGR_HELOC) | $1.00 | ▼ -6.16% |
-| Worldcoin (WLD) | $0.2409 | ▲ +2.50% | Morpho (MORPHO) | $1.51 | ▼ -5.35% |
-| Monero (XMR) | $372.25 | ▲ +1.82% | NEAR Protocol (NEAR) | $2.10 | ▼ -5.33% |
+| Zcash (ZEC) | $744.12 | ▲ +19.92% | Bitway (BTW) | $1.12 | ▼ -31.81% |
+| Starknet (STRK) | $0.0538 | ▲ +10.66% | Lighter (LIT) | $2.29 | ▼ -4.69% |
+| Pearl (PEARL) | $1.46 | ▲ +8.37% | Morpho (MORPHO) | $1.53 | ▼ -4.60% |
+| Algorand (ALGO) | $0.1054 | ▲ +7.73% | MemeCore (M) | $0.5281 | ▼ -3.05% |
+| Dogecoin (DOGE) | $0.0504 | ▲ +6.22% | Midnight (NIGHT) | $0.0381 | ▼ -2.76% |
 
 ## Trending now
 
-- Ondo (ONDO) (rank #72)
+- Zcash (ZEC) (rank #11)
 - Bitcoin (BTC) (rank #1)
-- NEAR Protocol (NEAR) (rank #27)
-- Solana (SOL) (rank #7)
-- Bittensor (TAO) (rank #40)
-- Venice Token (VVV) (rank #52)
-- Lighter (LIT) (rank #83)
+- Ondo (ONDO) (rank #73)
+- Venice Token (VVV) (rank #51)
+- Ethereum (ETH) (rank #2)
+- Pearl (PEARL) (rank #85)
+- Chiliz (CHZ) (rank #296)
 
 ## Latest headlines
 
@@ -101,7 +101,7 @@ _Headlines as of 22 Dec 2026, 23:33 WIB._
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-22.md)
+- [Today's full digest](digests/2026-12-23.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
