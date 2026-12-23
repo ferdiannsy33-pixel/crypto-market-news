@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **23 Dec 2026, 12:26 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **23 Dec 2026, 15:37 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,192.00 | ▲ +5.32% |
-| Ethereum (ETH) | $1,520.24 | ▲ +2.90% |
-| Solana (SOL) | $58.93 | ▲ +2.73% |
-| BNB (BNB) | $453.31 | ▲ +3.11% |
-| XRP (XRP) | $0.7675 | ▲ +2.39% |
-| Dogecoin (DOGE) | $0.0498 | ▲ +5.53% |
-| Cardano (ADA) | $0.1266 | ▲ +1.09% |
+| Bitcoin (BTC) | $47,260.00 | ▲ +4.23% |
+| Ethereum (ETH) | $1,519.62 | ▲ +3.96% |
+| Solana (SOL) | $59.11 | ▲ +3.18% |
+| BNB (BNB) | $450.93 | ▲ +2.11% |
+| XRP (XRP) | $0.7724 | ▲ +3.55% |
+| Dogecoin (DOGE) | $0.0496 | ▲ +4.66% |
+| Cardano (ADA) | $0.1275 | ▲ +2.69% |
 
-_Prices as of 23 Dec 2026, 08:38 WIB._
+_Prices as of 23 Dec 2026, 15:37 WIB._
 
 **Fear & Greed Index: 10 (Extreme Fear)**
 
-**Total market cap:** $1,770,657,429,583 · **BTC dominance:** 53.7%
+**Total market cap:** $1,771,053,711,978 · **BTC dominance:** 53.7%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Zcash (ZEC) | $755.03 | ▲ +24.41% | Bitway (BTW) | $1.10 | ▼ -30.82% |
-| Algorand (ALGO) | $0.1099 | ▲ +14.43% | MemeCore (M) | $0.5105 | ▼ -6.47% |
-| Starknet (STRK) | $0.0554 | ▲ +13.79% | Lighter (LIT) | $2.26 | ▼ -4.51% |
-| Cosmos Hub (ATOM) | $0.9586 | ▲ +7.38% | Midnight (NIGHT) | $0.0381 | ▼ -3.16% |
-| Canton (CC) | $0.0840 | ▲ +6.34% | Morpho (MORPHO) | $1.53 | ▼ -3.00% |
+| Zcash (ZEC) | $716.11 | ▲ +18.73% | Bitway (BTW) | $1.09 | ▼ -23.43% |
+| Starknet (STRK) | $0.0559 | ▲ +16.65% | MemeCore (M) | $0.4902 | ▼ -9.57% |
+| Algorand (ALGO) | $0.1088 | ▲ +13.24% | Lighter (LIT) | $2.21 | ▼ -4.28% |
+| XDC Network (XDC) | $0.0254 | ▲ +6.98% | LEO Token (LEO) | $8.89 | ▼ -3.16% |
+| Cosmos Hub (ATOM) | $0.9583 | ▲ +6.66% | Canton (CC) | $0.0808 | ▼ -2.99% |
 
 ## Trending now
 
+- DIA (DIA) (rank #501)
 - Zcash (ZEC) (rank #11)
 - Bitcoin (BTC) (rank #1)
-- Ondo (ONDO) (rank #73)
-- Solana (SOL) (rank #7)
-- Hyperliquid (HYPE) (rank #10)
+- GenLayer (GEN) (rank #699)
+- Ondo (ONDO) (rank #72)
+- Sky (SKY) (rank #62)
 - Ethereum (ETH) (rank #2)
-- Bittensor (TAO) (rank #40)
 
 ## Latest headlines
 
