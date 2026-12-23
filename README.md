@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **23 Dec 2026, 20:24 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **23 Dec 2026, 23:27 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,260.00 | ▲ +4.23% |
-| Ethereum (ETH) | $1,519.62 | ▲ +3.96% |
-| Solana (SOL) | $59.11 | ▲ +3.18% |
-| BNB (BNB) | $450.93 | ▲ +2.11% |
-| XRP (XRP) | $0.7724 | ▲ +3.55% |
-| Dogecoin (DOGE) | $0.0496 | ▲ +4.66% |
-| Cardano (ADA) | $0.1275 | ▲ +2.69% |
+| Bitcoin (BTC) | $46,772.00 | ▲ +3.25% |
+| Ethereum (ETH) | $1,500.05 | ▲ +2.09% |
+| Solana (SOL) | $58.59 | ▲ +2.20% |
+| BNB (BNB) | $449.36 | ▲ +1.59% |
+| XRP (XRP) | $0.7617 | ▲ +2.80% |
+| Dogecoin (DOGE) | $0.0487 | ▲ +2.94% |
+| Cardano (ADA) | $0.1251 | ▲ +1.88% |
 
-_Prices as of 23 Dec 2026, 15:37 WIB._
+_Prices as of 23 Dec 2026, 23:27 WIB._
 
 **Fear & Greed Index: 10 (Extreme Fear)**
 
-**Total market cap:** $1,771,053,711,978 · **BTC dominance:** 53.7%
+**Total market cap:** $1,755,159,746,104 · **BTC dominance:** 53.6%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Zcash (ZEC) | $716.11 | ▲ +18.73% | Bitway (BTW) | $1.09 | ▼ -23.43% |
-| Starknet (STRK) | $0.0559 | ▲ +16.65% | MemeCore (M) | $0.4902 | ▼ -9.57% |
-| Algorand (ALGO) | $0.1088 | ▲ +13.24% | Lighter (LIT) | $2.21 | ▼ -4.28% |
-| XDC Network (XDC) | $0.0254 | ▲ +6.98% | LEO Token (LEO) | $8.89 | ▼ -3.16% |
-| Cosmos Hub (ATOM) | $0.9583 | ▲ +6.66% | Canton (CC) | $0.0808 | ▼ -2.99% |
+| Zcash (ZEC) | $696.94 | ▲ +15.62% | Bitway (BTW) | $0.7989 | ▼ -33.16% |
+| 币安人生 (BinanceLife) (币安人生) | $0.5453 | ▲ +9.39% | Canton (CC) | $0.0784 | ▼ -6.67% |
+| Starknet (STRK) | $0.0550 | ▲ +9.11% | MemeCore (M) | $0.4990 | ▼ -3.98% |
+| Kaspa (KAS) | $0.0226 | ▲ +8.29% | Rain (RAIN) | $0.0016 | ▼ -3.90% |
+| Worldcoin (WLD) | $0.2523 | ▲ +5.90% | Monero (XMR) | $358.85 | ▼ -2.98% |
 
 ## Trending now
 
-- DIA (DIA) (rank #501)
 - Zcash (ZEC) (rank #11)
 - Bitcoin (BTC) (rank #1)
-- GenLayer (GEN) (rank #699)
-- Ondo (ONDO) (rank #72)
-- Sky (SKY) (rank #62)
-- Ethereum (ETH) (rank #2)
+- Venice Token (VVV) (rank #51)
+- Starknet (STRK) (rank #100)
+- Solana (SOL) (rank #7)
+- Pearl (PEARL) (rank #82)
+- Algorand (ALGO) (rank #65)
 
 ## Latest headlines
 
