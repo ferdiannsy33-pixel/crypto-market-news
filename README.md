@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **23 Dec 2026, 05:51 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **23 Dec 2026, 08:38 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,194.00 | ▲ +5.18% |
-| Ethereum (ETH) | $1,524.09 | ▲ +3.28% |
-| Solana (SOL) | $59.89 | ▲ +4.41% |
-| BNB (BNB) | $455.28 | ▲ +3.76% |
-| XRP (XRP) | $0.7728 | ▲ +3.15% |
-| Dogecoin (DOGE) | $0.0505 | ▲ +6.41% |
-| Cardano (ADA) | $0.1276 | ▲ +2.01% |
+| Bitcoin (BTC) | $47,192.00 | ▲ +5.32% |
+| Ethereum (ETH) | $1,520.24 | ▲ +2.90% |
+| Solana (SOL) | $58.93 | ▲ +2.73% |
+| BNB (BNB) | $453.31 | ▲ +3.11% |
+| XRP (XRP) | $0.7675 | ▲ +2.39% |
+| Dogecoin (DOGE) | $0.0498 | ▲ +5.53% |
+| Cardano (ADA) | $0.1266 | ▲ +1.09% |
 
-_Prices as of 23 Dec 2026, 04:21 WIB._
+_Prices as of 23 Dec 2026, 08:38 WIB._
 
-**Fear & Greed Index: 12 (Extreme Fear)**
+**Fear & Greed Index: 10 (Extreme Fear)**
 
-**Total market cap:** $1,770,846,096,274 · **BTC dominance:** 53.6%
+**Total market cap:** $1,770,657,429,583 · **BTC dominance:** 53.7%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Zcash (ZEC) | $744.12 | ▲ +19.92% | Bitway (BTW) | $1.12 | ▼ -31.81% |
-| Starknet (STRK) | $0.0538 | ▲ +10.66% | Lighter (LIT) | $2.29 | ▼ -4.69% |
-| Pearl (PEARL) | $1.46 | ▲ +8.37% | Morpho (MORPHO) | $1.53 | ▼ -4.60% |
-| Algorand (ALGO) | $0.1054 | ▲ +7.73% | MemeCore (M) | $0.5281 | ▼ -3.05% |
-| Dogecoin (DOGE) | $0.0504 | ▲ +6.22% | Midnight (NIGHT) | $0.0381 | ▼ -2.76% |
+| Zcash (ZEC) | $755.03 | ▲ +24.41% | Bitway (BTW) | $1.10 | ▼ -30.82% |
+| Algorand (ALGO) | $0.1099 | ▲ +14.43% | MemeCore (M) | $0.5105 | ▼ -6.47% |
+| Starknet (STRK) | $0.0554 | ▲ +13.79% | Lighter (LIT) | $2.26 | ▼ -4.51% |
+| Cosmos Hub (ATOM) | $0.9586 | ▲ +7.38% | Midnight (NIGHT) | $0.0381 | ▼ -3.16% |
+| Canton (CC) | $0.0840 | ▲ +6.34% | Morpho (MORPHO) | $1.53 | ▼ -3.00% |
 
 ## Trending now
 
 - Zcash (ZEC) (rank #11)
 - Bitcoin (BTC) (rank #1)
 - Ondo (ONDO) (rank #73)
-- Venice Token (VVV) (rank #51)
+- Solana (SOL) (rank #7)
+- Hyperliquid (HYPE) (rank #10)
 - Ethereum (ETH) (rank #2)
-- Pearl (PEARL) (rank #85)
-- Chiliz (CHZ) (rank #296)
+- Bittensor (TAO) (rank #40)
 
 ## Latest headlines
 
