@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **24 Dec 2026, 03:29 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **24 Dec 2026, 04:29 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $46,772.00 | ▲ +3.25% |
-| Ethereum (ETH) | $1,500.05 | ▲ +2.09% |
-| Solana (SOL) | $58.59 | ▲ +2.20% |
-| BNB (BNB) | $449.36 | ▲ +1.59% |
-| XRP (XRP) | $0.7617 | ▲ +2.80% |
-| Dogecoin (DOGE) | $0.0487 | ▲ +2.94% |
-| Cardano (ADA) | $0.1251 | ▲ +1.88% |
+| Bitcoin (BTC) | $46,877.00 | ▼ -1.72% |
+| Ethereum (ETH) | $1,513.51 | ▼ -1.31% |
+| Solana (SOL) | $58.67 | ▼ -3.01% |
+| BNB (BNB) | $452.60 | ▼ -1.21% |
+| XRP (XRP) | $0.7685 | ▼ -1.14% |
+| Dogecoin (DOGE) | $0.0493 | ▼ -3.35% |
+| Cardano (ADA) | $0.1265 | ▼ -1.68% |
 
-_Prices as of 23 Dec 2026, 23:27 WIB._
+_Prices as of 24 Dec 2026, 04:29 WIB._
 
 **Fear & Greed Index: 10 (Extreme Fear)**
 
-**Total market cap:** $1,755,159,746,104 · **BTC dominance:** 53.6%
+**Total market cap:** $1,762,082,975,655 · **BTC dominance:** 53.5%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Zcash (ZEC) | $696.94 | ▲ +15.62% | Bitway (BTW) | $0.7989 | ▼ -33.16% |
-| 币安人生 (BinanceLife) (币安人生) | $0.5453 | ▲ +9.39% | Canton (CC) | $0.0784 | ▼ -6.67% |
-| Starknet (STRK) | $0.0550 | ▲ +9.11% | MemeCore (M) | $0.4990 | ▼ -3.98% |
-| Kaspa (KAS) | $0.0226 | ▲ +8.29% | Rain (RAIN) | $0.0016 | ▼ -3.90% |
-| Worldcoin (WLD) | $0.2523 | ▲ +5.90% | Monero (XMR) | $358.85 | ▼ -2.98% |
+| Venice Token (VVV) | $31.62 | ▲ +4.29% | MemeCore (M) | $0.4963 | ▼ -6.18% |
+| Pump.fun (PUMP) | $0.0027 | ▲ +4.25% | Canton (CC) | $0.0784 | ▼ -5.05% |
+| Ondo (ONDO) | $0.1614 | ▲ +4.09% | Zcash (ZEC) | $716.07 | ▼ -5.00% |
+| Worldcoin (WLD) | $0.2559 | ▲ +3.98% | Bitway (BTW) | $1.09 | ▼ -4.76% |
+| Figure Heloc (FIGR_HELOC) | $1.04 | ▲ +3.93% | Internet Computer (ICP) | $1.42 | ▼ -4.40% |
 
 ## Trending now
 
+- Official Trump (TRUMP) (rank #121)
 - Zcash (ZEC) (rank #11)
 - Bitcoin (BTC) (rank #1)
-- Venice Token (VVV) (rank #51)
-- Starknet (STRK) (rank #100)
 - Solana (SOL) (rank #7)
-- Pearl (PEARL) (rank #82)
-- Algorand (ALGO) (rank #65)
+- Ondo (ONDO) (rank #71)
+- Venice Token (VVV) (rank #49)
+- Pump.fun (PUMP) (rank #67)
 
 ## Latest headlines
 
