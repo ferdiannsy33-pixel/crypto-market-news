@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **23 Dec 2026, 08:38 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **23 Dec 2026, 12:26 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,8 +46,10 @@ _Prices as of 23 Dec 2026, 08:38 WIB._
 
 ## Latest headlines
 
-_Headlines as of 23 Dec 2026, 05:51 WIB._
+_Headlines as of 23 Dec 2026, 12:26 WIB._
 
+- [Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.](https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story) — _CoinDesk_
+  > Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher.
 - [Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades](https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades) — _CoinDesk_
   > The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cr
 - [CFTC sues California over Kalshi legal action, adding to slate of states it's fighting](https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting) — _CoinDesk_
@@ -56,18 +58,16 @@ _Headlines as of 23 Dec 2026, 05:51 WIB._
   > The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC.
 - [Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform](https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform) — _CoinDesk_
   > Payward said earlier it is targeting more than $1 billion in combined fundraising across three token offerings planned for January.
-- [Live updates: Bitcoin jolted higher after Anthropic research note on cryptography](https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles) — _CoinDesk_
-  > After a dramatic four-day run higher, the Nasdaq is down nearly 2%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron.
+- [Governments take services offline as AI hackers threaten Christmas](https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.
+- [US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’](https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.
+- [Crypto exchange Paribu halts withdrawals after hot wallet incident](https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
 - [Gemini expands prediction market business as crypto trading slows](https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.
-- [Nomura’s crypto trading freeze sends staff to padel courts: Report](https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.
-- [CoinDesk sale talk surfaces 3 years after Bullish takeover](https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in a
-- [VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout](https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.
 - [Five of the Best-Performing Crypto Stocks of 2026](https://decrypt.co/385506/five-best-performing-crypto-stocks-2026) — _Decrypt_
   > Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments,
 - [Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI](https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai) — _Decrypt_
@@ -88,16 +88,16 @@ _Headlines as of 23 Dec 2026, 05:51 WIB._
   > Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.
 - [Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446) — _The Block_
   > In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.
+- [Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon](https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for
 - [Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin](https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering) — _Bitcoin Magazine_
   > Bitcoin Magazine Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC a
 - [Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses](https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000) — _Bitcoin Magazine_
   > Bitcoin Magazine Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses The bitcoin price climbed from $45,502.09 at 3:24 p.m. ET to over
+- [Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand](https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand DVJ Macro global macro strategist Dhaval Joshi explains how the hidden cost of AI spe
 - [Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy](https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness) — _Bitcoin Magazine_
   > Bitcoin Magazine Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated cipherte
-- [Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap](https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Lyn Alden &amp; Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap Lyn Alden, founder of Lyn Alden Investment Strategy, and Nic
-- [Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade](https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes) — _Bitcoin Magazine_
-  > Bitcoin Magazine Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked “By Claude,” includi
 
 ## Archive
 

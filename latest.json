@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-23T01:38:53Z",
-  "updated_at_wib": "2026-12-23 08:38 WIB",
+  "updated_at_utc": "2026-12-23T05:26:04Z",
+  "updated_at_wib": "2026-12-23 12:26 WIB",
   "prices_updated_at_wib": "23 Dec 2026, 08:38 WIB",
-  "news_updated_at_wib": "23 Dec 2026, 05:51 WIB",
+  "news_updated_at_wib": "23 Dec 2026, 12:26 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,13 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "desc": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher.",
+      "published": "Wed, 23 Dec 2026 05:21:39 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
       "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
       "desc": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cr",
@@ -186,11 +193,25 @@
       "published": "Tue, 22 Dec 2026 13:42:49 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
-      "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
-      "desc": "After a dramatic four-day run higher, the Nasdaq is down nearly 2%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron.",
-      "published": "Tue, 22 Dec 2026 12:58:36 +0000"
+      "source": "Cointelegraph",
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+      "published": "Wed, 23 Dec 2026 04:07:23 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+      "published": "Wed, 23 Dec 2026 00:55:18 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
+      "published": "Tue, 22 Dec 2026 23:02:28 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -205,27 +226,6 @@
       "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
       "published": "Tue, 22 Dec 2026 20:29:20 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-      "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
-      "published": "Tue, 22 Dec 2026 19:45:13 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-      "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in a",
-      "published": "Tue, 22 Dec 2026 19:22:24 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
-      "published": "Tue, 22 Dec 2026 19:09:44 +0000"
     },
     {
       "source": "Decrypt",
@@ -299,6 +299,13 @@
     },
     {
       "source": "Bitcoin Magazine",
+      "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+      "link": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+      "desc": "&#9654;Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for",
+      "published": "Tue, 22 Dec 2026 22:30:34 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
       "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
       "link": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
       "desc": "Bitcoin Magazine Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC a",
@@ -313,24 +320,17 @@
     },
     {
       "source": "Bitcoin Magazine",
+      "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
+      "link": "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand",
+      "desc": "&#9654;Bitcoin Magazine Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand DVJ Macro global macro strategist Dhaval Joshi explains how the hidden cost of AI spe",
+      "published": "Tue, 22 Dec 2026 21:45:28 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
       "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
       "link": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
       "desc": "Bitcoin Magazine Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated cipherte",
       "published": "Tue, 22 Dec 2026 21:45:00 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap",
-      "link": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
-      "desc": "&#9654;Bitcoin Magazine Lyn Alden &amp; Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap Lyn Alden, founder of Lyn Alden Investment Strategy, and Nic",
-      "published": "Tue, 22 Dec 2026 21:11:02 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
-      "link": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
-      "desc": "Bitcoin Magazine Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked “By Claude,” includi",
-      "published": "Tue, 22 Dec 2026 21:02:05 +0000"
     }
   ]
 }
