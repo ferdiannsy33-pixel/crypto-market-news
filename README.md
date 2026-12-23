@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **23 Dec 2026, 15:37 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **23 Dec 2026, 20:24 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,48 +46,50 @@ _Prices as of 23 Dec 2026, 15:37 WIB._
 
 ## Latest headlines
 
-_Headlines as of 23 Dec 2026, 12:26 WIB._
+_Headlines as of 23 Dec 2026, 20:24 WIB._
 
-- [Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.](https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story) — _CoinDesk_
-  > Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher.
-- [Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades](https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades) — _CoinDesk_
-  > The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cr
-- [CFTC sues California over Kalshi legal action, adding to slate of states it's fighting](https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting) — _CoinDesk_
-  > The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets.
-- [Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal](https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal) — _CoinDesk_
-  > The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC.
-- [Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform](https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform) — _CoinDesk_
-  > Payward said earlier it is targeting more than $1 billion in combined fundraising across three token offerings planned for January.
-- [Governments take services offline as AI hackers threaten Christmas](https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.
-- [US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’](https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.
-- [Crypto exchange Paribu halts withdrawals after hot wallet incident](https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.
-- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [Gemini expands prediction market business as crypto trading slows](https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.
+- [Live updates: Bitcoin trading near $47,000 ahead of key inflation data](https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data) — _CoinDesk_
+  > Crypto was holding part of its late Tuesday surge higher on hopes the AI/quantum threat to cryptography was on its way to being dealt with.
+- [XRP falls 19% in a month as sellers keep the upper hand on Binance](https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance) — _CoinDesk_
+  > Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half of the period to the second.
+- [Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears](https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears) — _CoinDesk_
+  > Options positioning on Deribit shows caution prevailing after a bruising fourth-quarter slide.
+- [Inside Claude's review of bitcoin's quantum defenses and the gaps it found](https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers) — _CoinDesk_
+  > The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check.
+- [Ethereum's plan to survive quantum computers favors its biggest ETH stakers](https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers) — _CoinDesk_
+  > Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant crypto
+- [UAE investor exits 49% WLFI stake ahead of US probes: Report](https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.
+- [Ethereum devs back PQ Orbit for post-quantum consensus upgrade](https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.
+- [Paribu puts hot wallet theft at $13.6M as withdrawals resume](https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.
+- [How to survive a merry little crypto interrogation this Christmas](https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.
+- [French working group wants Paris to become a tokenized stock hub by 2030](https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.
+- [Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'](https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever) — _Decrypt_
+  > Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).
+- [Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room](https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room) — _Decrypt_
+  > Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.
+- [Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial](https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial) — _Decrypt_
+  > The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.
+- [Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts](https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts) — _Decrypt_
+  > Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as "perhaps the most sophisticated" deployed.
 - [Five of the Best-Performing Crypto Stocks of 2026](https://decrypt.co/385506/five-best-performing-crypto-stocks-2026) — _Decrypt_
   > Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments,
-- [Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI](https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai) — _Decrypt_
-  > OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even 
-- [Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet](https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet) — _Decrypt_
-  > The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.
-- ['Leverage Has Not Left the Market' as Bitcoin Holds Near $45K](https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k) — _Decrypt_
-  > Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.
-- [Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?](https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what) — _Decrypt_
-  > Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?
+- [‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness](https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632) — _The Block_
+  > US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.
+- [Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more](https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621) — _The Block_
+  > In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.
 - [Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes](https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611) — _The Block_
   > Zcash rallied
 - [CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’](https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593) — _The Block_
   > The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.
 - [Circle backs Variational with $300 million as Omni moves to Arc](https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579) — _The Block_
   > Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.
-- [BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger](https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490) — _The Block_
-  > Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.
-- [Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more](https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446) — _The Block_
-  > In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.
+- [New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin](https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond) — _Bitcoin Magazine_
+  > Bitcoin Magazine New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state,
 - [Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon](https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for
 - [Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin](https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering) — _Bitcoin Magazine_
@@ -96,8 +98,6 @@ _Headlines as of 23 Dec 2026, 12:26 WIB._
   > Bitcoin Magazine Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses The bitcoin price climbed from $45,502.09 at 3:24 p.m. ET to over
 - [Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand](https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand DVJ Macro global macro strategist Dhaval Joshi explains how the hidden cost of AI spe
-- [Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy](https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness) — _Bitcoin Magazine_
-  > Bitcoin Magazine Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated cipherte
 
 ## Archive
 
