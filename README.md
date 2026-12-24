@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **24 Dec 2026, 08:15 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **24 Dec 2026, 08:49 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $46,877.00 | ▼ -1.72% |
-| Ethereum (ETH) | $1,513.51 | ▼ -1.31% |
-| Solana (SOL) | $58.67 | ▼ -3.01% |
-| BNB (BNB) | $452.60 | ▼ -1.21% |
-| XRP (XRP) | $0.7685 | ▼ -1.14% |
-| Dogecoin (DOGE) | $0.0493 | ▼ -3.35% |
-| Cardano (ADA) | $0.1265 | ▼ -1.68% |
+| Bitcoin (BTC) | $47,086.00 | ▼ -0.06% |
+| Ethereum (ETH) | $1,528.15 | ▲ +0.67% |
+| Solana (SOL) | $59.03 | ▲ +0.45% |
+| BNB (BNB) | $453.06 | ▲ +0.12% |
+| XRP (XRP) | $0.7738 | ▲ +1.03% |
+| Dogecoin (DOGE) | $0.0496 | ▼ -0.05% |
+| Cardano (ADA) | $0.1272 | ▲ +0.56% |
 
-_Prices as of 24 Dec 2026, 04:29 WIB._
+_Prices as of 24 Dec 2026, 08:49 WIB._
 
-**Fear & Greed Index: 10 (Extreme Fear)**
+**Fear & Greed Index: 13 (Extreme Fear)**
 
-**Total market cap:** $1,762,082,975,655 · **BTC dominance:** 53.5%
+**Total market cap:** $1,769,105,247,051 · **BTC dominance:** 53.6%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Venice Token (VVV) | $31.62 | ▲ +4.29% | MemeCore (M) | $0.4963 | ▼ -6.18% |
-| Pump.fun (PUMP) | $0.0027 | ▲ +4.25% | Canton (CC) | $0.0784 | ▼ -5.05% |
-| Ondo (ONDO) | $0.1614 | ▲ +4.09% | Zcash (ZEC) | $716.07 | ▼ -5.00% |
-| Worldcoin (WLD) | $0.2559 | ▲ +3.98% | Bitway (BTW) | $1.09 | ▼ -4.76% |
-| Figure Heloc (FIGR_HELOC) | $1.04 | ▲ +3.93% | Internet Computer (ICP) | $1.42 | ▼ -4.40% |
+| Venice Token (VVV) | $32.56 | ▲ +12.03% | Canton (CC) | $0.0784 | ▼ -6.52% |
+| Bitway (BTW) | $1.20 | ▲ +9.73% | Rain (RAIN) | $0.0016 | ▼ -5.62% |
+| Pump.fun (PUMP) | $0.0028 | ▲ +9.33% | Zcash (ZEC) | $704.40 | ▼ -4.99% |
+| Ethena (ENA) | $0.1258 | ▲ +5.62% | Midnight (NIGHT) | $0.0362 | ▼ -4.20% |
+| Ondo (ONDO) | $0.1621 | ▲ +5.29% | MemeCore (M) | $0.4927 | ▼ -2.72% |
 
 ## Trending now
 
 - Official Trump (TRUMP) (rank #121)
-- Zcash (ZEC) (rank #11)
 - Bitcoin (BTC) (rank #1)
-- Solana (SOL) (rank #7)
 - Ondo (ONDO) (rank #71)
-- Venice Token (VVV) (rank #49)
-- Pump.fun (PUMP) (rank #67)
+- Starknet (STRK) (rank #100)
+- Aero (AERO) (rank #118)
+- Ethereum (ETH) (rank #2)
+- Bitway (BTW) (rank #68)
 
 ## Latest headlines
 
