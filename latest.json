@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-24T08:37:32Z",
-  "updated_at_wib": "2026-12-24 15:37 WIB",
+  "updated_at_utc": "2026-12-24T09:58:02Z",
+  "updated_at_wib": "2026-12-24 16:58 WIB",
   "prices_updated_at_wib": "24 Dec 2026, 15:37 WIB",
-  "news_updated_at_wib": "24 Dec 2026, 08:15 WIB",
+  "news_updated_at_wib": "24 Dec 2026, 16:58 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,73 +159,73 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+      "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+      "desc": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.",
+      "published": "Thu, 24 Dec 2026 07:41:12 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+      "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+      "desc": "Experimental projects on Bitcointalk, Shbeeb Coin and NeuralBlock, are using pure whole-number math to turn AI training into proof-of-work mining.",
+      "published": "Thu, 24 Dec 2026 06:12:18 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+      "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+      "desc": "One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis’s assumptions, disproportionately affecting smaller amounts.",
+      "published": "Thu, 24 Dec 2026 05:59:43 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+      "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+      "desc": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 a",
+      "published": "Thu, 24 Dec 2026 05:28:15 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
       "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
       "desc": "Crypto was giving back some of its Tuesday gains as the Fed remains on track to further tighten monetary policy in early 2027.",
       "published": "Wed, 23 Dec 2026 12:56:21 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-      "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-      "desc": "Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half of the period to the second.",
-      "published": "Wed, 23 Dec 2026 12:09:01 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-      "link": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-      "desc": "Options positioning on Deribit shows caution prevailing after a bruising fourth-quarter slide.",
-      "published": "Wed, 23 Dec 2026 11:05:30 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-      "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-      "desc": "The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check.",
-      "published": "Wed, 23 Dec 2026 06:43:02 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-      "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-      "desc": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant crypto",
-      "published": "Wed, 23 Dec 2026 06:02:31 +0000"
-    },
-    {
       "source": "Cointelegraph",
-      "title": "5 unsettling ways AI could change privacy forever",
-      "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
-      "published": "Thu, 24 Dec 2026 00:20:48 +0000"
+      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+      "published": "Thu, 24 Dec 2026 09:08:08 +0000"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Wed, 23 Dec 2026 21:19:00 +0000"
+      "published": "Thu, 24 Dec 2026 06:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-      "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
-      "published": "Wed, 23 Dec 2026 19:00:13 +0000"
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+      "published": "Thu, 24 Dec 2026 04:27:05 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
-      "published": "Wed, 23 Dec 2026 18:08:28 +0000"
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Tether froze more than $3.7 billion in illicit assets this year.",
+      "published": "Thu, 24 Dec 2026 02:53:07 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-      "published": "Wed, 23 Dec 2026 17:40:18 +0000"
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
+      "published": "Thu, 24 Dec 2026 01:28:26 +0000"
     },
     {
       "source": "Decrypt",
@@ -264,6 +264,13 @@
     },
     {
       "source": "The Block",
+      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+      "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+      "desc": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
+      "published": "Thu, 24 Dec 2026 08:25:11 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
       "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
       "desc": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
@@ -289,13 +296,6 @@
       "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
       "desc": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through No",
       "published": "Wed, 23 Dec 2026 17:27:00 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
-      "desc": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades.",
-      "published": "Wed, 23 Dec 2026 14:55:49 +0000"
     },
     {
       "source": "Bitcoin Magazine",

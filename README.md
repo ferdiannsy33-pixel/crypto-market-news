@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **24 Dec 2026, 15:37 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **24 Dec 2026, 16:58 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,28 +46,28 @@ _Prices as of 24 Dec 2026, 15:37 WIB._
 
 ## Latest headlines
 
-_Headlines as of 24 Dec 2026, 08:15 WIB._
+_Headlines as of 24 Dec 2026, 16:58 WIB._
 
+- [Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next](https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next) — _CoinDesk_
+  > Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.
+- [Experimental crypto projects are ditching decimals to let miners train AI](https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai) — _CoinDesk_
+  > Experimental projects on Bitcointalk, Shbeeb Coin and NeuralBlock, are using pure whole-number math to turn AI training into proof-of-work mining.
+- [A proposed bitcoin quantum fix could take more than 1% of small balances in fees](https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees) — _CoinDesk_
+  > One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis’s assumptions, disproportionately affecting smaller amounts.
+- [SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid](https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid) — _CoinDesk_
+  > The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 a
 - [Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes](https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data) — _CoinDesk_
   > Crypto was giving back some of its Tuesday gains as the Fed remains on track to further tighten monetary policy in early 2027.
-- [XRP falls 19% in a month as sellers keep the upper hand on Binance](https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance) — _CoinDesk_
-  > Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half of the period to the second.
-- [Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears](https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears) — _CoinDesk_
-  > Options positioning on Deribit shows caution prevailing after a bruising fourth-quarter slide.
-- [Inside Claude's review of bitcoin's quantum defenses and the gaps it found](https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers) — _CoinDesk_
-  > The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check.
-- [Ethereum's plan to survive quantum computers favors its biggest ETH stakers](https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers) — _CoinDesk_
-  > Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant crypto
-- [5 unsettling ways AI could change privacy forever](https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.
+- [Bitcoin, Asian stocks find Christmas cheer in US-China trade truce](https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [Crypto wallet tracker Cielo to shut down five months after trading bot acquisition](https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.
-- [Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits](https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.
-- [Bitcoin trades near $47K as US inflation fuels rate hike expectations](https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.
+- [Over 70% of surveyed Korean banks, brokers eye stablecoin deals](https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.
+- [Singapore police, Tether recover $3.8M in stolen crypto in 6 hours](https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Tether froze more than $3.7 billion in illicit assets this year.
+- [Evernode to shut down and relaunch after hack, warns against buying EVR](https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.
 - [The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats](https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats) — _Decrypt_
   > Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.
 - [The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors](https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors) — _Decrypt_
@@ -78,6 +78,8 @@ _Headlines as of 24 Dec 2026, 08:15 WIB._
   > Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).
 - [Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room](https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room) — _Decrypt_
   > Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.
+- [Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs](https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681) — _The Block_
+  > In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets
 - [From CZ to Crypto Mom: 10 standout interviews from The Block in 2026](https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017) — _The Block_
   > From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.
 - [Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs](https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655) — _The Block_
@@ -86,8 +88,6 @@ _Headlines as of 24 Dec 2026, 08:15 WIB._
   > Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027.
 - [Bitcoin’s Attention Vacuum](https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563) — _The Block_
   > Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through No
-- [Ethereum Foundation tests whether AI can handle the network’s future upgrades](https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647) — _The Block_
-  > The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades.
 - [Allen Helm: Bitcoin Treasury Company 2027 Outlook / MSTR, ASST, MTPLF](https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook / MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 o
 - [Tether’s USDT Launches on the Bitcoin Network / Viktor Ihnatiuk, UTEXO](https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo) — _Bitcoin Magazine_
