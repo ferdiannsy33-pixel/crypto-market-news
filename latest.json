@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-23T21:29:28Z",
-  "updated_at_wib": "2026-12-24 04:29 WIB",
+  "updated_at_utc": "2026-12-24T01:15:07Z",
+  "updated_at_wib": "2026-12-24 08:15 WIB",
   "prices_updated_at_wib": "24 Dec 2026, 04:29 WIB",
-  "news_updated_at_wib": "24 Dec 2026, 03:29 WIB",
+  "news_updated_at_wib": "24 Dec 2026, 08:15 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -194,6 +194,20 @@
     },
     {
       "source": "Cointelegraph",
+      "title": "5 unsettling ways AI could change privacy forever",
+      "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
+      "published": "Thu, 24 Dec 2026 00:20:48 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published": "Wed, 23 Dec 2026 21:19:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
       "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
       "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
@@ -214,18 +228,11 @@
       "published": "Wed, 23 Dec 2026 17:40:18 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-      "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-      "published": "Wed, 23 Dec 2026 17:14:51 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-      "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
-      "published": "Wed, 23 Dec 2026 12:54:54 +0000"
+      "source": "Decrypt",
+      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+      "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+      "desc": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
+      "published": "Wed, 23 Dec 2026 21:01:03 +0000"
     },
     {
       "source": "Decrypt",
@@ -256,11 +263,18 @@
       "published": "Wed, 23 Dec 2026 12:40:51 +0000"
     },
     {
-      "source": "Decrypt",
-      "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-      "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-      "desc": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
-      "published": "Wed, 23 Dec 2026 11:38:12 +0000"
+      "source": "The Block",
+      "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+      "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+      "desc": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
+      "published": "Wed, 23 Dec 2026 23:31:02 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+      "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+      "desc": "Crypto sanctions hit record levels in 2026 as illicit financial networks are starting to overlap.",
+      "published": "Wed, 23 Dec 2026 21:12:47 +0000"
     },
     {
       "source": "The Block",
@@ -284,18 +298,25 @@
       "published": "Wed, 23 Dec 2026 14:55:49 +0000"
     },
     {
-      "source": "The Block",
-      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-      "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-      "desc": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
-      "published": "Wed, 23 Dec 2026 07:31:47 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+      "link": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+      "desc": "&#9654;Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 o",
+      "published": "Wed, 23 Dec 2026 23:15:20 +0000"
     },
     {
-      "source": "The Block",
-      "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-      "desc": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
-      "published": "Wed, 23 Dec 2026 06:00:00 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+      "link": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+      "desc": "&#9654;Bitcoin Magazine Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance ",
+      "published": "Wed, 23 Dec 2026 22:15:30 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+      "link": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
+      "desc": "&#9654;Bitcoin Magazine T. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price’s Blue Macellari: Fed Pivot &amp",
+      "published": "Wed, 23 Dec 2026 21:25:11 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -310,27 +331,6 @@
       "link": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
       "desc": "Bitcoin Magazine Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report The bitcoin price fell to a low of $46,073 on Wednesday after November ",
       "published": "Wed, 23 Dec 2026 16:46:36 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’",
-      "link": "https://bitcoinmagazine.com/news/house-leaders-urge-financial-institutions",
-      "desc": "Bitcoin Magazine House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’ The chairs and ranking members of the House Financial Services a",
-      "published": "Wed, 23 Dec 2026 16:38:08 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
-      "link": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
-      "desc": "Bitcoin Magazine China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs China’s top planning agency released a draft Tuesday that would coun",
-      "published": "Wed, 23 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
-      "link": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
-      "desc": "Bitcoin Magazine Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat Nic Carter said Tuesday he moderated his freeze-fork view after broad community opp",
-      "published": "Wed, 23 Dec 2026 15:59:00 +0000"
     }
   ]
 }
