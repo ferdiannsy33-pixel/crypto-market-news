@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **24 Dec 2026, 08:49 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **24 Dec 2026, 15:37 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,086.00 | ▼ -0.06% |
-| Ethereum (ETH) | $1,528.15 | ▲ +0.67% |
-| Solana (SOL) | $59.03 | ▲ +0.45% |
-| BNB (BNB) | $453.06 | ▲ +0.12% |
-| XRP (XRP) | $0.7738 | ▲ +1.03% |
-| Dogecoin (DOGE) | $0.0496 | ▼ -0.05% |
-| Cardano (ADA) | $0.1272 | ▲ +0.56% |
+| Bitcoin (BTC) | $48,165.00 | ▲ +1.93% |
+| Ethereum (ETH) | $1,566.97 | ▲ +3.18% |
+| Solana (SOL) | $60.30 | ▲ +2.05% |
+| BNB (BNB) | $463.77 | ▲ +2.85% |
+| XRP (XRP) | $0.7923 | ▲ +2.60% |
+| Dogecoin (DOGE) | $0.0506 | ▲ +1.86% |
+| Cardano (ADA) | $0.1306 | ▲ +2.41% |
 
-_Prices as of 24 Dec 2026, 08:49 WIB._
+_Prices as of 24 Dec 2026, 15:37 WIB._
 
 **Fear & Greed Index: 13 (Extreme Fear)**
 
-**Total market cap:** $1,769,105,247,051 · **BTC dominance:** 53.6%
+**Total market cap:** $1,801,447,103,159 · **BTC dominance:** 53.8%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Venice Token (VVV) | $32.56 | ▲ +12.03% | Canton (CC) | $0.0784 | ▼ -6.52% |
-| Bitway (BTW) | $1.20 | ▲ +9.73% | Rain (RAIN) | $0.0016 | ▼ -5.62% |
-| Pump.fun (PUMP) | $0.0028 | ▲ +9.33% | Zcash (ZEC) | $704.40 | ▼ -4.99% |
-| Ethena (ENA) | $0.1258 | ▲ +5.62% | Midnight (NIGHT) | $0.0362 | ▼ -4.20% |
-| Ondo (ONDO) | $0.1621 | ▲ +5.29% | MemeCore (M) | $0.4927 | ▼ -2.72% |
+| Pump.fun (PUMP) | $0.0029 | ▲ +14.36% | Bitway (BTW) | $0.9952 | ▼ -8.58% |
+| Venice Token (VVV) | $33.60 | ▲ +11.22% | Pearl (PEARL) | $1.41 | ▼ -5.02% |
+| Ethena (ENA) | $0.1313 | ▲ +9.17% | XDC Network (XDC) | $0.0246 | ▼ -2.99% |
+| Lighter (LIT) | $2.40 | ▲ +8.60% | Figure Heloc (FIGR_HELOC) | $1.03 | ▼ -1.08% |
+| Worldcoin (WLD) | $0.2626 | ▲ +7.41% | Morpho (MORPHO) | $1.53 | ▼ -0.69% |
 
 ## Trending now
 
-- Official Trump (TRUMP) (rank #121)
+- Venice Token (VVV) (rank #47)
+- Hyperliquid (HYPE) (rank #10)
 - Bitcoin (BTC) (rank #1)
-- Ondo (ONDO) (rank #71)
-- Starknet (STRK) (rank #100)
-- Aero (AERO) (rank #118)
-- Ethereum (ETH) (rank #2)
-- Bitway (BTW) (rank #68)
+- Ondo (ONDO) (rank #70)
+- Uniswap (UNI) (rank #28)
+- Hedera (HBAR) (rank #38)
+- Initia (INIT) (rank #332)
 
 ## Latest headlines
 
