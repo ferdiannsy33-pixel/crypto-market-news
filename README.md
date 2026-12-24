@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **25 Dec 2026, 01:29 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **25 Dec 2026, 04:24 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,674.00 | ▲ +6.40% |
-| Ethereum (ETH) | $1,582.22 | ▲ +5.59% |
-| Solana (SOL) | $61.68 | ▲ +5.40% |
-| BNB (BNB) | $468.51 | ▲ +4.35% |
-| XRP (XRP) | $0.8159 | ▲ +7.19% |
-| Dogecoin (DOGE) | $0.0510 | ▲ +4.78% |
-| Cardano (ADA) | $0.1333 | ▲ +6.60% |
+| Bitcoin (BTC) | $48,419.00 | ▲ +3.38% |
+| Ethereum (ETH) | $1,543.31 | ▲ +2.03% |
+| Solana (SOL) | $60.10 | ▲ +2.49% |
+| BNB (BNB) | $458.51 | ▲ +1.37% |
+| XRP (XRP) | $0.7974 | ▲ +3.79% |
+| Dogecoin (DOGE) | $0.0494 | ▲ +0.44% |
+| Cardano (ADA) | $0.1288 | ▲ +1.82% |
 
-_Prices as of 24 Dec 2026, 23:17 WIB._
+_Prices as of 25 Dec 2026, 04:24 WIB._
 
 **Fear & Greed Index: 13 (Extreme Fear)**
 
-**Total market cap:** $1,838,485,215,485 · **BTC dominance:** 54.4%
+**Total market cap:** $1,803,230,347,120 · **BTC dominance:** 54.0%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Bitway (BTW) | $0.9730 | ▲ +19.09% | Pearl (PEARL) | $1.40 | ▼ -4.11% |
-| Pump.fun (PUMP) | $0.0030 | ▲ +17.86% | 币安人生 (BinanceLife) (币安人生) | $0.5393 | ▼ -1.17% |
-| Starknet (STRK) | $0.0638 | ▲ +15.36% | Pieverse (PIEVERSE) | $3.89 | ▼ -1.09% |
-| Venice Token (VVV) | $33.97 | ▲ +14.61% | Morpho (MORPHO) | $1.51 | ▼ -1.07% |
-| Zcash (ZEC) | $773.31 | ▲ +11.71% | Figure Heloc (FIGR_HELOC) | $1.03 | ▼ -1.02% |
+| Starknet (STRK) | $0.0649 | ▲ +18.38% | Bitway (BTW) | $1.02 | ▼ -7.68% |
+| Pump.fun (PUMP) | $0.0030 | ▲ +11.32% | Sky (SKY) | $0.0427 | ▼ -4.69% |
+| Lighter (LIT) | $2.42 | ▲ +7.08% | Pieverse (PIEVERSE) | $3.82 | ▼ -4.06% |
+| Venice Token (VVV) | $33.40 | ▲ +5.85% | Morpho (MORPHO) | $1.52 | ▼ -3.72% |
+| Zcash (ZEC) | $756.19 | ▲ +5.51% | Midnight (NIGHT) | $0.0360 | ▼ -1.99% |
 
 ## Trending now
 
+- Official Trump (TRUMP) (rank #122)
 - Bitcoin (BTC) (rank #1)
-- Official Trump (TRUMP) (rank #121)
-- Starknet (STRK) (rank #97)
 - Zcash (ZEC) (rank #11)
+- Ethereum (ETH) (rank #2)
+- Venice Token (VVV) (rank #47)
 - Solana (SOL) (rank #7)
-- Zilliqa (ZIL) (rank #660)
-- Hyperliquid (HYPE) (rank #10)
+- Pearl (PEARL) (rank #85)
 
 ## Latest headlines
 
