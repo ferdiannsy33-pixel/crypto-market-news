@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-24T16:17:23Z",
-  "updated_at_wib": "2026-12-24 23:17 WIB",
+  "updated_at_utc": "2026-12-24T18:29:58Z",
+  "updated_at_wib": "2026-12-25 01:29 WIB",
   "prices_updated_at_wib": "24 Dec 2026, 23:17 WIB",
-  "news_updated_at_wib": "24 Dec 2026, 16:58 WIB",
+  "news_updated_at_wib": "25 Dec 2026, 01:29 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,13 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+      "desc": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
+      "published": "Thu, 24 Dec 2026 13:17:43 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
       "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
       "desc": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.",
@@ -186,46 +193,60 @@
       "published": "Thu, 24 Dec 2026 05:28:15 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-      "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-      "desc": "Crypto was giving back some of its Tuesday gains as the Fed remains on track to further tighten monetary policy in early 2027.",
-      "published": "Wed, 23 Dec 2026 12:56:21 +0000"
+      "source": "Cointelegraph",
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+      "published": "Thu, 24 Dec 2026 18:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
-      "published": "Thu, 24 Dec 2026 09:08:08 +0000"
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+      "published": "Thu, 24 Dec 2026 17:31:54 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+      "published": "Thu, 24 Dec 2026 16:26:00 +0000"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Thu, 24 Dec 2026 06:00:00 +0000"
+      "published": "Thu, 24 Dec 2026 13:25:01 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
-      "published": "Thu, 24 Dec 2026 04:27:05 +0000"
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+      "published": "Thu, 24 Dec 2026 12:24:16 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-      "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Tether froze more than $3.7 billion in illicit assets this year.",
-      "published": "Thu, 24 Dec 2026 02:53:07 +0000"
+      "source": "Decrypt",
+      "title": "The Best AI Large Language Models of 2026",
+      "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+      "desc": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternative",
+      "published": "Thu, 24 Dec 2026 18:01:03 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-      "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
-      "published": "Thu, 24 Dec 2026 01:28:26 +0000"
+      "source": "Decrypt",
+      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+      "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+      "desc": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+      "published": "Thu, 24 Dec 2026 16:01:02 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+      "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+      "desc": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
+      "published": "Thu, 24 Dec 2026 14:01:03 +0000"
     },
     {
       "source": "Decrypt",
@@ -242,25 +263,25 @@
       "published": "Wed, 23 Dec 2026 20:01:02 +0000"
     },
     {
-      "source": "Decrypt",
-      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-      "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-      "desc": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
-      "published": "Wed, 23 Dec 2026 14:34:13 +0000"
+      "source": "The Block",
+      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+      "desc": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+      "published": "Thu, 24 Dec 2026 17:01:02 +0000"
     },
     {
-      "source": "Decrypt",
-      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-      "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-      "desc": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
-      "published": "Wed, 23 Dec 2026 13:16:26 +0000"
+      "source": "The Block",
+      "title": "One Token Is a Third of Tokenized Commodities",
+      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+      "desc": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The ",
+      "published": "Thu, 24 Dec 2026 17:00:00 +0000"
     },
     {
-      "source": "Decrypt",
-      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-      "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-      "desc": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
-      "published": "Wed, 23 Dec 2026 12:40:51 +0000"
+      "source": "The Block",
+      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+      "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+      "desc": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
+      "published": "Thu, 24 Dec 2026 14:01:02 +0000"
     },
     {
       "source": "The Block",
@@ -277,25 +298,11 @@
       "published": "Wed, 23 Dec 2026 23:31:02 +0000"
     },
     {
-      "source": "The Block",
-      "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
-      "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
-      "desc": "Crypto sanctions hit record levels in 2026 as illicit financial networks are starting to overlap.",
-      "published": "Wed, 23 Dec 2026 21:12:47 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
-      "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
-      "desc": "Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027.",
-      "published": "Wed, 23 Dec 2026 19:31:02 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin’s Attention Vacuum",
-      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-      "desc": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through No",
-      "published": "Wed, 23 Dec 2026 17:27:00 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
+      "link": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+      "desc": "&#9654;Bitcoin Magazine Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin inve",
+      "published": "Thu, 24 Dec 2026 17:30:07 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -324,13 +331,6 @@
       "link": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
       "desc": "Bitcoin Magazine Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets Morgan Stanley global digital",
       "published": "Wed, 23 Dec 2026 17:15:00 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
-      "desc": "Bitcoin Magazine Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report The bitcoin price fell to a low of $46,073 on Wednesday after November ",
-      "published": "Wed, 23 Dec 2026 16:46:36 +0000"
     }
   ]
 }
