@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **25 Dec 2026, 17:00 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **25 Dec 2026, 23:24 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,938.00 | ▲ +4.14% |
-| Ethereum (ETH) | $1,588.71 | ▲ +1.57% |
-| Solana (SOL) | $61.95 | ▲ +3.12% |
-| BNB (BNB) | $469.66 | ▲ +1.54% |
-| XRP (XRP) | $0.8196 | ▲ +3.86% |
-| Dogecoin (DOGE) | $0.0506 | ▲ +0.58% |
-| Cardano (ADA) | $0.1326 | ▲ +1.68% |
+| Bitcoin (BTC) | $49,395.00 | ▼ -0.56% |
+| Ethereum (ETH) | $1,574.59 | ▼ -0.50% |
+| Solana (SOL) | $60.93 | ▼ -1.35% |
+| BNB (BNB) | $465.49 | ▼ -0.56% |
+| XRP (XRP) | $0.8095 | ▼ -1.04% |
+| Dogecoin (DOGE) | $0.0500 | ▼ -2.07% |
+| Cardano (ADA) | $0.1299 | ▼ -2.73% |
 
-_Prices as of 25 Dec 2026, 15:50 WIB._
+_Prices as of 25 Dec 2026, 23:24 WIB._
 
 **Fear & Greed Index: 15 (Extreme Fear)**
 
-**Total market cap:** $1,846,473,018,366 · **BTC dominance:** 54.4%
+**Total market cap:** $1,830,873,935,545 · **BTC dominance:** 54.3%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Zcash (ZEC) | $820.07 | ▲ +12.78% | Venice Token (VVV) | $32.71 | ▼ -2.76% |
-| Starknet (STRK) | $0.0642 | ▲ +12.63% | Arbitrum (ARB) | $0.1094 | ▼ -2.72% |
-| Kaspa (KAS) | $0.0253 | ▲ +8.96% | Rain (RAIN) | $0.0016 | ▼ -2.63% |
-| Pi Network (PI) | $0.0566 | ▲ +4.69% | Algorand (ALGO) | $0.1085 | ▼ -1.50% |
-| MemeCore (M) | $0.5171 | ▲ +4.63% | Sky (SKY) | $0.0443 | ▼ -1.45% |
+| Pieverse (PIEVERSE) | $4.03 | ▲ +3.37% | Ondo (ONDO) | $0.1577 | ▼ -5.86% |
+| Pi Network (PI) | $0.0568 | ▲ +3.23% | Algorand (ALGO) | $0.1062 | ▼ -5.60% |
+| Monero (XMR) | $390.74 | ▲ +3.02% | Venice Token (VVV) | $32.42 | ▼ -4.38% |
+| Canton (CC) | $0.0849 | ▲ +2.84% | Bitway (BTW) | $0.9392 | ▼ -4.15% |
+| Zcash (ZEC) | $795.11 | ▲ +2.79% | Arbitrum (ARB) | $0.1064 | ▼ -4.06% |
 
 ## Trending now
 
 - Bitcoin (BTC) (rank #1)
-- Solana (SOL) (rank #7)
-- Ethereum (ETH) (rank #2)
-- Sui (SUI) (rank #32)
-- GALA (GALA) (rank #384)
-- Lighter (LIT) (rank #85)
+- Official Trump (TRUMP) (rank #122)
+- AntSeed (ANTS) (rank #666)
 - Starknet (STRK) (rank #98)
+- Solana (SOL) (rank #7)
+- Catizen (CATI) (rank #428)
+- Sui (SUI) (rank #33)
 
 ## Latest headlines
 
