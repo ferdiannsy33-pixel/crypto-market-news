@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **25 Dec 2026, 08:40 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **25 Dec 2026, 15:50 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,384.00 | ▲ +4.91% |
-| Ethereum (ETH) | $1,563.64 | ▲ +2.33% |
-| Solana (SOL) | $61.28 | ▲ +3.77% |
-| BNB (BNB) | $463.53 | ▲ +2.29% |
-| XRP (XRP) | $0.8135 | ▲ +5.12% |
-| Dogecoin (DOGE) | $0.0501 | ▲ +0.77% |
-| Cardano (ADA) | $0.1305 | ▲ +2.56% |
+| Bitcoin (BTC) | $49,938.00 | ▲ +4.14% |
+| Ethereum (ETH) | $1,588.71 | ▲ +1.57% |
+| Solana (SOL) | $61.95 | ▲ +3.12% |
+| BNB (BNB) | $469.66 | ▲ +1.54% |
+| XRP (XRP) | $0.8196 | ▲ +3.86% |
+| Dogecoin (DOGE) | $0.0506 | ▲ +0.58% |
+| Cardano (ADA) | $0.1326 | ▲ +1.68% |
 
-_Prices as of 25 Dec 2026, 08:40 WIB._
+_Prices as of 25 Dec 2026, 15:50 WIB._
 
 **Fear & Greed Index: 15 (Extreme Fear)**
 
-**Total market cap:** $1,830,480,722,997 · **BTC dominance:** 54.3%
+**Total market cap:** $1,846,473,018,366 · **BTC dominance:** 54.4%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Starknet (STRK) | $0.0653 | ▲ +18.69% | Bitway (BTW) | $1.00 | ▼ -15.87% |
-| Zcash (ZEC) | $803.56 | ▲ +14.14% | Pieverse (PIEVERSE) | $3.86 | ▼ -4.92% |
-| Pump.fun (PUMP) | $0.0032 | ▲ +14.12% | Sky (SKY) | $0.0437 | ▼ -2.41% |
-| Lighter (LIT) | $2.55 | ▲ +10.53% | Morpho (MORPHO) | $1.55 | ▼ -1.59% |
-| Kaspa (KAS) | $0.0246 | ▲ +7.70% | Bittensor (TAO) | $167.95 | ▼ -1.20% |
+| Zcash (ZEC) | $820.07 | ▲ +12.78% | Venice Token (VVV) | $32.71 | ▼ -2.76% |
+| Starknet (STRK) | $0.0642 | ▲ +12.63% | Arbitrum (ARB) | $0.1094 | ▼ -2.72% |
+| Kaspa (KAS) | $0.0253 | ▲ +8.96% | Rain (RAIN) | $0.0016 | ▼ -2.63% |
+| Pi Network (PI) | $0.0566 | ▲ +4.69% | Algorand (ALGO) | $0.1085 | ▼ -1.50% |
+| MemeCore (M) | $0.5171 | ▲ +4.63% | Sky (SKY) | $0.0443 | ▼ -1.45% |
 
 ## Trending now
 
 - Bitcoin (BTC) (rank #1)
-- Zcash (ZEC) (rank #11)
-- Official Trump (TRUMP) (rank #122)
-- Starknet (STRK) (rank #94)
-- Pump.fun (PUMP) (rank #60)
-- Venice Token (VVV) (rank #47)
-- Ondo (ONDO) (rank #70)
+- Solana (SOL) (rank #7)
+- Ethereum (ETH) (rank #2)
+- Sui (SUI) (rank #32)
+- GALA (GALA) (rank #384)
+- Lighter (LIT) (rank #85)
+- Starknet (STRK) (rank #98)
 
 ## Latest headlines
 
