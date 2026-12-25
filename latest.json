@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-25T16:24:55Z",
-  "updated_at_wib": "2026-12-25 23:24 WIB",
+  "updated_at_utc": "2026-12-25T18:31:39Z",
+  "updated_at_wib": "2026-12-26 01:31 WIB",
   "prices_updated_at_wib": "25 Dec 2026, 23:24 WIB",
-  "news_updated_at_wib": "25 Dec 2026, 17:00 WIB",
+  "news_updated_at_wib": "26 Dec 2026, 01:31 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,73 +159,94 @@
   "headlines": [
     {
       "source": "CoinDesk",
-      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-      "link": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
-      "desc": "A proposed amendment would bring 15 new network settings under Cardano’s governance rules as developers prepare an upgrade aimed at increasing transaction capacity.",
-      "published": "Fri, 25 Dec 2026 09:37:58 +0000"
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "desc": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choos",
+      "published": "Fri, 25 Dec 2026 17:00:00 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-      "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-      "desc": "Draft rules would classify manufacturing, storing and repairing mining machines as mining itself, raising questions for Chinese suppliers whose customers span the globe.",
-      "published": "Fri, 25 Dec 2026 06:45:19 +0000"
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "desc": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.",
+      "published": "Fri, 25 Dec 2026 15:00:00 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
-      "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-      "desc": "Bitcoin rose nearly 5% to just under $49,700, its highest level in two weeks, as falling crude prices and a rebound in tech shares lifted risk appetite. ZEC jumped 15% to lead majo",
-      "published": "Fri, 25 Dec 2026 06:12:21 +0000"
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "desc": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
+      "published": "Fri, 25 Dec 2026 14:24:30 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-      "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
-      "desc": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
-      "published": "Thu, 24 Dec 2026 13:17:43 +0000"
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "desc": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.",
+      "published": "Fri, 25 Dec 2026 13:00:00 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-      "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-      "desc": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.",
-      "published": "Thu, 24 Dec 2026 07:41:12 +0000"
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "desc": "Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.",
+      "published": "Fri, 25 Dec 2026 12:30:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-      "published": "Fri, 25 Dec 2026 09:42:25 +0000"
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+      "published": "Fri, 25 Dec 2026 18:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
-      "published": "Fri, 25 Dec 2026 08:44:07 +0000"
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+      "published": "Fri, 25 Dec 2026 16:04:58 +0000"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Fri, 25 Dec 2026 06:00:00 +0000"
+      "published": "Fri, 25 Dec 2026 13:33:38 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "6 of the biggest crypto security questions this year",
-      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
-      "published": "Fri, 25 Dec 2026 01:49:00 +0000"
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+      "published": "Fri, 25 Dec 2026 13:31:41 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
-      "published": "Thu, 24 Dec 2026 18:00:00 +0000"
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+      "published": "Fri, 25 Dec 2026 09:42:25 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "desc": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coi",
+      "published": "Fri, 25 Dec 2026 18:01:02 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "desc": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+      "published": "Fri, 25 Dec 2026 16:01:04 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+      "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+      "desc": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
+      "published": "Fri, 25 Dec 2026 14:01:03 +0000"
     },
     {
       "source": "Decrypt",
@@ -242,25 +263,11 @@
       "published": "Thu, 24 Dec 2026 16:01:02 +0000"
     },
     {
-      "source": "Decrypt",
-      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-      "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-      "desc": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
-      "published": "Thu, 24 Dec 2026 14:01:03 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-      "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-      "desc": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
-      "published": "Wed, 23 Dec 2026 21:01:03 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-      "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-      "desc": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-      "published": "Wed, 23 Dec 2026 20:01:02 +0000"
+      "source": "The Block",
+      "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+      "desc": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
+      "published": "Fri, 25 Dec 2026 15:01:03 +0000"
     },
     {
       "source": "The Block",
@@ -291,11 +298,11 @@
       "published": "Thu, 24 Dec 2026 17:00:00 +0000"
     },
     {
-      "source": "The Block",
-      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
-      "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
-      "desc": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
-      "published": "Thu, 24 Dec 2026 14:01:02 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+      "desc": "&#9654;Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bit",
+      "published": "Fri, 25 Dec 2026 14:00:05 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -324,13 +331,6 @@
       "link": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
       "desc": "&#9654;Bitcoin Magazine Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance ",
       "published": "Wed, 23 Dec 2026 22:15:30 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-      "link": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
-      "desc": "&#9654;Bitcoin Magazine T. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price’s Blue Macellari: Fed Pivot &amp",
-      "published": "Wed, 23 Dec 2026 21:25:11 +0000"
     }
   ]
 }

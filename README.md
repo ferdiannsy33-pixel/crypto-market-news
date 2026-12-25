@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **25 Dec 2026, 23:24 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **26 Dec 2026, 01:31 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,38 +46,40 @@ _Prices as of 25 Dec 2026, 23:24 WIB._
 
 ## Latest headlines
 
-_Headlines as of 25 Dec 2026, 17:00 WIB._
+_Headlines as of 26 Dec 2026, 01:31 WIB._
 
-- [Cardano asks ADA voters to update its constitution ahead of a major upgrade](https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade) — _CoinDesk_
-  > A proposed amendment would bring 15 new network settings under Cardano’s governance rules as developers prepare an upgrade aimed at increasing transaction capacity.
-- [China moves to ban building, selling and even storing bitcoin mining machines](https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines) — _CoinDesk_
-  > Draft rules would classify manufacturing, storing and repairing mining machines as mining itself, raising questions for Chinese suppliers whose customers span the globe.
-- [Bitcoin jumps above $50,000 as oil slides and tech stocks bounce](https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce) — _CoinDesk_
-  > Bitcoin rose nearly 5% to just under $49,700, its highest level in two weeks, as falling crude prices and a rebound in tech shares lifted risk appetite. ZEC jumped 15% to lead majo
-- [Live updates: Bitcoin fails to reach $50,000 after earlier push](https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000) — _CoinDesk_
-  > Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.
-- [Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next](https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next) — _CoinDesk_
-  > Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.
-- [Bitcoin taps $50K for first time in two weeks as Santa rally holds](https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.
-- [Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows](https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.
+- [Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company](https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company) — _CoinDesk_
+  > Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choos
+- [It’s time to update the store-of-value definition in the age of AI and hacking](https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking) — _CoinDesk_
+  > Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.
+- [Coinbase exploited for more than $80 million through deposit-processing bug](https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million) — _CoinDesk_
+  > An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.
+- [The SEC is breaking down the barriers between Wall Street and crypto](https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto) — _CoinDesk_
+  > Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.
+- [Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients](https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients) — _CoinDesk_
+  > Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.
+- [Bitcoin went mainstream, but can it stay revolutionary?](https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.
+- [Bitcoin taps $50K, but Glassnode warns the market bottom may not be in](https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [6 of the biggest crypto security questions this year](https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.
-- [AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan](https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.
+- [Coinbase confirms exploit on Christmas, says user funds safe](https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.
+- [Bitcoin taps $50K for first time in 2 weeks as Santa rally holds](https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.
+- [The 10 Most-Hyped Crypto Projects of 2026](https://decrypt.co/385405/10-most-hyped-crypto-projects-2026) — _Decrypt_
+  > Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coi
+- [The Year in AI Security 2026: The Machines Start Hacking on Their Own](https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking) — _Decrypt_
+  > AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.
+- [The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder](https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp) — _Decrypt_
+  > Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.
 - [The Best AI Large Language Models of 2026](https://decrypt.co/385403/best-ai-large-language-models-2026) — _Decrypt_
   > From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternative
 - [Decrypt's Top 10 WTF Moments in Crypto and Tech 2026](https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026) — _Decrypt_
   > From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.
-- [The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market](https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market) — _Decrypt_
-  > Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.
-- [The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats](https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats) — _Decrypt_
-  > Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.
-- [The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors](https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors) — _Decrypt_
-  > Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.
+- [Crypto DATs in 2026: A year of reckoning and changing business models](https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765) — _The Block_
+  > Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.
 - [Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way](https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761) — _The Block_
   > Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.
 - [The year in data: 5 charts that show how crypto changed in 2026](https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672) — _The Block_
@@ -86,8 +88,8 @@ _Headlines as of 25 Dec 2026, 17:00 WIB._
   > Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.
 - [One Token Is a Third of Tokenized Commodities](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598) — _The Block_
   > One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The 
-- [Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage](https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121) — _The Block_
-  > Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.
+- [Bitcoin: The Fed Stole Christmas](https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bit
 - [How to Talk Bitcoin to Your Relatives Over the Holidays](https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christm
 - [Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027](https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027) — _Bitcoin Magazine_
@@ -96,12 +98,10 @@ _Headlines as of 25 Dec 2026, 17:00 WIB._
   > &#9654;Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook / MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 o
 - [Tether’s USDT Launches on the Bitcoin Network / Viktor Ihnatiuk, UTEXO](https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Tether’s USDT Launches on the Bitcoin Network / Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance 
-- [T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound](https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine T. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price’s Blue Macellari: Fed Pivot &amp
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-25.md)
+- [Today's full digest](digests/2026-12-26.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
