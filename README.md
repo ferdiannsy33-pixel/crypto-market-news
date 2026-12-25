@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **26 Dec 2026, 01:31 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **26 Dec 2026, 04:29 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,395.00 | ▼ -0.56% |
-| Ethereum (ETH) | $1,574.59 | ▼ -0.50% |
-| Solana (SOL) | $60.93 | ▼ -1.35% |
-| BNB (BNB) | $465.49 | ▼ -0.56% |
-| XRP (XRP) | $0.8095 | ▼ -1.04% |
-| Dogecoin (DOGE) | $0.0500 | ▼ -2.07% |
-| Cardano (ADA) | $0.1299 | ▼ -2.73% |
+| Bitcoin (BTC) | $49,487.00 | ▲ +2.07% |
+| Ethereum (ETH) | $1,579.88 | ▲ +2.19% |
+| Solana (SOL) | $61.00 | ▲ +1.23% |
+| BNB (BNB) | $465.36 | ▲ +1.39% |
+| XRP (XRP) | $0.8133 | ▲ +1.75% |
+| Dogecoin (DOGE) | $0.0499 | ▲ +0.66% |
+| Cardano (ADA) | $0.1292 | ▲ +0.17% |
 
-_Prices as of 25 Dec 2026, 23:24 WIB._
+_Prices as of 26 Dec 2026, 04:29 WIB._
 
 **Fear & Greed Index: 15 (Extreme Fear)**
 
-**Total market cap:** $1,830,873,935,545 · **BTC dominance:** 54.3%
+**Total market cap:** $1,834,562,413,776 · **BTC dominance:** 54.3%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pieverse (PIEVERSE) | $4.03 | ▲ +3.37% | Ondo (ONDO) | $0.1577 | ▼ -5.86% |
-| Pi Network (PI) | $0.0568 | ▲ +3.23% | Algorand (ALGO) | $0.1062 | ▼ -5.60% |
-| Monero (XMR) | $390.74 | ▲ +3.02% | Venice Token (VVV) | $32.42 | ▼ -4.38% |
-| Canton (CC) | $0.0849 | ▲ +2.84% | Bitway (BTW) | $0.9392 | ▼ -4.15% |
-| Zcash (ZEC) | $795.11 | ▲ +2.79% | Arbitrum (ARB) | $0.1064 | ▼ -4.06% |
+| Lighter (LIT) | $2.64 | ▲ +8.89% | Bitway (BTW) | $0.9090 | ▼ -10.25% |
+| Monero (XMR) | $406.68 | ▲ +6.42% | Starknet (STRK) | $0.0628 | ▼ -3.00% |
+| Canton (CC) | $0.0863 | ▲ +6.02% | Algorand (ALGO) | $0.1081 | ▼ -2.67% |
+| Pieverse (PIEVERSE) | $4.05 | ▲ +5.90% | Mantle (MNT) | $0.1940 | ▼ -2.34% |
+| Zcash (ZEC) | $801.40 | ▲ +5.37% | Venice Token (VVV) | $32.80 | ▼ -2.34% |
 
 ## Trending now
 
-- Bitcoin (BTC) (rank #1)
+- Zcash (ZEC) (rank #11)
 - Official Trump (TRUMP) (rank #122)
-- AntSeed (ANTS) (rank #666)
+- Ondo (ONDO) (rank #71)
 - Starknet (STRK) (rank #98)
-- Solana (SOL) (rank #7)
-- Catizen (CATI) (rank #428)
-- Sui (SUI) (rank #33)
+- Hedera (HBAR) (rank #38)
+- Hyperliquid (HYPE) (rank #10)
+- Backpack (BP) (rank #157)
 
 ## Latest headlines
 
