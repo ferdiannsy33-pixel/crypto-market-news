@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **25 Dec 2026, 04:24 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **25 Dec 2026, 08:09 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,9 +46,9 @@ _Prices as of 25 Dec 2026, 04:24 WIB._
 
 ## Latest headlines
 
-_Headlines as of 25 Dec 2026, 01:29 WIB._
+_Headlines as of 25 Dec 2026, 08:09 WIB._
 
-- [Live updates: Bitcoin makes Christmas push for $50,000](https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000) — _CoinDesk_
+- [Live updates: Bitcoin fails to reach $50,000 after earlier push](https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000) — _CoinDesk_
   > Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.
 - [Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next](https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next) — _CoinDesk_
   > Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.
@@ -78,6 +78,8 @@ _Headlines as of 25 Dec 2026, 01:29 WIB._
   > Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.
 - [The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors](https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors) — _Decrypt_
   > Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.
+- [The year in data: 5 charts that show how crypto changed in 2026](https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672) — _The Block_
+  > Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.
 - [XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders](https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117) — _The Block_
   > Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.
 - [One Token Is a Third of Tokenized Commodities](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598) — _The Block_
@@ -86,8 +88,8 @@ _Headlines as of 25 Dec 2026, 01:29 WIB._
   > Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.
 - [Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs](https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681) — _The Block_
   > In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets
-- [From CZ to Crypto Mom: 10 standout interviews from The Block in 2026](https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017) — _The Block_
-  > From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.
+- [How to Talk Bitcoin to Your Relatives Over the Holidays](https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christm
 - [Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027](https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin inve
 - [Allen Helm: Bitcoin Treasury Company 2027 Outlook / MSTR, ASST, MTPLF](https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf) — _Bitcoin Magazine_
@@ -96,8 +98,6 @@ _Headlines as of 25 Dec 2026, 01:29 WIB._
   > &#9654;Bitcoin Magazine Tether’s USDT Launches on the Bitcoin Network / Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance 
 - [T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound](https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine T. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price’s Blue Macellari: Fed Pivot &amp
-- [Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets](https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin) — _Bitcoin Magazine_
-  > Bitcoin Magazine Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets Morgan Stanley global digital
 
 ## Archive
 

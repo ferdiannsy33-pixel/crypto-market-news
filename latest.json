@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-24T21:24:51Z",
-  "updated_at_wib": "2026-12-25 04:24 WIB",
+  "updated_at_utc": "2026-12-25T01:09:36Z",
+  "updated_at_wib": "2026-12-25 08:09 WIB",
   "prices_updated_at_wib": "25 Dec 2026, 04:24 WIB",
-  "news_updated_at_wib": "25 Dec 2026, 01:29 WIB",
+  "news_updated_at_wib": "25 Dec 2026, 08:09 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,7 +159,7 @@
   "headlines": [
     {
       "source": "CoinDesk",
-      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
       "desc": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
       "published": "Thu, 24 Dec 2026 13:17:43 +0000"
@@ -264,6 +264,13 @@
     },
     {
       "source": "The Block",
+      "title": "The year in data: 5 charts that show how crypto changed in 2026",
+      "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+      "desc": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+      "published": "Thu, 24 Dec 2026 20:01:02 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
       "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
       "desc": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
@@ -291,11 +298,11 @@
       "published": "Thu, 24 Dec 2026 08:25:11 +0000"
     },
     {
-      "source": "The Block",
-      "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
-      "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
-      "desc": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
-      "published": "Wed, 23 Dec 2026 23:31:02 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
+      "link": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+      "desc": "&#9654;Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christm",
+      "published": "Thu, 24 Dec 2026 19:30:24 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -324,13 +331,6 @@
       "link": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
       "desc": "&#9654;Bitcoin Magazine T. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price’s Blue Macellari: Fed Pivot &amp",
       "published": "Wed, 23 Dec 2026 21:25:11 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
-      "link": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
-      "desc": "Bitcoin Magazine Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets Morgan Stanley global digital",
-      "published": "Wed, 23 Dec 2026 17:15:00 +0000"
     }
   ]
 }
