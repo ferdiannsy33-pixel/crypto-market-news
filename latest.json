@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-25T08:50:27Z",
-  "updated_at_wib": "2026-12-25 15:50 WIB",
+  "updated_at_utc": "2026-12-25T10:00:49Z",
+  "updated_at_wib": "2026-12-25 17:00 WIB",
   "prices_updated_at_wib": "25 Dec 2026, 15:50 WIB",
-  "news_updated_at_wib": "25 Dec 2026, 08:09 WIB",
+  "news_updated_at_wib": "25 Dec 2026, 17:00 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,27 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+      "link": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+      "desc": "A proposed amendment would bring 15 new network settings under Cardano’s governance rules as developers prepare an upgrade aimed at increasing transaction capacity.",
+      "published": "Fri, 25 Dec 2026 09:37:58 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+      "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+      "desc": "Draft rules would classify manufacturing, storing and repairing mining machines as mining itself, raising questions for Chinese suppliers whose customers span the globe.",
+      "published": "Fri, 25 Dec 2026 06:45:19 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+      "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+      "desc": "Bitcoin rose nearly 5% to just under $49,700, its highest level in two weeks, as falling crude prices and a rebound in tech shares lifted risk appetite. ZEC jumped 15% to lead majo",
+      "published": "Fri, 25 Dec 2026 06:12:21 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
       "desc": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
@@ -172,25 +193,32 @@
       "published": "Thu, 24 Dec 2026 07:41:12 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-      "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
-      "desc": "Experimental projects on Bitcointalk, Shbeeb Coin and NeuralBlock, are using pure whole-number math to turn AI training into proof-of-work mining.",
-      "published": "Thu, 24 Dec 2026 06:12:18 +0000"
+      "source": "Cointelegraph",
+      "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+      "published": "Fri, 25 Dec 2026 09:42:25 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-      "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
-      "desc": "One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis’s assumptions, disproportionately affecting smaller amounts.",
-      "published": "Thu, 24 Dec 2026 05:59:43 +0000"
+      "source": "Cointelegraph",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+      "published": "Fri, 25 Dec 2026 08:44:07 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-      "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
-      "desc": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 a",
-      "published": "Thu, 24 Dec 2026 05:28:15 +0000"
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published": "Fri, 25 Dec 2026 06:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "6 of the biggest crypto security questions this year",
+      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+      "published": "Fri, 25 Dec 2026 01:49:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -198,34 +226,6 @@
       "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
       "published": "Thu, 24 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
-      "published": "Thu, 24 Dec 2026 17:31:54 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-      "published": "Thu, 24 Dec 2026 16:26:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Thu, 24 Dec 2026 13:25:01 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
-      "published": "Thu, 24 Dec 2026 12:24:16 +0000"
     },
     {
       "source": "Decrypt",
@@ -264,6 +264,13 @@
     },
     {
       "source": "The Block",
+      "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+      "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+      "desc": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
+      "published": "Fri, 25 Dec 2026 02:01:02 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "The year in data: 5 charts that show how crypto changed in 2026",
       "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
       "desc": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
@@ -289,13 +296,6 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
       "desc": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
       "published": "Thu, 24 Dec 2026 14:01:02 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
-      "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
-      "desc": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
-      "published": "Thu, 24 Dec 2026 08:25:11 +0000"
     },
     {
       "source": "Bitcoin Magazine",
