@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **25 Dec 2026, 08:09 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **25 Dec 2026, 08:40 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $48,419.00 | ▲ +3.38% |
-| Ethereum (ETH) | $1,543.31 | ▲ +2.03% |
-| Solana (SOL) | $60.10 | ▲ +2.49% |
-| BNB (BNB) | $458.51 | ▲ +1.37% |
-| XRP (XRP) | $0.7974 | ▲ +3.79% |
-| Dogecoin (DOGE) | $0.0494 | ▲ +0.44% |
-| Cardano (ADA) | $0.1288 | ▲ +1.82% |
+| Bitcoin (BTC) | $49,384.00 | ▲ +4.91% |
+| Ethereum (ETH) | $1,563.64 | ▲ +2.33% |
+| Solana (SOL) | $61.28 | ▲ +3.77% |
+| BNB (BNB) | $463.53 | ▲ +2.29% |
+| XRP (XRP) | $0.8135 | ▲ +5.12% |
+| Dogecoin (DOGE) | $0.0501 | ▲ +0.77% |
+| Cardano (ADA) | $0.1305 | ▲ +2.56% |
 
-_Prices as of 25 Dec 2026, 04:24 WIB._
+_Prices as of 25 Dec 2026, 08:40 WIB._
 
-**Fear & Greed Index: 13 (Extreme Fear)**
+**Fear & Greed Index: 15 (Extreme Fear)**
 
-**Total market cap:** $1,803,230,347,120 · **BTC dominance:** 54.0%
+**Total market cap:** $1,830,480,722,997 · **BTC dominance:** 54.3%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Starknet (STRK) | $0.0649 | ▲ +18.38% | Bitway (BTW) | $1.02 | ▼ -7.68% |
-| Pump.fun (PUMP) | $0.0030 | ▲ +11.32% | Sky (SKY) | $0.0427 | ▼ -4.69% |
-| Lighter (LIT) | $2.42 | ▲ +7.08% | Pieverse (PIEVERSE) | $3.82 | ▼ -4.06% |
-| Venice Token (VVV) | $33.40 | ▲ +5.85% | Morpho (MORPHO) | $1.52 | ▼ -3.72% |
-| Zcash (ZEC) | $756.19 | ▲ +5.51% | Midnight (NIGHT) | $0.0360 | ▼ -1.99% |
+| Starknet (STRK) | $0.0653 | ▲ +18.69% | Bitway (BTW) | $1.00 | ▼ -15.87% |
+| Zcash (ZEC) | $803.56 | ▲ +14.14% | Pieverse (PIEVERSE) | $3.86 | ▼ -4.92% |
+| Pump.fun (PUMP) | $0.0032 | ▲ +14.12% | Sky (SKY) | $0.0437 | ▼ -2.41% |
+| Lighter (LIT) | $2.55 | ▲ +10.53% | Morpho (MORPHO) | $1.55 | ▼ -1.59% |
+| Kaspa (KAS) | $0.0246 | ▲ +7.70% | Bittensor (TAO) | $167.95 | ▼ -1.20% |
 
 ## Trending now
 
-- Official Trump (TRUMP) (rank #122)
 - Bitcoin (BTC) (rank #1)
 - Zcash (ZEC) (rank #11)
-- Ethereum (ETH) (rank #2)
+- Official Trump (TRUMP) (rank #122)
+- Starknet (STRK) (rank #94)
+- Pump.fun (PUMP) (rank #60)
 - Venice Token (VVV) (rank #47)
-- Solana (SOL) (rank #7)
-- Pearl (PEARL) (rank #85)
+- Ondo (ONDO) (rank #70)
 
 ## Latest headlines
 
