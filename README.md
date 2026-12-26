@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **26 Dec 2026, 04:29 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **26 Dec 2026, 07:59 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,7 +46,7 @@ _Prices as of 26 Dec 2026, 04:29 WIB._
 
 ## Latest headlines
 
-_Headlines as of 26 Dec 2026, 01:31 WIB._
+_Headlines as of 26 Dec 2026, 07:59 WIB._
 
 - [Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company](https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company) — _CoinDesk_
   > Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choos
@@ -58,6 +58,8 @@ _Headlines as of 26 Dec 2026, 01:31 WIB._
   > Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.
 - [Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients](https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients) — _CoinDesk_
   > Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.
+- [Lido operator Launchnodes to exit Ethereum validators following security breach](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.
 - [Bitcoin went mainstream, but can it stay revolutionary?](https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.
 - [Bitcoin taps $50K, but Glassnode warns the market bottom may not be in](https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
@@ -66,8 +68,6 @@ _Headlines as of 26 Dec 2026, 01:31 WIB._
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
 - [Coinbase confirms exploit on Christmas, says user funds safe](https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.
-- [Bitcoin taps $50K for first time in 2 weeks as Santa rally holds](https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.
 - [The 10 Most-Hyped Crypto Projects of 2026](https://decrypt.co/385405/10-most-hyped-crypto-projects-2026) — _Decrypt_
   > Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coi
 - [The Year in AI Security 2026: The Machines Start Hacking on Their Own](https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking) — _Decrypt_
@@ -78,6 +78,8 @@ _Headlines as of 26 Dec 2026, 01:31 WIB._
   > From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternative
 - [Decrypt's Top 10 WTF Moments in Crypto and Tech 2026](https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026) — _Decrypt_
   > From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.
+- [Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack](https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061) — _The Block_
+  > This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.
 - [Crypto DATs in 2026: A year of reckoning and changing business models](https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765) — _The Block_
   > Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.
 - [Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way](https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761) — _The Block_
@@ -86,8 +88,6 @@ _Headlines as of 26 Dec 2026, 01:31 WIB._
   > Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.
 - [XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders](https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117) — _The Block_
   > Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.
-- [One Token Is a Third of Tokenized Commodities](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598) — _The Block_
-  > One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The 
 - [Bitcoin: The Fed Stole Christmas](https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bit
 - [How to Talk Bitcoin to Your Relatives Over the Holidays](https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays) — _Bitcoin Magazine_

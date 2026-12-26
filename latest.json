@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-25T21:29:17Z",
-  "updated_at_wib": "2026-12-26 04:29 WIB",
+  "updated_at_utc": "2026-12-26T00:59:13Z",
+  "updated_at_wib": "2026-12-26 07:59 WIB",
   "prices_updated_at_wib": "26 Dec 2026, 04:29 WIB",
-  "news_updated_at_wib": "26 Dec 2026, 01:31 WIB",
+  "news_updated_at_wib": "26 Dec 2026, 07:59 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -194,6 +194,13 @@
     },
     {
       "source": "Cointelegraph",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+      "published": "Fri, 25 Dec 2026 21:50:46 +0000"
+    },
+    {
+      "source": "Cointelegraph",
       "title": "Bitcoin went mainstream, but can it stay revolutionary?",
       "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
@@ -219,13 +226,6 @@
       "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
       "published": "Fri, 25 Dec 2026 13:31:41 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-      "published": "Fri, 25 Dec 2026 09:42:25 +0000"
     },
     {
       "source": "Decrypt",
@@ -264,6 +264,13 @@
     },
     {
       "source": "The Block",
+      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "desc": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+      "published": "Fri, 25 Dec 2026 19:01:02 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
       "desc": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
@@ -289,13 +296,6 @@
       "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
       "desc": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
       "published": "Thu, 24 Dec 2026 17:01:02 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "One Token Is a Third of Tokenized Commodities",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
-      "desc": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The ",
-      "published": "Thu, 24 Dec 2026 17:00:00 +0000"
     },
     {
       "source": "Bitcoin Magazine",
