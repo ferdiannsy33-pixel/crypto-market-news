@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **27 Dec 2026, 04:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **27 Dec 2026, 06:29 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,427.00 | ▼ -0.03% |
-| Ethereum (ETH) | $1,578.89 | ▲ +0.17% |
-| Solana (SOL) | $60.20 | ▼ -1.30% |
-| BNB (BNB) | $466.32 | ▲ +0.29% |
-| XRP (XRP) | $0.8056 | ▼ -1.17% |
-| Dogecoin (DOGE) | $0.0491 | ▼ -1.61% |
-| Cardano (ADA) | $0.1277 | ▼ -1.36% |
+| Bitcoin (BTC) | $49,252.00 | ▼ -1.18% |
+| Ethereum (ETH) | $1,576.10 | ▼ -0.75% |
+| Solana (SOL) | $59.96 | ▼ -2.27% |
+| BNB (BNB) | $466.00 | ▼ -0.31% |
+| XRP (XRP) | $0.8030 | ▼ -1.81% |
+| Dogecoin (DOGE) | $0.0489 | ▼ -2.77% |
+| Cardano (ADA) | $0.1270 | ▼ -2.37% |
 
-_Prices as of 27 Dec 2026, 02:37 WIB._
+_Prices as of 27 Dec 2026, 06:29 WIB._
 
 **Fear & Greed Index: 15 (Extreme Fear)**
 
-**Total market cap:** $1,833,320,061,288 · **BTC dominance:** 54.3%
+**Total market cap:** $1,828,920,271,740 · **BTC dominance:** 54.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Bittensor (TAO) | $187.02 | ▲ +11.02% | Bitway (BTW) | $0.8161 | ▼ -11.24% |
-| Pieverse (PIEVERSE) | $4.34 | ▲ +6.98% | Monero (XMR) | $389.38 | ▼ -2.85% |
-| Canton (CC) | $0.0898 | ▲ +4.82% | Polkadot (DOT) | $0.5400 | ▼ -2.67% |
-| Lighter (LIT) | $2.55 | ▲ +4.22% | Avalanche (AVAX) | $5.75 | ▼ -2.58% |
-| Pi Network (PI) | $0.0569 | ▲ +2.34% | Rain (RAIN) | $0.0016 | ▼ -2.09% |
+| Pieverse (PIEVERSE) | $4.39 | ▲ +9.18% | Bitway (BTW) | $0.7231 | ▼ -21.49% |
+| Bittensor (TAO) | $185.61 | ▲ +7.25% | Monero (XMR) | $388.56 | ▼ -6.79% |
+| Canton (CC) | $0.0909 | ▲ +3.22% | Beldex (BDX) | $0.0679 | ▼ -3.98% |
+| OKB (OKB) | $83.74 | ▲ +1.85% | Internet Computer (ICP) | $1.42 | ▼ -3.44% |
+| Venice Token (VVV) | $33.01 | ▲ +1.79% | Ondo (ONDO) | $0.1536 | ▼ -3.22% |
 
 ## Trending now
 
+- Lighter (LIT) (rank #80)
 - Official Trump (TRUMP) (rank #123)
-- TAU FA (TAUFA) (rank #568)
-- XRP (XRP) (rank #6)
-- Pons (PONS) (rank #258)
-- Ethereum (ETH) (rank #2)
-- Pump.fun (PUMP) (rank #62)
+- Hyperliquid (HYPE) (rank #10)
+- Venice Token (VVV) (rank #47)
 - Bittensor (TAO) (rank #37)
+- Pearl (PEARL) (rank #85)
+- XRP (XRP) (rank #6)
 
 ## Latest headlines
 
