@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **26 Dec 2026, 16:34 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **26 Dec 2026, 22:13 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,114.00 | ▼ -1.24% |
-| Ethereum (ETH) | $1,565.31 | ▼ -0.92% |
-| Solana (SOL) | $59.83 | ▼ -3.10% |
-| BNB (BNB) | $464.19 | ▼ -0.95% |
-| XRP (XRP) | $0.8041 | ▼ -1.59% |
-| Dogecoin (DOGE) | $0.0492 | ▼ -2.66% |
-| Cardano (ADA) | $0.1277 | ▼ -3.57% |
+| Bitcoin (BTC) | $49,293.00 | ▲ +0.09% |
+| Ethereum (ETH) | $1,575.72 | ▲ +0.51% |
+| Solana (SOL) | $60.07 | ▼ -1.28% |
+| BNB (BNB) | $465.45 | ▲ +0.23% |
+| XRP (XRP) | $0.8049 | ▼ -0.65% |
+| Dogecoin (DOGE) | $0.0493 | ▼ -1.15% |
+| Cardano (ADA) | $0.1273 | ▼ -1.68% |
 
-_Prices as of 26 Dec 2026, 15:28 WIB._
+_Prices as of 26 Dec 2026, 22:13 WIB._
 
 **Fear & Greed Index: 15 (Extreme Fear)**
 
-**Total market cap:** $1,824,302,698,992 · **BTC dominance:** 54.2%
+**Total market cap:** $1,830,198,626,764 · **BTC dominance:** 54.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Canton (CC) | $0.0907 | ▲ +8.22% | Bitway (BTW) | $0.8833 | ▼ -11.87% |
-| Lighter (LIT) | $2.61 | ▲ +4.21% | Kaspa (KAS) | $0.0240 | ▼ -5.48% |
-| Pieverse (PIEVERSE) | $4.10 | ▲ +3.70% | Ondo (ONDO) | $0.1555 | ▼ -5.20% |
-| Pearl (PEARL) | $1.46 | ▲ +3.09% | Starknet (STRK) | $0.0612 | ▼ -5.19% |
-| Monero (XMR) | $398.94 | ▲ +2.71% | Polkadot (DOT) | $0.5397 | ▼ -5.05% |
+| Pieverse (PIEVERSE) | $4.40 | ▲ +9.63% | Bitway (BTW) | $0.8271 | ▼ -11.14% |
+| Canton (CC) | $0.0905 | ▲ +7.70% | Polkadot (DOT) | $0.5423 | ▼ -3.92% |
+| Lighter (LIT) | $2.58 | ▲ +6.50% | Avalanche (AVAX) | $5.73 | ▼ -2.98% |
+| Bittensor (TAO) | $178.33 | ▲ +6.48% | Starknet (STRK) | $0.0606 | ▼ -2.58% |
+| Figure Heloc (FIGR_HELOC) | $1.08 | ▲ +3.10% | Midnight (NIGHT) | $0.0371 | ▼ -2.24% |
 
 ## Trending now
 
-- SkyAI (SKYAI) (rank #236)
-- Movement (MOVE) (rank #597)
-- Lighter (LIT) (rank #81)
+- Official Trump (TRUMP) (rank #122)
+- TAU FA (TAUFA) (rank #660)
+- Zcash (ZEC) (rank #11)
+- Ethereum (ETH) (rank #2)
+- Bittensor (TAO) (rank #38)
+- Ondo (ONDO) (rank #73)
 - Bitcoin (BTC) (rank #1)
-- Hyperliquid (HYPE) (rank #10)
-- Canton (CC) (rank #23)
-- Solana (SOL) (rank #7)
 
 ## Latest headlines
 
