@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **26 Dec 2026, 15:28 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **26 Dec 2026, 16:34 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,8 +46,10 @@ _Prices as of 26 Dec 2026, 15:28 WIB._
 
 ## Latest headlines
 
-_Headlines as of 26 Dec 2026, 07:59 WIB._
+_Headlines as of 26 Dec 2026, 16:34 WIB._
 
+- [Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.](https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life) — _CoinDesk_
+  > Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyo
 - [Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company](https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company) — _CoinDesk_
   > Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choos
 - [It’s time to update the store-of-value definition in the age of AI and hacking](https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking) — _CoinDesk_
@@ -56,8 +58,6 @@ _Headlines as of 26 Dec 2026, 07:59 WIB._
   > An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.
 - [The SEC is breaking down the barriers between Wall Street and crypto](https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto) — _CoinDesk_
   > Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.
-- [Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients](https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients) — _CoinDesk_
-  > Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.
 - [Lido operator Launchnodes to exit Ethereum validators following security breach](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.
 - [Bitcoin went mainstream, but can it stay revolutionary?](https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_

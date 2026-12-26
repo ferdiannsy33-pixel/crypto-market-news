@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-26T08:28:21Z",
-  "updated_at_wib": "2026-12-26 15:28 WIB",
+  "updated_at_utc": "2026-12-26T09:34:50Z",
+  "updated_at_wib": "2026-12-26 16:34 WIB",
   "prices_updated_at_wib": "26 Dec 2026, 15:28 WIB",
-  "news_updated_at_wib": "26 Dec 2026, 07:59 WIB",
+  "news_updated_at_wib": "26 Dec 2026, 16:34 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,13 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "desc": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyo",
+      "published": "Sat, 26 Dec 2026 02:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
       "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
       "desc": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choos",
@@ -184,13 +191,6 @@
       "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
       "desc": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.",
       "published": "Fri, 25 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-      "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
-      "desc": "Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.",
-      "published": "Fri, 25 Dec 2026 12:30:00 +0000"
     },
     {
       "source": "Cointelegraph",
