@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **27 Dec 2026, 00:30 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **27 Dec 2026, 02:37 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,293.00 | ▲ +0.09% |
-| Ethereum (ETH) | $1,575.72 | ▲ +0.51% |
-| Solana (SOL) | $60.07 | ▼ -1.28% |
-| BNB (BNB) | $465.45 | ▲ +0.23% |
-| XRP (XRP) | $0.8049 | ▼ -0.65% |
-| Dogecoin (DOGE) | $0.0493 | ▼ -1.15% |
-| Cardano (ADA) | $0.1273 | ▼ -1.68% |
+| Bitcoin (BTC) | $49,427.00 | ▼ -0.03% |
+| Ethereum (ETH) | $1,578.89 | ▲ +0.17% |
+| Solana (SOL) | $60.20 | ▼ -1.30% |
+| BNB (BNB) | $466.32 | ▲ +0.29% |
+| XRP (XRP) | $0.8056 | ▼ -1.17% |
+| Dogecoin (DOGE) | $0.0491 | ▼ -1.61% |
+| Cardano (ADA) | $0.1277 | ▼ -1.36% |
 
-_Prices as of 26 Dec 2026, 22:13 WIB._
+_Prices as of 27 Dec 2026, 02:37 WIB._
 
 **Fear & Greed Index: 15 (Extreme Fear)**
 
-**Total market cap:** $1,830,198,626,764 · **BTC dominance:** 54.2%
+**Total market cap:** $1,833,320,061,288 · **BTC dominance:** 54.3%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pieverse (PIEVERSE) | $4.40 | ▲ +9.63% | Bitway (BTW) | $0.8271 | ▼ -11.14% |
-| Canton (CC) | $0.0905 | ▲ +7.70% | Polkadot (DOT) | $0.5423 | ▼ -3.92% |
-| Lighter (LIT) | $2.58 | ▲ +6.50% | Avalanche (AVAX) | $5.73 | ▼ -2.98% |
-| Bittensor (TAO) | $178.33 | ▲ +6.48% | Starknet (STRK) | $0.0606 | ▼ -2.58% |
-| Figure Heloc (FIGR_HELOC) | $1.08 | ▲ +3.10% | Midnight (NIGHT) | $0.0371 | ▼ -2.24% |
+| Bittensor (TAO) | $187.02 | ▲ +11.02% | Bitway (BTW) | $0.8161 | ▼ -11.24% |
+| Pieverse (PIEVERSE) | $4.34 | ▲ +6.98% | Monero (XMR) | $389.38 | ▼ -2.85% |
+| Canton (CC) | $0.0898 | ▲ +4.82% | Polkadot (DOT) | $0.5400 | ▼ -2.67% |
+| Lighter (LIT) | $2.55 | ▲ +4.22% | Avalanche (AVAX) | $5.75 | ▼ -2.58% |
+| Pi Network (PI) | $0.0569 | ▲ +2.34% | Rain (RAIN) | $0.0016 | ▼ -2.09% |
 
 ## Trending now
 
-- Official Trump (TRUMP) (rank #122)
-- TAU FA (TAUFA) (rank #660)
-- Zcash (ZEC) (rank #11)
+- Official Trump (TRUMP) (rank #123)
+- TAU FA (TAUFA) (rank #568)
+- XRP (XRP) (rank #6)
+- Pons (PONS) (rank #258)
 - Ethereum (ETH) (rank #2)
-- Bittensor (TAO) (rank #38)
-- Ondo (ONDO) (rank #73)
-- Bitcoin (BTC) (rank #1)
+- Pump.fun (PUMP) (rank #62)
+- Bittensor (TAO) (rank #37)
 
 ## Latest headlines
 
