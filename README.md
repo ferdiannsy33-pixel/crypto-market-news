@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **26 Dec 2026, 22:13 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **27 Dec 2026, 00:30 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,18 +46,20 @@ _Prices as of 26 Dec 2026, 22:13 WIB._
 
 ## Latest headlines
 
-_Headlines as of 26 Dec 2026, 16:34 WIB._
+_Headlines as of 27 Dec 2026, 00:30 WIB._
 
+- [Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds](https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds) — _CoinDesk_
+  > Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders nea
+- [AI models built to catch bitcoin criminals look far better on paper than they are](https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are) — _CoinDesk_
+  > A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, l
 - [Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.](https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life) — _CoinDesk_
   > Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyo
 - [Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company](https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company) — _CoinDesk_
   > Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choos
 - [It’s time to update the store-of-value definition in the age of AI and hacking](https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking) — _CoinDesk_
   > Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.
-- [Coinbase exploited for more than $80 million through deposit-processing bug](https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million) — _CoinDesk_
-  > An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.
-- [The SEC is breaking down the barriers between Wall Street and crypto](https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto) — _CoinDesk_
-  > Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.
+- [EU’s MiCA crypto register shows cracks 2 years after rollout](https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.
 - [Lido operator Launchnodes to exit Ethereum validators following security breach](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.
 - [Bitcoin went mainstream, but can it stay revolutionary?](https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
@@ -66,18 +68,16 @@ _Headlines as of 26 Dec 2026, 16:34 WIB._
   > Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [Coinbase confirms exploit on Christmas, says user funds safe](https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.
+- [The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1](https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below) — _Decrypt_
+  > Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.
+- [Every AI Tool You Need in 2027](https://decrypt.co/385526/every-ai-tool-you-need-2027) — _Decrypt_
+  > From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.
 - [The 10 Most-Hyped Crypto Projects of 2026](https://decrypt.co/385405/10-most-hyped-crypto-projects-2026) — _Decrypt_
   > Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coi
 - [The Year in AI Security 2026: The Machines Start Hacking on Their Own](https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking) — _Decrypt_
   > AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.
 - [The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder](https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp) — _Decrypt_
   > Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.
-- [The Best AI Large Language Models of 2026](https://decrypt.co/385403/best-ai-large-language-models-2026) — _Decrypt_
-  > From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternative
-- [Decrypt's Top 10 WTF Moments in Crypto and Tech 2026](https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026) — _Decrypt_
-  > From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.
 - [Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack](https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061) — _The Block_
   > This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.
 - [Crypto DATs in 2026: A year of reckoning and changing business models](https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765) — _The Block_
@@ -101,7 +101,7 @@ _Headlines as of 26 Dec 2026, 16:34 WIB._
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-26.md)
+- [Today's full digest](digests/2026-12-27.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data

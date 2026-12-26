@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-26T15:13:02Z",
-  "updated_at_wib": "2026-12-26 22:13 WIB",
+  "updated_at_utc": "2026-12-26T17:30:16Z",
+  "updated_at_wib": "2026-12-27 00:30 WIB",
   "prices_updated_at_wib": "26 Dec 2026, 22:13 WIB",
-  "news_updated_at_wib": "26 Dec 2026, 16:34 WIB",
+  "news_updated_at_wib": "27 Dec 2026, 00:30 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,20 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "desc": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders nea",
+      "published": "Sat, 26 Dec 2026 17:30:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "desc": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, l",
+      "published": "Sat, 26 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
       "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
       "desc": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyo",
@@ -179,18 +193,11 @@
       "published": "Fri, 25 Dec 2026 15:00:00 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-      "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-      "desc": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
-      "published": "Fri, 25 Dec 2026 14:24:30 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
-      "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
-      "desc": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.",
-      "published": "Fri, 25 Dec 2026 13:00:00 +0000"
+      "source": "Cointelegraph",
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+      "published": "Sat, 26 Dec 2026 12:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -221,11 +228,18 @@
       "published": "Fri, 25 Dec 2026 13:33:38 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
-      "published": "Fri, 25 Dec 2026 13:31:41 +0000"
+      "source": "Decrypt",
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+      "desc": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+      "published": "Sat, 26 Dec 2026 17:01:03 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Every AI Tool You Need in 2027",
+      "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "desc": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
+      "published": "Sat, 26 Dec 2026 15:01:03 +0000"
     },
     {
       "source": "Decrypt",
@@ -247,20 +261,6 @@
       "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
       "desc": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
       "published": "Fri, 25 Dec 2026 14:01:03 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "The Best AI Large Language Models of 2026",
-      "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
-      "desc": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternative",
-      "published": "Thu, 24 Dec 2026 18:01:03 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-      "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-      "desc": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
-      "published": "Thu, 24 Dec 2026 16:01:02 +0000"
     },
     {
       "source": "The Block",
