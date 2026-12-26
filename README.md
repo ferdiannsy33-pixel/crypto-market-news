@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **27 Dec 2026, 02:37 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **27 Dec 2026, 04:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,7 +46,7 @@ _Prices as of 27 Dec 2026, 02:37 WIB._
 
 ## Latest headlines
 
-_Headlines as of 27 Dec 2026, 00:30 WIB._
+_Headlines as of 27 Dec 2026, 04:33 WIB._
 
 - [Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds](https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds) — _CoinDesk_
   > Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders nea
@@ -58,6 +58,8 @@ _Headlines as of 27 Dec 2026, 00:30 WIB._
   > Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choos
 - [It’s time to update the store-of-value definition in the age of AI and hacking](https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking) — _CoinDesk_
   > Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.
+- [US crypto regulation: The year in review and what’s at stake in 2027](https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.
 - [EU’s MiCA crypto register shows cracks 2 years after rollout](https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.
 - [Lido operator Launchnodes to exit Ethereum validators following security breach](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
@@ -66,8 +68,6 @@ _Headlines as of 27 Dec 2026, 00:30 WIB._
   > As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.
 - [Bitcoin taps $50K, but Glassnode warns the market bottom may not be in](https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.
-- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
 - [The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1](https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below) — _Decrypt_
   > Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.
 - [Every AI Tool You Need in 2027](https://decrypt.co/385526/every-ai-tool-you-need-2027) — _Decrypt_
@@ -78,16 +78,16 @@ _Headlines as of 27 Dec 2026, 00:30 WIB._
   > AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.
 - [The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder](https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp) — _Decrypt_
   > Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.
+- [UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports](https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863) — _The Block_
+  > Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a "PR stunt" on X.
+- [North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ](https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856) — _The Block_
+  > The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.
+- [Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data](https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852) — _The Block_
+  > The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.
 - [Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack](https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061) — _The Block_
   > This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.
 - [Crypto DATs in 2026: A year of reckoning and changing business models](https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765) — _The Block_
   > Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.
-- [Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way](https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761) — _The Block_
-  > Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.
-- [The year in data: 5 charts that show how crypto changed in 2026](https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672) — _The Block_
-  > Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.
-- [XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders](https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117) — _The Block_
-  > Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.
 - [Bitcoin: The Fed Stole Christmas](https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bit
 - [How to Talk Bitcoin to Your Relatives Over the Holidays](https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays) — _Bitcoin Magazine_

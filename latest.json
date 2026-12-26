@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-26T19:37:58Z",
-  "updated_at_wib": "2026-12-27 02:37 WIB",
+  "updated_at_utc": "2026-12-26T21:33:11Z",
+  "updated_at_wib": "2026-12-27 04:33 WIB",
   "prices_updated_at_wib": "27 Dec 2026, 02:37 WIB",
-  "news_updated_at_wib": "27 Dec 2026, 00:30 WIB",
+  "news_updated_at_wib": "27 Dec 2026, 04:33 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -194,6 +194,13 @@
     },
     {
       "source": "Cointelegraph",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+      "published": "Sat, 26 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
       "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
       "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
@@ -219,13 +226,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
       "published": "Fri, 25 Dec 2026 16:04:58 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Fri, 25 Dec 2026 13:33:38 +0000"
     },
     {
       "source": "Decrypt",
@@ -264,6 +264,27 @@
     },
     {
       "source": "The Block",
+      "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+      "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+      "desc": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
+      "published": "Sat, 26 Dec 2026 21:23:08 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "desc": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+      "published": "Sat, 26 Dec 2026 19:09:56 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+      "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+      "desc": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
+      "published": "Sat, 26 Dec 2026 18:12:39 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
       "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
       "desc": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
@@ -275,27 +296,6 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
       "desc": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
       "published": "Fri, 25 Dec 2026 15:01:03 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
-      "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
-      "desc": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
-      "published": "Fri, 25 Dec 2026 02:01:02 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "The year in data: 5 charts that show how crypto changed in 2026",
-      "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
-      "desc": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
-      "published": "Thu, 24 Dec 2026 20:01:02 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-      "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-      "desc": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
-      "published": "Thu, 24 Dec 2026 17:01:02 +0000"
     },
     {
       "source": "Bitcoin Magazine",
