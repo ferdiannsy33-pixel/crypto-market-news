@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **27 Dec 2026, 09:49 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **27 Dec 2026, 11:58 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,7 +46,7 @@ _Prices as of 27 Dec 2026, 09:49 WIB._
 
 ## Latest headlines
 
-_Headlines as of 27 Dec 2026, 04:33 WIB._
+_Headlines as of 27 Dec 2026, 11:58 WIB._
 
 - [Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds](https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds) — _CoinDesk_
   > Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders nea
