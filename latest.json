@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-27T09:59:56Z",
-  "updated_at_wib": "2026-12-27 16:59 WIB",
+  "updated_at_utc": "2026-12-27T12:52:59Z",
+  "updated_at_wib": "2026-12-27 19:52 WIB",
   "prices_updated_at_wib": "27 Dec 2026, 16:59 WIB",
-  "news_updated_at_wib": "27 Dec 2026, 11:58 WIB",
+  "news_updated_at_wib": "27 Dec 2026, 19:52 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -194,6 +194,13 @@
     },
     {
       "source": "Cointelegraph",
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+      "published": "Sun, 27 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
       "title": "US crypto regulation: The year in review and what’s at stake in 2027",
       "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
@@ -219,13 +226,6 @@
       "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
       "published": "Fri, 25 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
-      "published": "Fri, 25 Dec 2026 16:04:58 +0000"
     },
     {
       "source": "Decrypt",
