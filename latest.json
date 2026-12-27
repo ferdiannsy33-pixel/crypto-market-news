@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-27T16:55:07Z",
-  "updated_at_wib": "2026-12-27 23:55 WIB",
+  "updated_at_utc": "2026-12-27T19:29:55Z",
+  "updated_at_wib": "2026-12-28 02:29 WIB",
   "prices_updated_at_wib": "27 Dec 2026, 23:55 WIB",
-  "news_updated_at_wib": "27 Dec 2026, 19:52 WIB",
+  "news_updated_at_wib": "28 Dec 2026, 02:29 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -194,6 +194,20 @@
     },
     {
       "source": "Cointelegraph",
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
+      "published": "Sun, 27 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "The West is building walls. Build your plan B first",
+      "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+      "published": "Sun, 27 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
       "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
       "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
@@ -214,18 +228,18 @@
       "published": "Sat, 26 Dec 2026 12:00:00 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-      "published": "Fri, 25 Dec 2026 21:50:46 +0000"
+      "source": "Decrypt",
+      "title": "The Year in Gaming 2026: AI Changes the Game",
+      "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+      "desc": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't.",
+      "published": "Sun, 27 Dec 2026 18:01:03 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-      "published": "Fri, 25 Dec 2026 18:00:00 +0000"
+      "source": "Decrypt",
+      "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+      "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+      "desc": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
+      "published": "Sun, 27 Dec 2026 15:01:03 +0000"
     },
     {
       "source": "Decrypt",
@@ -249,18 +263,11 @@
       "published": "Fri, 25 Dec 2026 18:01:02 +0000"
     },
     {
-      "source": "Decrypt",
-      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-      "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-      "desc": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
-      "published": "Fri, 25 Dec 2026 16:01:04 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
-      "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
-      "desc": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
-      "published": "Fri, 25 Dec 2026 14:01:03 +0000"
+      "source": "The Block",
+      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+      "desc": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
+      "published": "Sun, 27 Dec 2026 18:59:19 +0000"
     },
     {
       "source": "The Block",
@@ -289,13 +296,6 @@
       "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
       "desc": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
       "published": "Fri, 25 Dec 2026 19:01:02 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
-      "desc": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
-      "published": "Fri, 25 Dec 2026 15:01:03 +0000"
     },
     {
       "source": "Bitcoin Magazine",
