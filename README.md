@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **27 Dec 2026, 06:29 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **27 Dec 2026, 09:49 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,252.00 | ▼ -1.18% |
-| Ethereum (ETH) | $1,576.10 | ▼ -0.75% |
-| Solana (SOL) | $59.96 | ▼ -2.27% |
-| BNB (BNB) | $466.00 | ▼ -0.31% |
-| XRP (XRP) | $0.8030 | ▼ -1.81% |
-| Dogecoin (DOGE) | $0.0489 | ▼ -2.77% |
-| Cardano (ADA) | $0.1270 | ▼ -2.37% |
+| Bitcoin (BTC) | $49,187.00 | ▼ -1.09% |
+| Ethereum (ETH) | $1,576.27 | ▼ -0.42% |
+| Solana (SOL) | $59.57 | ▼ -2.27% |
+| BNB (BNB) | $465.59 | ▲ +0.04% |
+| XRP (XRP) | $0.7991 | ▼ -1.93% |
+| Dogecoin (DOGE) | $0.0483 | ▼ -3.30% |
+| Cardano (ADA) | $0.1260 | ▼ -3.23% |
 
-_Prices as of 27 Dec 2026, 06:29 WIB._
+_Prices as of 27 Dec 2026, 09:49 WIB._
 
-**Fear & Greed Index: 15 (Extreme Fear)**
+**Fear & Greed Index: 16 (Extreme Fear)**
 
-**Total market cap:** $1,828,920,271,740 · **BTC dominance:** 54.2%
+**Total market cap:** $1,826,783,550,887 · **BTC dominance:** 54.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pieverse (PIEVERSE) | $4.39 | ▲ +9.18% | Bitway (BTW) | $0.7231 | ▼ -21.49% |
-| Bittensor (TAO) | $185.61 | ▲ +7.25% | Monero (XMR) | $388.56 | ▼ -6.79% |
-| Canton (CC) | $0.0909 | ▲ +3.22% | Beldex (BDX) | $0.0679 | ▼ -3.98% |
-| OKB (OKB) | $83.74 | ▲ +1.85% | Internet Computer (ICP) | $1.42 | ▼ -3.44% |
-| Venice Token (VVV) | $33.01 | ▲ +1.79% | Ondo (ONDO) | $0.1536 | ▼ -3.22% |
+| Pieverse (PIEVERSE) | $4.43 | ▲ +9.79% | Bitway (BTW) | $0.7150 | ▼ -20.53% |
+| Bittensor (TAO) | $182.48 | ▲ +3.44% | Monero (XMR) | $386.44 | ▼ -6.59% |
+| Midnight (NIGHT) | $0.0385 | ▲ +2.17% | Internet Computer (ICP) | $1.40 | ▼ -4.52% |
+| Sky (SKY) | $0.0439 | ▲ +1.31% | Pepe (PEPE) | $0.0000 | ▼ -4.48% |
+| Figure Heloc (FIGR_HELOC) | $1.08 | ▲ +1.22% | Arbitrum (ARB) | $0.1039 | ▼ -4.20% |
 
 ## Trending now
 
-- Lighter (LIT) (rank #80)
-- Official Trump (TRUMP) (rank #123)
-- Hyperliquid (HYPE) (rank #10)
-- Venice Token (VVV) (rank #47)
 - Bittensor (TAO) (rank #37)
-- Pearl (PEARL) (rank #85)
-- XRP (XRP) (rank #6)
+- Bitcoin (BTC) (rank #1)
+- Ethereum (ETH) (rank #2)
+- Venice Token (VVV) (rank #47)
+- Bitway (BTW) (rank #95)
+- Ondo (ONDO) (rank #73)
+- Solana (SOL) (rank #7)
 
 ## Latest headlines
 
