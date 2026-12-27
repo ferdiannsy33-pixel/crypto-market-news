@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **27 Dec 2026, 19:52 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **27 Dec 2026, 23:55 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,676.00 | ▲ +1.79% |
-| Ethereum (ETH) | $1,593.83 | ▲ +2.23% |
-| Solana (SOL) | $60.33 | ▲ +0.99% |
-| BNB (BNB) | $469.37 | ▲ +1.41% |
-| XRP (XRP) | $0.8055 | ▲ +0.68% |
-| Dogecoin (DOGE) | $0.0488 | ▼ -0.37% |
-| Cardano (ADA) | $0.1273 | ▲ +0.30% |
+| Bitcoin (BTC) | $49,878.00 | ▲ +1.17% |
+| Ethereum (ETH) | $1,594.79 | ▲ +1.25% |
+| Solana (SOL) | $60.57 | ▲ +0.84% |
+| BNB (BNB) | $469.95 | ▲ +0.99% |
+| XRP (XRP) | $0.8023 | ▼ -0.12% |
+| Dogecoin (DOGE) | $0.0485 | ▼ -1.54% |
+| Cardano (ADA) | $0.1258 | ▼ -1.07% |
 
-_Prices as of 27 Dec 2026, 16:59 WIB._
+_Prices as of 27 Dec 2026, 23:55 WIB._
 
 **Fear & Greed Index: 16 (Extreme Fear)**
 
-**Total market cap:** $1,841,216,417,563 · **BTC dominance:** 54.3%
+**Total market cap:** $1,845,413,926,515 · **BTC dominance:** 54.4%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pieverse (PIEVERSE) | $4.63 | ▲ +11.65% | Bitway (BTW) | $0.7092 | ▼ -17.89% |
-| Uniswap (UNI) | $4.69 | ▲ +6.89% | Monero (XMR) | $389.46 | ▼ -3.12% |
-| Bittensor (TAO) | $184.94 | ▲ +6.44% | Pepe (PEPE) | $0.0000 | ▼ -2.20% |
-| Midnight (NIGHT) | $0.0392 | ▲ +6.30% | Pearl (PEARL) | $1.43 | ▼ -1.77% |
-| Starknet (STRK) | $0.0639 | ▲ +5.28% | Worldcoin (WLD) | $0.2553 | ▼ -1.54% |
+| Pump.fun (PUMP) | $0.0032 | ▲ +6.84% | Bitway (BTW) | $0.6427 | ▼ -20.73% |
+| Midnight (NIGHT) | $0.0393 | ▲ +6.00% | Pearl (PEARL) | $1.38 | ▼ -4.25% |
+| Pieverse (PIEVERSE) | $4.69 | ▲ +5.61% | Venice Token (VVV) | $32.22 | ▼ -3.28% |
+| Bittensor (TAO) | $185.40 | ▲ +3.98% | Beldex (BDX) | $0.0664 | ▼ -2.94% |
+| Rain (RAIN) | $0.0016 | ▲ +2.94% | Arbitrum (ARB) | $0.1031 | ▼ -2.64% |
 
 ## Trending now
 
-- Magma Finance (MAGMA) (rank #263)
+- Le Chonk (CHONK) (rank #799)
+- Bitcoin (BTC) (rank #1)
+- Magma Finance (MAGMA) (rank #246)
+- Official Trump (TRUMP) (rank #123)
 - Bittensor (TAO) (rank #37)
-- Venice Token (VVV) (rank #47)
-- Zcash (ZEC) (rank #11)
-- Derive (DRV) (rank #110)
-- XRP (XRP) (rank #6)
-- Big Time (BIGTIME) (rank #763)
+- Pump.fun (PUMP) (rank #60)
+- Starknet (STRK) (rank #98)
 
 ## Latest headlines
 
