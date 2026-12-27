@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **28 Dec 2026, 02:29 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **28 Dec 2026, 04:20 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,878.00 | ▲ +1.17% |
-| Ethereum (ETH) | $1,594.79 | ▲ +1.25% |
-| Solana (SOL) | $60.57 | ▲ +0.84% |
-| BNB (BNB) | $469.95 | ▲ +0.99% |
-| XRP (XRP) | $0.8023 | ▼ -0.12% |
-| Dogecoin (DOGE) | $0.0485 | ▼ -1.54% |
-| Cardano (ADA) | $0.1258 | ▼ -1.07% |
+| Bitcoin (BTC) | $49,769.00 | ▲ +0.97% |
+| Ethereum (ETH) | $1,589.47 | ▲ +0.93% |
+| Solana (SOL) | $60.45 | ▲ +0.73% |
+| BNB (BNB) | $467.86 | ▲ +0.42% |
+| XRP (XRP) | $0.8003 | ▼ -0.40% |
+| Dogecoin (DOGE) | $0.0485 | ▼ -1.24% |
+| Cardano (ADA) | $0.1253 | ▼ -1.60% |
 
-_Prices as of 27 Dec 2026, 23:55 WIB._
+_Prices as of 28 Dec 2026, 04:20 WIB._
 
 **Fear & Greed Index: 16 (Extreme Fear)**
 
-**Total market cap:** $1,845,413,926,515 · **BTC dominance:** 54.4%
+**Total market cap:** $1,842,510,519,498 · **BTC dominance:** 54.4%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pump.fun (PUMP) | $0.0032 | ▲ +6.84% | Bitway (BTW) | $0.6427 | ▼ -20.73% |
-| Midnight (NIGHT) | $0.0393 | ▲ +6.00% | Pearl (PEARL) | $1.38 | ▼ -4.25% |
-| Pieverse (PIEVERSE) | $4.69 | ▲ +5.61% | Venice Token (VVV) | $32.22 | ▼ -3.28% |
-| Bittensor (TAO) | $185.40 | ▲ +3.98% | Beldex (BDX) | $0.0664 | ▼ -2.94% |
-| Rain (RAIN) | $0.0016 | ▲ +2.94% | Arbitrum (ARB) | $0.1031 | ▼ -2.64% |
+| Pump.fun (PUMP) | $0.0034 | ▲ +9.41% | Bitway (BTW) | $0.5742 | ▼ -27.01% |
+| Pieverse (PIEVERSE) | $4.60 | ▲ +4.50% | Pearl (PEARL) | $1.37 | ▼ -4.78% |
+| Midnight (NIGHT) | $0.0394 | ▲ +4.24% | Beldex (BDX) | $0.0656 | ▼ -3.05% |
+| Monero (XMR) | $403.34 | ▲ +2.61% | Algorand (ALGO) | $0.1050 | ▼ -2.48% |
+| Rain (RAIN) | $0.0016 | ▲ +2.56% | Pepe (PEPE) | $0.0000 | ▼ -2.20% |
 
 ## Trending now
 
-- Le Chonk (CHONK) (rank #799)
+- Le Chonk (CHONK) (rank #698)
+- Zcash (ZEC) (rank #11)
+- Pump.fun (PUMP) (rank #58)
 - Bitcoin (BTC) (rank #1)
-- Magma Finance (MAGMA) (rank #246)
 - Official Trump (TRUMP) (rank #123)
-- Bittensor (TAO) (rank #37)
-- Pump.fun (PUMP) (rank #60)
-- Starknet (STRK) (rank #98)
+- Aero (AERO) (rank #114)
+- Magma Finance (MAGMA) (rank #246)
 
 ## Latest headlines
 
