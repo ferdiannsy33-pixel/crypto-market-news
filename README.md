@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **27 Dec 2026, 11:58 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **27 Dec 2026, 16:59 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,187.00 | ▼ -1.09% |
-| Ethereum (ETH) | $1,576.27 | ▼ -0.42% |
-| Solana (SOL) | $59.57 | ▼ -2.27% |
-| BNB (BNB) | $465.59 | ▲ +0.04% |
-| XRP (XRP) | $0.7991 | ▼ -1.93% |
-| Dogecoin (DOGE) | $0.0483 | ▼ -3.30% |
-| Cardano (ADA) | $0.1260 | ▼ -3.23% |
+| Bitcoin (BTC) | $49,676.00 | ▲ +1.79% |
+| Ethereum (ETH) | $1,593.83 | ▲ +2.23% |
+| Solana (SOL) | $60.33 | ▲ +0.99% |
+| BNB (BNB) | $469.37 | ▲ +1.41% |
+| XRP (XRP) | $0.8055 | ▲ +0.68% |
+| Dogecoin (DOGE) | $0.0488 | ▼ -0.37% |
+| Cardano (ADA) | $0.1273 | ▲ +0.30% |
 
-_Prices as of 27 Dec 2026, 09:49 WIB._
+_Prices as of 27 Dec 2026, 16:59 WIB._
 
 **Fear & Greed Index: 16 (Extreme Fear)**
 
-**Total market cap:** $1,826,783,550,887 · **BTC dominance:** 54.2%
+**Total market cap:** $1,841,216,417,563 · **BTC dominance:** 54.3%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pieverse (PIEVERSE) | $4.43 | ▲ +9.79% | Bitway (BTW) | $0.7150 | ▼ -20.53% |
-| Bittensor (TAO) | $182.48 | ▲ +3.44% | Monero (XMR) | $386.44 | ▼ -6.59% |
-| Midnight (NIGHT) | $0.0385 | ▲ +2.17% | Internet Computer (ICP) | $1.40 | ▼ -4.52% |
-| Sky (SKY) | $0.0439 | ▲ +1.31% | Pepe (PEPE) | $0.0000 | ▼ -4.48% |
-| Figure Heloc (FIGR_HELOC) | $1.08 | ▲ +1.22% | Arbitrum (ARB) | $0.1039 | ▼ -4.20% |
+| Pieverse (PIEVERSE) | $4.63 | ▲ +11.65% | Bitway (BTW) | $0.7092 | ▼ -17.89% |
+| Uniswap (UNI) | $4.69 | ▲ +6.89% | Monero (XMR) | $389.46 | ▼ -3.12% |
+| Bittensor (TAO) | $184.94 | ▲ +6.44% | Pepe (PEPE) | $0.0000 | ▼ -2.20% |
+| Midnight (NIGHT) | $0.0392 | ▲ +6.30% | Pearl (PEARL) | $1.43 | ▼ -1.77% |
+| Starknet (STRK) | $0.0639 | ▲ +5.28% | Worldcoin (WLD) | $0.2553 | ▼ -1.54% |
 
 ## Trending now
 
+- Magma Finance (MAGMA) (rank #263)
 - Bittensor (TAO) (rank #37)
-- Bitcoin (BTC) (rank #1)
-- Ethereum (ETH) (rank #2)
 - Venice Token (VVV) (rank #47)
-- Bitway (BTW) (rank #95)
-- Ondo (ONDO) (rank #73)
-- Solana (SOL) (rank #7)
+- Zcash (ZEC) (rank #11)
+- Derive (DRV) (rank #110)
+- XRP (XRP) (rank #6)
+- Big Time (BIGTIME) (rank #763)
 
 ## Latest headlines
 
