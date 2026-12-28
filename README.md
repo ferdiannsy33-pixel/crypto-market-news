@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **28 Dec 2026, 07:46 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **28 Dec 2026, 08:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,769.00 | ▲ +0.97% |
-| Ethereum (ETH) | $1,589.47 | ▲ +0.93% |
-| Solana (SOL) | $60.45 | ▲ +0.73% |
-| BNB (BNB) | $467.86 | ▲ +0.42% |
-| XRP (XRP) | $0.8003 | ▼ -0.40% |
-| Dogecoin (DOGE) | $0.0485 | ▼ -1.24% |
-| Cardano (ADA) | $0.1253 | ▼ -1.60% |
+| Bitcoin (BTC) | $49,013.00 | ▼ -0.49% |
+| Ethereum (ETH) | $1,571.19 | ▼ -0.50% |
+| Solana (SOL) | $59.66 | ▼ -0.17% |
+| BNB (BNB) | $463.65 | ▼ -0.63% |
+| XRP (XRP) | $0.7870 | ▼ -1.84% |
+| Dogecoin (DOGE) | $0.0480 | ▼ -1.26% |
+| Cardano (ADA) | $0.1239 | ▼ -2.04% |
 
-_Prices as of 28 Dec 2026, 04:20 WIB._
+_Prices as of 28 Dec 2026, 08:33 WIB._
 
-**Fear & Greed Index: 16 (Extreme Fear)**
+**Fear & Greed Index: 13 (Extreme Fear)**
 
-**Total market cap:** $1,842,510,519,498 · **BTC dominance:** 54.4%
+**Total market cap:** $1,820,141,850,840 · **BTC dominance:** 54.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pump.fun (PUMP) | $0.0034 | ▲ +9.41% | Bitway (BTW) | $0.5742 | ▼ -27.01% |
-| Pieverse (PIEVERSE) | $4.60 | ▲ +4.50% | Pearl (PEARL) | $1.37 | ▼ -4.78% |
-| Midnight (NIGHT) | $0.0394 | ▲ +4.24% | Beldex (BDX) | $0.0656 | ▼ -3.05% |
-| Monero (XMR) | $403.34 | ▲ +2.61% | Algorand (ALGO) | $0.1050 | ▼ -2.48% |
-| Rain (RAIN) | $0.0016 | ▲ +2.56% | Pepe (PEPE) | $0.0000 | ▼ -2.20% |
+| Pump.fun (PUMP) | $0.0033 | ▲ +6.05% | Bitway (BTW) | $0.5747 | ▼ -20.90% |
+| Pieverse (PIEVERSE) | $4.55 | ▲ +3.65% | Starknet (STRK) | $0.0575 | ▼ -6.08% |
+| Monero (XMR) | $398.56 | ▲ +3.30% | Beldex (BDX) | $0.0632 | ▼ -6.00% |
+| Midnight (NIGHT) | $0.0393 | ▲ +2.69% | Kaspa (KAS) | $0.0230 | ▼ -5.39% |
+| 币安人生 (BinanceLife) (币安人生) | $0.5575 | ▲ +2.06% | Pearl (PEARL) | $1.36 | ▼ -5.32% |
 
 ## Trending now
 
-- Le Chonk (CHONK) (rank #698)
-- Zcash (ZEC) (rank #11)
-- Pump.fun (PUMP) (rank #58)
+- Venice Token (VVV) (rank #48)
 - Bitcoin (BTC) (rank #1)
-- Official Trump (TRUMP) (rank #123)
-- Aero (AERO) (rank #114)
-- Magma Finance (MAGMA) (rank #246)
+- Starknet (STRK) (rank #99)
+- Lighter (LIT) (rank #81)
+- NEAR Protocol (NEAR) (rank #27)
+- Hyperliquid (HYPE) (rank #10)
+- Pump.fun (PUMP) (rank #59)
 
 ## Latest headlines
 
