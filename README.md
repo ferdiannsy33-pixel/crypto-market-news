@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **28 Dec 2026, 08:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **28 Dec 2026, 16:37 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,013.00 | ▼ -0.49% |
-| Ethereum (ETH) | $1,571.19 | ▼ -0.50% |
-| Solana (SOL) | $59.66 | ▼ -0.17% |
-| BNB (BNB) | $463.65 | ▼ -0.63% |
-| XRP (XRP) | $0.7870 | ▼ -1.84% |
-| Dogecoin (DOGE) | $0.0480 | ▼ -1.26% |
-| Cardano (ADA) | $0.1239 | ▼ -2.04% |
+| Bitcoin (BTC) | $48,305.00 | ▼ -2.79% |
+| Ethereum (ETH) | $1,535.44 | ▼ -3.63% |
+| Solana (SOL) | $58.79 | ▼ -2.58% |
+| BNB (BNB) | $455.79 | ▼ -2.91% |
+| XRP (XRP) | $0.7685 | ▼ -4.63% |
+| Dogecoin (DOGE) | $0.0470 | ▼ -3.68% |
+| Cardano (ADA) | $0.1230 | ▼ -3.45% |
 
-_Prices as of 28 Dec 2026, 08:33 WIB._
+_Prices as of 28 Dec 2026, 16:37 WIB._
 
 **Fear & Greed Index: 13 (Extreme Fear)**
 
-**Total market cap:** $1,820,141,850,840 · **BTC dominance:** 54.2%
+**Total market cap:** $1,796,147,456,151 · **BTC dominance:** 54.1%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pump.fun (PUMP) | $0.0033 | ▲ +6.05% | Bitway (BTW) | $0.5747 | ▼ -20.90% |
-| Pieverse (PIEVERSE) | $4.55 | ▲ +3.65% | Starknet (STRK) | $0.0575 | ▼ -6.08% |
-| Monero (XMR) | $398.56 | ▲ +3.30% | Beldex (BDX) | $0.0632 | ▼ -6.00% |
-| Midnight (NIGHT) | $0.0393 | ▲ +2.69% | Kaspa (KAS) | $0.0230 | ▼ -5.39% |
-| 币安人生 (BinanceLife) (币安人生) | $0.5575 | ▲ +2.06% | Pearl (PEARL) | $1.36 | ▼ -5.32% |
+| LEO Token (LEO) | $8.99 | ▲ +0.97% | Starknet (STRK) | $0.0560 | ▼ -12.31% |
+| Sky (SKY) | $0.0447 | ▲ +0.78% | Arbitrum (ARB) | $0.0963 | ▼ -8.35% |
+| OKB (OKB) | $84.38 | ▲ +0.40% | Kaspa (KAS) | $0.0227 | ▼ -7.12% |
+| Usual USD (USD0) | $0.9986 | ▲ +0.06% | Pearl (PEARL) | $1.33 | ▼ -6.98% |
+| USDD (USDD) | $0.9969 | ▲ +0.04% | Ethena (ENA) | $0.1211 | ▼ -6.87% |
 
 ## Trending now
 
-- Venice Token (VVV) (rank #48)
 - Bitcoin (BTC) (rank #1)
-- Starknet (STRK) (rank #99)
-- Lighter (LIT) (rank #81)
-- NEAR Protocol (NEAR) (rank #27)
+- Solana (SOL) (rank #7)
+- Venice Token (VVV) (rank #48)
+- Magma Finance (MAGMA) (rank #184)
 - Hyperliquid (HYPE) (rank #10)
-- Pump.fun (PUMP) (rank #59)
+- Bittensor (TAO) (rank #38)
+- Pi Network (PI) (rank #83)
 
 ## Latest headlines
 
