@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **29 Dec 2026, 03:42 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **29 Dec 2026, 05:10 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,8 +46,10 @@ _Prices as of 29 Dec 2026, 03:42 WIB._
 
 ## Latest headlines
 
-_Headlines as of 28 Dec 2026, 17:59 WIB._
+_Headlines as of 29 Dec 2026, 05:10 WIB._
 
+- [Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal](https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal) — _CoinDesk_
+  > The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry ex
 - [Lido moves $400 million in ether after contractor breach cuts staking returns](https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns) — _CoinDesk_
   > Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards.
 - [Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity](https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity) — _CoinDesk_
@@ -56,48 +58,46 @@ _Headlines as of 28 Dec 2026, 17:59 WIB._
   > Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba.
 - [Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought](https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought) — _CoinDesk_
   > Trump called the U.S. central bank "most dangerous enemy," and that's the same institution early bitcoiners set out to fight.
-- [It's almost 2027, and XRP bulls still haven't solved the 2017 problem](https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem) — _CoinDesk_
-  > Years of big XRP rallies have all run into the same old wall on the annual price chart.
-- [Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week](https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.
-- [GOPAX partially resumes crypto deposits and withdrawals after 52-day halt](https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.
-- [China warns of crypto mining malware targeting AI developers](https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [No ‘Merry Christmas’ for crypto as holiday hacks hit record high](https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.
-- [The Year in Gaming 2026: AI Changes the Game](https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game) — _Decrypt_
-  > From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't.
-- [The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers](https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers) — _Decrypt_
-  > Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.
-- [The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1](https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below) — _Decrypt_
-  > Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.
-- [Every AI Tool You Need in 2027](https://decrypt.co/385526/every-ai-tool-you-need-2027) — _Decrypt_
-  > From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.
-- [The 10 Most-Hyped Crypto Projects of 2026](https://decrypt.co/385405/10-most-hyped-crypto-projects-2026) — _Decrypt_
-  > Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coi
+- [Bitget Wallet denies breach after discovery of fake AI agent tools](https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.
+- [Aave approves up to $63M to settle Kelp exploit debt on Ethereum](https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.
+- [Ethereum L2 HPP to shut down mainnet, migrate to Base](https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.
+- [Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses](https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.
+- [China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules](https://decrypt.co/385708/china-ai-law-safety-liability-rules) — _Decrypt_
+  > China’s 81-article bill would set safety rules from development through deployment, leaving open how far developers’ responsibilities extend once someone overseas downloads and mod
+- [Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test](https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic) — _Decrypt_
+  > Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered t
+- [Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000](https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below) — _Decrypt_
+  > Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-en
+- [Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash](https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash) — _Decrypt_
+  > Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left it
+- [Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin](https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin) — _Decrypt_
+  > The world's largest corporate Bitcoin holder raised $300 million selling common shares last week, spending most of the proceeds on preferred stock buybacks and keeping the rest in 
+- [Vietnam grants SCEX its first crypto exchange license as regulated market takes shape](https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936) — _The Block_
+  > Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday.
+- [Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC](https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923) — _The Block_
+  > Strategy and Strive take different approaches to deploying capital as both sell more common stock.
 - [South Korea unveils post-quantum cryptography plans for financial and crypto sectors](https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910) — _The Block_
   > The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.
 - [Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability](https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905) — _The Block_
   > Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.
 - [Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause](https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896) — _The Block_
   > The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history.
-- [Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning](https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888) — _The Block_
-  > The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.
-- [Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever](https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880) — _The Block_
-  > Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.
-- [Mark Valek: The Sovereign Debt Crisis Is Just Beginning](https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Mark Valek: The Sovereign Debt Crisis Is Just Beginning Mark Valek, partner at Incrementum and co-author of the In Gold We Trust report, explains why the so
-- [Bitcoin: The Fed Stole Christmas](https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bit
-- [How to Talk Bitcoin to Your Relatives Over the Holidays](https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christm
-- [Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027](https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin inve
-- [Allen Helm: Bitcoin Treasury Company 2027 Outlook / MSTR, ASST, MTPLF](https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook / MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 o
+- [Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record](https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to) — _Bitcoin Magazine_
+  > Bitcoin Magazine Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record Bitcoin’s mining difficulty fell 5.94% to 126.67 trillion o
+- [Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin](https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin Hyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to di
+- [The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders](https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders) — _Bitcoin Magazine_
+  > Bitcoin Magazine The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders From The Global Issue: Inside Soweto West, Kibera, whe
+- [Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals](https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit) — _Bitcoin Magazine_
+  > Bitcoin Magazine Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals Coinbase said a deposit pr
+- [Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC](https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344) — _Bitcoin Magazine_
+  > Bitcoin Magazine Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC Strive bought 94 bitcoin at an average of $48,344 between Dec. 19 and Dec. 24, lifting its
 
 ## Archive
 
