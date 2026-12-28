@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **28 Dec 2026, 04:20 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **28 Dec 2026, 07:46 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,8 +46,10 @@ _Prices as of 28 Dec 2026, 04:20 WIB._
 
 ## Latest headlines
 
-_Headlines as of 28 Dec 2026, 02:29 WIB._
+_Headlines as of 28 Dec 2026, 07:46 WIB._
 
+- [How to talk to journalists: State of Crypto](https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto) — _CoinDesk_
+  > Happy holidays! Let's do some media training.
 - [Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds](https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds) — _CoinDesk_
   > Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders nea
 - [AI models built to catch bitcoin criminals look far better on paper than they are](https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are) — _CoinDesk_
@@ -56,8 +58,6 @@ _Headlines as of 28 Dec 2026, 02:29 WIB._
   > Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyo
 - [Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company](https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company) — _CoinDesk_
   > Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choos
-- [It’s time to update the store-of-value definition in the age of AI and hacking](https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking) — _CoinDesk_
-  > Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.
 - [The $10B question: Where is crypto safe after 2026?](https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.
 - [The West is building walls. Build your plan B first](https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
@@ -78,6 +78,8 @@ _Headlines as of 28 Dec 2026, 02:29 WIB._
   > From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.
 - [The 10 Most-Hyped Crypto Projects of 2026](https://decrypt.co/385405/10-most-hyped-crypto-projects-2026) — _Decrypt_
   > Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coi
+- [Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever](https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880) — _The Block_
+  > Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.
 - [Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown](https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874) — _The Block_
   > Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.
 - [UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports](https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863) — _The Block_
@@ -86,8 +88,6 @@ _Headlines as of 28 Dec 2026, 02:29 WIB._
   > The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.
 - [Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data](https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852) — _The Block_
   > The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.
-- [Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack](https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061) — _The Block_
-  > This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.
 - [Bitcoin: The Fed Stole Christmas](https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bit
 - [How to Talk Bitcoin to Your Relatives Over the Holidays](https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays) — _Bitcoin Magazine_

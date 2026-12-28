@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-27T21:20:21Z",
-  "updated_at_wib": "2026-12-28 04:20 WIB",
+  "updated_at_utc": "2026-12-28T00:46:45Z",
+  "updated_at_wib": "2026-12-28 07:46 WIB",
   "prices_updated_at_wib": "28 Dec 2026, 04:20 WIB",
-  "news_updated_at_wib": "28 Dec 2026, 02:29 WIB",
+  "news_updated_at_wib": "28 Dec 2026, 07:46 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,13 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "How to talk to journalists: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "desc": "Happy holidays! Let's do some media training.",
+      "published": "Sun, 27 Dec 2026 19:30:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
       "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
       "desc": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders nea",
@@ -184,13 +191,6 @@
       "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
       "desc": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choos",
       "published": "Fri, 25 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
-      "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
-      "desc": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.",
-      "published": "Fri, 25 Dec 2026 15:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -264,6 +264,13 @@
     },
     {
       "source": "The Block",
+      "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+      "desc": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
+      "published": "Sun, 27 Dec 2026 21:20:35 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
       "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
       "desc": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
@@ -289,13 +296,6 @@
       "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
       "desc": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
       "published": "Sat, 26 Dec 2026 18:12:39 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-      "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
-      "desc": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
-      "published": "Fri, 25 Dec 2026 19:01:02 +0000"
     },
     {
       "source": "Bitcoin Magazine",
