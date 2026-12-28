@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **28 Dec 2026, 17:59 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **29 Dec 2026, 03:42 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $48,305.00 | ▼ -2.79% |
-| Ethereum (ETH) | $1,535.44 | ▼ -3.63% |
-| Solana (SOL) | $58.79 | ▼ -2.58% |
-| BNB (BNB) | $455.79 | ▼ -2.91% |
-| XRP (XRP) | $0.7685 | ▼ -4.63% |
-| Dogecoin (DOGE) | $0.0470 | ▼ -3.68% |
-| Cardano (ADA) | $0.1230 | ▼ -3.45% |
+| Bitcoin (BTC) | $48,580.00 | ▼ -3.07% |
+| Ethereum (ETH) | $1,551.53 | ▼ -3.32% |
+| Solana (SOL) | $59.28 | ▼ -2.56% |
+| BNB (BNB) | $459.36 | ▼ -2.37% |
+| XRP (XRP) | $0.7637 | ▼ -5.11% |
+| Dogecoin (DOGE) | $0.0470 | ▼ -3.84% |
+| Cardano (ADA) | $0.1226 | ▼ -2.63% |
 
-_Prices as of 28 Dec 2026, 16:37 WIB._
+_Prices as of 29 Dec 2026, 03:42 WIB._
 
 **Fear & Greed Index: 13 (Extreme Fear)**
 
-**Total market cap:** $1,796,147,456,151 · **BTC dominance:** 54.1%
+**Total market cap:** $1,803,187,775,170 · **BTC dominance:** 54.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| LEO Token (LEO) | $8.99 | ▲ +0.97% | Starknet (STRK) | $0.0560 | ▼ -12.31% |
-| Sky (SKY) | $0.0447 | ▲ +0.78% | Arbitrum (ARB) | $0.0963 | ▼ -8.35% |
-| OKB (OKB) | $84.38 | ▲ +0.40% | Kaspa (KAS) | $0.0227 | ▼ -7.12% |
-| Usual USD (USD0) | $0.9986 | ▲ +0.06% | Pearl (PEARL) | $1.33 | ▼ -6.98% |
-| USDD (USDD) | $0.9969 | ▲ +0.04% | Ethena (ENA) | $0.1211 | ▼ -6.87% |
+| Venice Token (VVV) | $36.12 | ▲ +10.06% | Starknet (STRK) | $0.0532 | ▼ -12.11% |
+| Provenance Blockchain (HASH) | $0.0062 | ▲ +5.54% | Canton (CC) | $0.0844 | ▼ -7.30% |
+| OKB (OKB) | $86.57 | ▲ +2.63% | MemeCore (M) | $0.4548 | ▼ -7.06% |
+| Pieverse (PIEVERSE) | $4.66 | ▲ +1.54% | Litecoin (LTC) | $39.49 | ▼ -6.81% |
+| LEO Token (LEO) | $8.99 | ▲ +1.02% | Ondo (ONDO) | $0.1445 | ▼ -6.66% |
 
 ## Trending now
 
+- Magma Finance (MAGMA) (rank #132)
+- Venice Token (VVV) (rank #42)
 - Bitcoin (BTC) (rank #1)
-- Solana (SOL) (rank #7)
-- Venice Token (VVV) (rank #48)
-- Magma Finance (MAGMA) (rank #184)
-- Hyperliquid (HYPE) (rank #10)
 - Bittensor (TAO) (rank #38)
-- Pi Network (PI) (rank #83)
+- Starknet (STRK) (rank #99)
+- Ondo (ONDO) (rank #76)
+- Pump.fun (PUMP) (rank #60)
 
 ## Latest headlines
 
@@ -101,7 +101,7 @@ _Headlines as of 28 Dec 2026, 17:59 WIB._
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-28.md)
+- [Today's full digest](digests/2026-12-29.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
