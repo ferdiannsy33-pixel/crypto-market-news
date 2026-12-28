@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-28T09:37:14Z",
-  "updated_at_wib": "2026-12-28 16:37 WIB",
+  "updated_at_utc": "2026-12-28T10:59:49Z",
+  "updated_at_wib": "2026-12-28 17:59 WIB",
   "prices_updated_at_wib": "28 Dec 2026, 16:37 WIB",
-  "news_updated_at_wib": "28 Dec 2026, 07:46 WIB",
+  "news_updated_at_wib": "28 Dec 2026, 17:59 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,73 +159,73 @@
   "headlines": [
     {
       "source": "CoinDesk",
-      "title": "How to talk to journalists: State of Crypto",
-      "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
-      "desc": "Happy holidays! Let's do some media training.",
-      "published": "Sun, 27 Dec 2026 19:30:00 +0000"
+      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+      "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+      "desc": "Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards.",
+      "published": "Mon, 28 Dec 2026 10:20:49 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-      "desc": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders nea",
-      "published": "Sat, 26 Dec 2026 17:30:00 +0000"
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "desc": "Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack.",
+      "published": "Mon, 28 Dec 2026 08:35:30 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
-      "desc": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, l",
-      "published": "Sat, 26 Dec 2026 12:30:00 +0000"
+      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+      "link": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+      "desc": "Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba.",
+      "published": "Mon, 28 Dec 2026 07:54:30 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
-      "desc": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyo",
-      "published": "Sat, 26 Dec 2026 02:00:00 +0000"
+      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+      "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+      "desc": "Trump called the U.S. central bank \"most dangerous enemy,\" and that's the same institution early bitcoiners set out to fight.",
+      "published": "Mon, 28 Dec 2026 07:07:51 +0000"
     },
     {
       "source": "CoinDesk",
-      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-      "desc": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choos",
-      "published": "Fri, 25 Dec 2026 17:00:00 +0000"
+      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+      "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+      "desc": "Years of big XRP rallies have all run into the same old wall on the annual price chart.",
+      "published": "Mon, 28 Dec 2026 05:31:28 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "The $10B question: Where is crypto safe after 2026?",
-      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
-      "published": "Sun, 27 Dec 2026 18:00:00 +0000"
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
+      "published": "Mon, 28 Dec 2026 10:36:35 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "The West is building walls. Build your plan B first",
-      "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
-      "published": "Sun, 27 Dec 2026 14:00:00 +0000"
+      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
+      "published": "Mon, 28 Dec 2026 10:02:14 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
-      "published": "Sun, 27 Dec 2026 12:00:00 +0000"
+      "title": "China warns of crypto mining malware targeting AI developers",
+      "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
+      "published": "Mon, 28 Dec 2026 08:33:45 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
-      "published": "Sat, 26 Dec 2026 18:00:00 +0000"
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published": "Mon, 28 Dec 2026 06:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
-      "published": "Sat, 26 Dec 2026 12:00:00 +0000"
+      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
+      "published": "Mon, 28 Dec 2026 04:50:19 +0000"
     },
     {
       "source": "Decrypt",
@@ -264,38 +264,45 @@
     },
     {
       "source": "The Block",
+      "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+      "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+      "desc": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
+      "published": "Mon, 28 Dec 2026 09:51:23 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+      "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+      "desc": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
+      "published": "Mon, 28 Dec 2026 09:45:58 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+      "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+      "desc": "The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history.",
+      "published": "Mon, 28 Dec 2026 07:01:42 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+      "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+      "desc": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
+      "published": "Mon, 28 Dec 2026 02:09:09 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
       "desc": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
       "published": "Sun, 27 Dec 2026 21:20:35 +0000"
     },
     {
-      "source": "The Block",
-      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-      "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-      "desc": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
-      "published": "Sun, 27 Dec 2026 18:59:19 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
-      "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
-      "desc": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
-      "published": "Sat, 26 Dec 2026 21:23:08 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-      "desc": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-      "published": "Sat, 26 Dec 2026 19:09:56 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
-      "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-      "desc": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
-      "published": "Sat, 26 Dec 2026 18:12:39 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "Mark Valek: The Sovereign Debt Crisis Is Just Beginning",
+      "link": "https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning",
+      "desc": "&#9654;Bitcoin Magazine Mark Valek: The Sovereign Debt Crisis Is Just Beginning Mark Valek, partner at Incrementum and co-author of the In Gold We Trust report, explains why the so",
+      "published": "Sun, 27 Dec 2026 15:00:07 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -324,13 +331,6 @@
       "link": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
       "desc": "&#9654;Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 o",
       "published": "Wed, 23 Dec 2026 23:15:20 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
-      "link": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
-      "desc": "&#9654;Bitcoin Magazine Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance ",
-      "published": "Wed, 23 Dec 2026 22:15:30 +0000"
     }
   ]
 }

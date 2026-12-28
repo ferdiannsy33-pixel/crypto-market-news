@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **28 Dec 2026, 16:37 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **28 Dec 2026, 17:59 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,28 +46,28 @@ _Prices as of 28 Dec 2026, 16:37 WIB._
 
 ## Latest headlines
 
-_Headlines as of 28 Dec 2026, 07:46 WIB._
+_Headlines as of 28 Dec 2026, 17:59 WIB._
 
-- [How to talk to journalists: State of Crypto](https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto) — _CoinDesk_
-  > Happy holidays! Let's do some media training.
-- [Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds](https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds) — _CoinDesk_
-  > Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders nea
-- [AI models built to catch bitcoin criminals look far better on paper than they are](https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are) — _CoinDesk_
-  > A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, l
-- [Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.](https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life) — _CoinDesk_
-  > Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyo
-- [Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company](https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company) — _CoinDesk_
-  > Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choos
-- [The $10B question: Where is crypto safe after 2026?](https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.
-- [The West is building walls. Build your plan B first](https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.
-- [Bitcoin’s government adoption came with a hefty price tag in 2026](https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.
-- [US crypto regulation: The year in review and what’s at stake in 2027](https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.
-- [EU’s MiCA crypto register shows cracks 2 years after rollout](https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.
+- [Lido moves $400 million in ether after contractor breach cuts staking returns](https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns) — _CoinDesk_
+  > Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards.
+- [Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity](https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity) — _CoinDesk_
+  > Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack.
+- [U.S. launches military strike on Cuba. Bitcoin and gold drop](https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop) — _CoinDesk_
+  > Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba.
+- [Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought](https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought) — _CoinDesk_
+  > Trump called the U.S. central bank "most dangerous enemy," and that's the same institution early bitcoiners set out to fight.
+- [It's almost 2027, and XRP bulls still haven't solved the 2017 problem](https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem) — _CoinDesk_
+  > Years of big XRP rallies have all run into the same old wall on the annual price chart.
+- [Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week](https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.
+- [GOPAX partially resumes crypto deposits and withdrawals after 52-day halt](https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.
+- [China warns of crypto mining malware targeting AI developers](https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.
+- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+- [No ‘Merry Christmas’ for crypto as holiday hacks hit record high](https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.
 - [The Year in Gaming 2026: AI Changes the Game](https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game) — _Decrypt_
   > From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't.
 - [The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers](https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers) — _Decrypt_
@@ -78,16 +78,18 @@ _Headlines as of 28 Dec 2026, 07:46 WIB._
   > From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.
 - [The 10 Most-Hyped Crypto Projects of 2026](https://decrypt.co/385405/10-most-hyped-crypto-projects-2026) — _Decrypt_
   > Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coi
+- [South Korea unveils post-quantum cryptography plans for financial and crypto sectors](https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910) — _The Block_
+  > The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.
+- [Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability](https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905) — _The Block_
+  > Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.
+- [Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause](https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896) — _The Block_
+  > The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history.
+- [Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning](https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888) — _The Block_
+  > The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.
 - [Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever](https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880) — _The Block_
   > Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.
-- [Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown](https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874) — _The Block_
-  > Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.
-- [UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports](https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863) — _The Block_
-  > Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a "PR stunt" on X.
-- [North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ](https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856) — _The Block_
-  > The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.
-- [Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data](https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852) — _The Block_
-  > The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.
+- [Mark Valek: The Sovereign Debt Crisis Is Just Beginning](https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning) — _Bitcoin Magazine_
+  > &#9654;Bitcoin Magazine Mark Valek: The Sovereign Debt Crisis Is Just Beginning Mark Valek, partner at Incrementum and co-author of the In Gold We Trust report, explains why the so
 - [Bitcoin: The Fed Stole Christmas](https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bit
 - [How to Talk Bitcoin to Your Relatives Over the Holidays](https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays) — _Bitcoin Magazine_
@@ -96,8 +98,6 @@ _Headlines as of 28 Dec 2026, 07:46 WIB._
   > &#9654;Bitcoin Magazine Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin inve
 - [Allen Helm: Bitcoin Treasury Company 2027 Outlook / MSTR, ASST, MTPLF](https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf) — _Bitcoin Magazine_
   > &#9654;Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook / MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 o
-- [Tether’s USDT Launches on the Bitcoin Network / Viktor Ihnatiuk, UTEXO](https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Tether’s USDT Launches on the Bitcoin Network / Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance 
 
 ## Archive
 
