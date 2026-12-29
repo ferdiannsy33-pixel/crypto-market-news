@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **29 Dec 2026, 05:10 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **29 Dec 2026, 10:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $48,580.00 | ▼ -3.07% |
-| Ethereum (ETH) | $1,551.53 | ▼ -3.32% |
-| Solana (SOL) | $59.28 | ▼ -2.56% |
-| BNB (BNB) | $459.36 | ▼ -2.37% |
-| XRP (XRP) | $0.7637 | ▼ -5.11% |
-| Dogecoin (DOGE) | $0.0470 | ▼ -3.84% |
-| Cardano (ADA) | $0.1226 | ▼ -2.63% |
+| Bitcoin (BTC) | $48,991.00 | ▲ +1.05% |
+| Ethereum (ETH) | $1,580.11 | ▲ +1.35% |
+| Solana (SOL) | $60.11 | ▲ +1.61% |
+| BNB (BNB) | $463.25 | ▲ +0.66% |
+| XRP (XRP) | $0.7708 | ▼ -1.17% |
+| Dogecoin (DOGE) | $0.0476 | ▲ +0.14% |
+| Cardano (ADA) | $0.1249 | ▲ +1.41% |
 
-_Prices as of 29 Dec 2026, 03:42 WIB._
+_Prices as of 29 Dec 2026, 10:33 WIB._
 
-**Fear & Greed Index: 13 (Extreme Fear)**
+**Fear & Greed Index: 12 (Extreme Fear)**
 
-**Total market cap:** $1,803,187,775,170 · **BTC dominance:** 54.2%
+**Total market cap:** $1,817,612,206,371 · **BTC dominance:** 54.2%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Venice Token (VVV) | $36.12 | ▲ +10.06% | Starknet (STRK) | $0.0532 | ▼ -12.11% |
-| Provenance Blockchain (HASH) | $0.0062 | ▲ +5.54% | Canton (CC) | $0.0844 | ▼ -7.30% |
-| OKB (OKB) | $86.57 | ▲ +2.63% | MemeCore (M) | $0.4548 | ▼ -7.06% |
-| Pieverse (PIEVERSE) | $4.66 | ▲ +1.54% | Litecoin (LTC) | $39.49 | ▼ -6.81% |
-| LEO Token (LEO) | $8.99 | ▲ +1.02% | Ondo (ONDO) | $0.1445 | ▼ -6.66% |
+| Venice Token (VVV) | $36.88 | ▲ +13.45% | 币安人生 (BinanceLife) (币安人生) | $0.5255 | ▼ -5.67% |
+| Algorand (ALGO) | $0.1116 | ▲ +9.04% | Litecoin (LTC) | $39.85 | ▼ -4.57% |
+| Pump.fun (PUMP) | $0.0035 | ▲ +8.18% | MemeCore (M) | $0.4576 | ▼ -3.13% |
+| Midnight (NIGHT) | $0.0417 | ▲ +6.44% | Starknet (STRK) | $0.0554 | ▼ -2.91% |
+| Uniswap (UNI) | $4.76 | ▲ +5.62% | Kaspa (KAS) | $0.0225 | ▼ -1.86% |
 
 ## Trending now
 
-- Magma Finance (MAGMA) (rank #132)
-- Venice Token (VVV) (rank #42)
-- Bitcoin (BTC) (rank #1)
-- Bittensor (TAO) (rank #38)
-- Starknet (STRK) (rank #99)
-- Ondo (ONDO) (rank #76)
-- Pump.fun (PUMP) (rank #60)
+- Venice Token (VVV) (rank #41)
+- Magma Finance (MAGMA) (rank #148)
+- Pump.fun (PUMP) (rank #58)
+- Zcash (ZEC) (rank #11)
+- Lighter (LIT) (rank #81)
+- Ondo (ONDO) (rank #73)
+- Hyperliquid (HYPE) (rank #10)
 
 ## Latest headlines
 
