@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **30 Dec 2026, 00:00 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **30 Dec 2026, 03:22 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $48,273.00 | ▲ +0.23% |
-| Ethereum (ETH) | $1,547.21 | ▲ +1.01% |
-| Solana (SOL) | $59.45 | ▲ +1.57% |
-| BNB (BNB) | $458.96 | ▲ +0.97% |
-| XRP (XRP) | $0.7530 | ▼ -1.58% |
-| Dogecoin (DOGE) | $0.0462 | ▼ -1.55% |
-| Cardano (ADA) | $0.1230 | ▲ +0.10% |
+| Bitcoin (BTC) | $47,915.00 | ▼ -1.57% |
+| Ethereum (ETH) | $1,532.19 | ▼ -1.38% |
+| Solana (SOL) | $58.95 | ▼ -0.85% |
+| BNB (BNB) | $457.17 | ▼ -0.60% |
+| XRP (XRP) | $0.7484 | ▼ -2.19% |
+| Dogecoin (DOGE) | $0.0461 | ▼ -2.19% |
+| Cardano (ADA) | $0.1224 | ▼ -0.35% |
 
-_Prices as of 29 Dec 2026, 19:14 WIB._
+_Prices as of 30 Dec 2026, 03:22 WIB._
 
 **Fear & Greed Index: 12 (Extreme Fear)**
 
-**Total market cap:** $1,796,658,808,410 · **BTC dominance:** 54.1%
+**Total market cap:** $1,784,493,895,555 · **BTC dominance:** 54.1%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Venice Token (VVV) | $38.07 | ▲ +17.52% | Sky (SKY) | $0.0436 | ▼ -3.54% |
-| Pump.fun (PUMP) | $0.0035 | ▲ +11.71% | Lighter (LIT) | $2.47 | ▼ -3.00% |
-| Canton (CC) | $0.0960 | ▲ +11.65% | Starknet (STRK) | $0.0539 | ▼ -2.69% |
-| JUST (JST) | $0.1784 | ▲ +5.81% | Rain (RAIN) | $0.0016 | ▼ -1.97% |
-| Uniswap (UNI) | $4.65 | ▲ +5.50% | XRP (XRP) | $0.7530 | ▼ -1.58% |
+| Magma Finance (MAGMA) | $3.35 | ▲ +190.31% | Lighter (LIT) | $2.24 | ▼ -11.56% |
+| Starknet (STRK) | $0.0592 | ▲ +10.60% | Rain (RAIN) | $0.0015 | ▼ -6.22% |
+| 币安人生 (BinanceLife) (币安人生) | $0.5824 | ▲ +7.94% | Hyperliquid (HYPE) | $64.53 | ▼ -5.25% |
+| Algorand (ALGO) | $0.1134 | ▲ +7.89% | Kaspa (KAS) | $0.0219 | ▼ -3.98% |
+| Pieverse (PIEVERSE) | $4.98 | ▲ +7.70% | Ethena (ENA) | $0.1175 | ▼ -3.65% |
 
 ## Trending now
 
-- Magma Finance (MAGMA) (rank #117)
-- Venice Token (VVV) (rank #41)
-- Bitcoin (BTC) (rank #1)
-- Impossible Cloud Network Token (ICNT) (rank #225)
-- Pump.fun (PUMP) (rank #58)
-- SkyAI (SKYAI) (rank #483)
-- Aero (AERO) (rank #115)
+- Magma Finance (MAGMA) (rank #82)
+- Tezos (XTZ) (rank #144)
+- Hyperliquid (HYPE) (rank #10)
+- Starknet (STRK) (rank #98)
+- Ethereum (ETH) (rank #2)
+- Venice Token (VVV) (rank #42)
+- Zcash (ZEC) (rank #11)
 
 ## Latest headlines
 
