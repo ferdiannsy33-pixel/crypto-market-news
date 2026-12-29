@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **29 Dec 2026, 13:32 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **29 Dec 2026, 19:14 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $48,991.00 | ▲ +1.05% |
-| Ethereum (ETH) | $1,580.11 | ▲ +1.35% |
-| Solana (SOL) | $60.11 | ▲ +1.61% |
-| BNB (BNB) | $463.25 | ▲ +0.66% |
-| XRP (XRP) | $0.7708 | ▼ -1.17% |
-| Dogecoin (DOGE) | $0.0476 | ▲ +0.14% |
-| Cardano (ADA) | $0.1249 | ▲ +1.41% |
+| Bitcoin (BTC) | $48,273.00 | ▲ +0.23% |
+| Ethereum (ETH) | $1,547.21 | ▲ +1.01% |
+| Solana (SOL) | $59.45 | ▲ +1.57% |
+| BNB (BNB) | $458.96 | ▲ +0.97% |
+| XRP (XRP) | $0.7530 | ▼ -1.58% |
+| Dogecoin (DOGE) | $0.0462 | ▼ -1.55% |
+| Cardano (ADA) | $0.1230 | ▲ +0.10% |
 
-_Prices as of 29 Dec 2026, 10:33 WIB._
+_Prices as of 29 Dec 2026, 19:14 WIB._
 
 **Fear & Greed Index: 12 (Extreme Fear)**
 
-**Total market cap:** $1,817,612,206,371 · **BTC dominance:** 54.2%
+**Total market cap:** $1,796,658,808,410 · **BTC dominance:** 54.1%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Venice Token (VVV) | $36.88 | ▲ +13.45% | 币安人生 (BinanceLife) (币安人生) | $0.5255 | ▼ -5.67% |
-| Algorand (ALGO) | $0.1116 | ▲ +9.04% | Litecoin (LTC) | $39.85 | ▼ -4.57% |
-| Pump.fun (PUMP) | $0.0035 | ▲ +8.18% | MemeCore (M) | $0.4576 | ▼ -3.13% |
-| Midnight (NIGHT) | $0.0417 | ▲ +6.44% | Starknet (STRK) | $0.0554 | ▼ -2.91% |
-| Uniswap (UNI) | $4.76 | ▲ +5.62% | Kaspa (KAS) | $0.0225 | ▼ -1.86% |
+| Venice Token (VVV) | $38.07 | ▲ +17.52% | Sky (SKY) | $0.0436 | ▼ -3.54% |
+| Pump.fun (PUMP) | $0.0035 | ▲ +11.71% | Lighter (LIT) | $2.47 | ▼ -3.00% |
+| Canton (CC) | $0.0960 | ▲ +11.65% | Starknet (STRK) | $0.0539 | ▼ -2.69% |
+| JUST (JST) | $0.1784 | ▲ +5.81% | Rain (RAIN) | $0.0016 | ▼ -1.97% |
+| Uniswap (UNI) | $4.65 | ▲ +5.50% | XRP (XRP) | $0.7530 | ▼ -1.58% |
 
 ## Trending now
 
+- Magma Finance (MAGMA) (rank #117)
 - Venice Token (VVV) (rank #41)
-- Magma Finance (MAGMA) (rank #148)
+- Bitcoin (BTC) (rank #1)
+- Impossible Cloud Network Token (ICNT) (rank #225)
 - Pump.fun (PUMP) (rank #58)
-- Zcash (ZEC) (rank #11)
-- Lighter (LIT) (rank #81)
-- Ondo (ONDO) (rank #73)
-- Hyperliquid (HYPE) (rank #10)
+- SkyAI (SKYAI) (rank #483)
+- Aero (AERO) (rank #115)
 
 ## Latest headlines
 
