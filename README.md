@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **29 Dec 2026, 19:14 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **30 Dec 2026, 00:00 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,62 +46,62 @@ _Prices as of 29 Dec 2026, 19:14 WIB._
 
 ## Latest headlines
 
-_Headlines as of 29 Dec 2026, 13:32 WIB._
+_Headlines as of 30 Dec 2026, 00:00 WIB._
 
-- [Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks](https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks) — _CoinDesk_
-  > Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under $49,200, w
-- [Bitcoin's quantum upgrade needs wallet rules, and now it has a draft](https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft) — _CoinDesk_
-  > Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions.
-- [Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal](https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal) — _CoinDesk_
-  > The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry ex
-- [Lido moves $400 million in ether after contractor breach cuts staking returns](https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns) — _CoinDesk_
-  > Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards.
-- [Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity](https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity) — _CoinDesk_
-  > Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack.
-- [Coinbase hacker probed crypto exchanges for 19 months before attack](https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.
-- [Aave proposal seeks to accelerate $477M leveraged ETH unwind](https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.
+- [Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers](https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers) — _CoinDesk_
+  > Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC. They say it would also help wallets prepare private payments faster.
+- [Kazakhstan starts adding locally mined bitcoin to state crypto reserve](https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve) — _CoinDesk_
+  > The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs.
+- [USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin](https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin) — _CoinDesk_
+  > The largest stablecoin's share of the crypto market cap has held above its historical 9% ceiling for 27 straight days, clouding bitcoin's rebound.
+- [Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins](https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins) — _CoinDesk_
+  > What looked like an isolated mishap after a ChatGPT query in April turned out to be part of a yearlong network of fake download sites now going after login credentials for Claude C
+- [U.S. 10-year yield could log its first year-end above 5% since 2001](https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001) — _CoinDesk_
+  > The 10-year yield appears on track to end the year above 5%, the first such instance since 2001.
+- [Bitcoin faces $45K downside risk as US Treasury yields climb](https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.
+- [Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO](https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.
+- [Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card](https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [Bitget Wallet denies breach after discovery of fake AI agent tools](https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.
-- [Aave approves up to $63M to settle Kelp exploit debt on Ethereum](https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.
+- [South Korea’s FTC backs plan to let crypto exchanges hire market makers](https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.
+- [Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks](https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends) — _Decrypt_
+  > Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.
+- [The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change](https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change) — _Decrypt_
+  > Stablecoin rules took shape and regulators stepped in, but crypto's market structure bill stalled in the Senate before the midterms.
+- [Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups](https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups) — _Decrypt_
+  > Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto's biggest thefts. Here's who they are and how they work.
 - [Google Moves to Stop Gemini From Helping Users Break Encryption](https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption) — _Decrypt_
   > Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those reque
 - [China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules](https://decrypt.co/385708/china-ai-law-safety-liability-rules) — _Decrypt_
   > China’s 81-article bill would set safety rules from development through deployment, leaving open how far developers’ responsibilities extend once someone overseas downloads and mod
-- [Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test](https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic) — _Decrypt_
-  > Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered t
-- [Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000](https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below) — _Decrypt_
-  > Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-en
-- [Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash](https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash) — _Decrypt_
-  > Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left it
+- [Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum](https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994) — _The Block_
+  > Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.
+- [Artemis shuts down crypto business following acquisition by Token Terminal](https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964) — _The Block_
+  > Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.
+- [South Korea to ease restrictions to promote blockchain adoption among financial institutions](https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955) — _The Block_
+  > South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.
 - [Putin signs law imposing up to five years in prison for illegal crypto mining](https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944) — _The Block_
   > The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.
 - [Vietnam grants SCEX its first crypto exchange license as regulated market takes shape](https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936) — _The Block_
   > Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday.
-- [Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC](https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923) — _The Block_
-  > Strategy and Strive take different approaches to deploying capital as both sell more common stock.
-- [South Korea unveils post-quantum cryptography plans for financial and crypto sectors](https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910) — _The Block_
-  > The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.
-- [Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability](https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905) — _The Block_
-  > Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.
-- [Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record](https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to) — _Bitcoin Magazine_
-  > Bitcoin Magazine Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record Bitcoin’s mining difficulty fell 5.94% to 126.67 trillion o
-- [Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin](https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin) — _Bitcoin Magazine_
-  > &#9654;Bitcoin Magazine Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin Hyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to di
-- [The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders](https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders) — _Bitcoin Magazine_
-  > Bitcoin Magazine The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders From The Global Issue: Inside Soweto West, Kibera, whe
-- [Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals](https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit) — _Bitcoin Magazine_
-  > Bitcoin Magazine Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals Coinbase said a deposit pr
-- [Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC](https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344) — _Bitcoin Magazine_
-  > Bitcoin Magazine Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC Strive bought 94 bitcoin at an average of $48,344 between Dec. 19 and Dec. 24, lifting its
+- [How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk](https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans) — _Bitcoin Magazine_
+  > Bitcoin Magazine How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk SALT Lending compares bitcoin-backed loans with SBA loa
+- [Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline](https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline) — _Bitcoin Magazine_
+  > Bitcoin Magazine Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline Vietnam licensed SCEX, which holds $384.8 million in charter ca
+- [Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years](https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min) — _Bitcoin Magazine_
+  > Bitcoin Magazine Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years Putin signed a law on Dec. 28 setting criminal penalties for 
+- [Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve](https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin) — _Bitcoin Magazine_
+  > Bitcoin Magazine Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve Kazakhstan's Deputy Prime Minister Zhaslan Madiyev announced t
+- [North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns](https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026) — _Bitcoin Magazine_
+  > Bitcoin Magazine North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns South Korea’s intelligence agency said North Korea took 9.3 trillion won
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-29.md)
+- [Today's full digest](digests/2026-12-30.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
