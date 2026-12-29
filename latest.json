@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-29T20:22:14Z",
-  "updated_at_wib": "2026-12-30 03:22 WIB",
+  "updated_at_utc": "2026-12-29T23:16:01Z",
+  "updated_at_wib": "2026-12-30 06:16 WIB",
   "prices_updated_at_wib": "30 Dec 2026, 03:22 WIB",
-  "news_updated_at_wib": "30 Dec 2026, 00:00 WIB",
+  "news_updated_at_wib": "30 Dec 2026, 06:16 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,13 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+      "link": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+      "desc": "A Wall Street group whose members include Cboe and Citadel Securities won a preliminary injunction after Kalshi recorded $10.75 billion in trading volume in November.",
+      "published": "Tue, 29 Dec 2026 19:11:41 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
       "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
       "desc": "Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC. They say it would also help wallets prepare private payments faster.",
@@ -186,81 +193,81 @@
       "published": "Tue, 29 Dec 2026 07:05:23 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
-      "link": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
-      "desc": "The 10-year yield appears on track to end the year above 5%, the first such instance since 2001.",
-      "published": "Tue, 29 Dec 2026 06:55:28 +0000"
-    },
-    {
       "source": "Cointelegraph",
-      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
-      "published": "Tue, 29 Dec 2026 16:52:31 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-      "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
-      "published": "Tue, 29 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-      "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
-      "published": "Tue, 29 Dec 2026 13:46:45 +0000"
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+      "published": "Tue, 29 Dec 2026 23:02:40 +0000"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Tue, 29 Dec 2026 13:28:28 +0000"
+      "published": "Tue, 29 Dec 2026 22:19:46 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-      "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
-      "published": "Tue, 29 Dec 2026 12:51:46 +0000"
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+      "published": "Tue, 29 Dec 2026 22:12:43 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+      "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
+      "published": "Tue, 29 Dec 2026 22:09:54 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
+      "published": "Tue, 29 Dec 2026 21:59:45 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-      "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-      "desc": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
-      "published": "Tue, 29 Dec 2026 16:34:37 +0000"
+      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+      "desc": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
+      "published": "Tue, 29 Dec 2026 21:36:03 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-      "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
-      "desc": "Stablecoin rules took shape and regulators stepped in, but crypto's market structure bill stalled in the Senate before the midterms.",
-      "published": "Tue, 29 Dec 2026 12:01:46 +0000"
+      "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+      "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+      "desc": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate ",
+      "published": "Tue, 29 Dec 2026 20:34:57 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-      "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
-      "desc": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto's biggest thefts. Here's who they are and how they work.",
-      "published": "Tue, 29 Dec 2026 12:01:04 +0000"
+      "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+      "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+      "desc": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated secu",
+      "published": "Tue, 29 Dec 2026 20:08:10 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-      "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
-      "desc": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those reque",
-      "published": "Mon, 28 Dec 2026 22:12:01 +0000"
+      "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+      "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+      "desc": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long pu",
+      "published": "Tue, 29 Dec 2026 19:16:03 +0000"
     },
     {
       "source": "Decrypt",
-      "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
-      "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
-      "desc": "China’s 81-article bill would set safety rules from development through deployment, leaving open how far developers’ responsibilities extend once someone overseas downloads and mod",
-      "published": "Mon, 28 Dec 2026 20:29:52 +0000"
+      "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+      "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+      "desc": "A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don't know what would apply to losses.",
+      "published": "Tue, 29 Dec 2026 18:31:02 +0000"
+    },
+    {
+      "source": "The Block",
+      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+      "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+      "desc": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
+      "published": "Tue, 29 Dec 2026 18:54:26 +0000"
     },
     {
       "source": "The Block",
@@ -291,11 +298,18 @@
       "published": "Tue, 29 Dec 2026 04:36:52 +0000"
     },
     {
-      "source": "The Block",
-      "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
-      "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
-      "desc": "Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday.",
-      "published": "Mon, 28 Dec 2026 18:45:16 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
+      "link": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
+      "desc": "Bitcoin Magazine India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax India's Standing Committee on Financ",
+      "published": "Tue, 29 Dec 2026 19:50:17 +0000"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
+      "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+      "desc": "Bitcoin Magazine Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks Judge Lorna G. Schofield gave the Commodity Futures Trading Com",
+      "published": "Tue, 29 Dec 2026 19:43:55 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -317,20 +331,6 @@
       "link": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
       "desc": "Bitcoin Magazine Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years Putin signed a law on Dec. 28 setting criminal penalties for ",
       "published": "Tue, 29 Dec 2026 13:45:00 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
-      "link": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
-      "desc": "Bitcoin Magazine Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve Kazakhstan's Deputy Prime Minister Zhaslan Madiyev announced t",
-      "published": "Tue, 29 Dec 2026 13:15:00 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
-      "link": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
-      "desc": "Bitcoin Magazine North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns South Korea’s intelligence agency said North Korea took 9.3 trillion won",
-      "published": "Tue, 29 Dec 2026 13:00:54 +0000"
     }
   ]
 }
