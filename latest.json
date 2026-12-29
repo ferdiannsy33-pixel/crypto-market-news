@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-29T03:33:53Z",
-  "updated_at_wib": "2026-12-29 10:33 WIB",
+  "updated_at_utc": "2026-12-29T06:32:57Z",
+  "updated_at_wib": "2026-12-29 13:32 WIB",
   "prices_updated_at_wib": "29 Dec 2026, 10:33 WIB",
-  "news_updated_at_wib": "29 Dec 2026, 05:10 WIB",
+  "news_updated_at_wib": "29 Dec 2026, 13:32 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,20 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+      "desc": "Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under $49,200, w",
+      "published": "Tue, 29 Dec 2026 05:10:02 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "link": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+      "desc": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions.",
+      "published": "Tue, 29 Dec 2026 04:52:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
       "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
       "desc": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry ex",
@@ -179,18 +193,18 @@
       "published": "Mon, 28 Dec 2026 08:35:30 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-      "link": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-      "desc": "Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba.",
-      "published": "Mon, 28 Dec 2026 07:54:30 +0000"
+      "source": "Cointelegraph",
+      "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+      "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+      "published": "Tue, 29 Dec 2026 04:57:30 +0000"
     },
     {
-      "source": "CoinDesk",
-      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
-      "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
-      "desc": "Trump called the U.S. central bank \"most dangerous enemy,\" and that's the same institution early bitcoiners set out to fight.",
-      "published": "Mon, 28 Dec 2026 07:07:51 +0000"
+      "source": "Cointelegraph",
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
+      "published": "Tue, 29 Dec 2026 00:20:45 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -214,18 +228,11 @@
       "published": "Mon, 28 Dec 2026 20:56:12 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-      "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
-      "published": "Mon, 28 Dec 2026 19:40:06 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
-      "published": "Mon, 28 Dec 2026 19:17:10 +0000"
+      "source": "Decrypt",
+      "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+      "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+      "desc": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those reque",
+      "published": "Mon, 28 Dec 2026 22:12:01 +0000"
     },
     {
       "source": "Decrypt",
@@ -256,11 +263,11 @@
       "published": "Mon, 28 Dec 2026 16:58:01 +0000"
     },
     {
-      "source": "Decrypt",
-      "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
-      "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
-      "desc": "The world's largest corporate Bitcoin holder raised $300 million selling common shares last week, spending most of the proceeds on preferred stock buybacks and keeping the rest in ",
-      "published": "Mon, 28 Dec 2026 16:22:15 +0000"
+      "source": "The Block",
+      "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+      "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+      "desc": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.",
+      "published": "Tue, 29 Dec 2026 04:36:52 +0000"
     },
     {
       "source": "The Block",
@@ -289,13 +296,6 @@
       "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
       "desc": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
       "published": "Mon, 28 Dec 2026 09:45:58 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
-      "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
-      "desc": "The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history.",
-      "published": "Mon, 28 Dec 2026 07:01:42 +0000"
     },
     {
       "source": "Bitcoin Magazine",

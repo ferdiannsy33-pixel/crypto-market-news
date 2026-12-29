@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **29 Dec 2026, 10:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **29 Dec 2026, 13:32 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,28 +46,30 @@ _Prices as of 29 Dec 2026, 10:33 WIB._
 
 ## Latest headlines
 
-_Headlines as of 29 Dec 2026, 05:10 WIB._
+_Headlines as of 29 Dec 2026, 13:32 WIB._
 
+- [Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks](https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks) — _CoinDesk_
+  > Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under $49,200, w
+- [Bitcoin's quantum upgrade needs wallet rules, and now it has a draft](https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft) — _CoinDesk_
+  > Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions.
 - [Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal](https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal) — _CoinDesk_
   > The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry ex
 - [Lido moves $400 million in ether after contractor breach cuts staking returns](https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns) — _CoinDesk_
   > Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards.
 - [Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity](https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity) — _CoinDesk_
   > Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack.
-- [U.S. launches military strike on Cuba. Bitcoin and gold drop](https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop) — _CoinDesk_
-  > Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba.
-- [Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought](https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought) — _CoinDesk_
-  > Trump called the U.S. central bank "most dangerous enemy," and that's the same institution early bitcoiners set out to fight.
+- [Coinbase hacker probed crypto exchanges for 19 months before attack](https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.
+- [Aave proposal seeks to accelerate $477M leveraged ETH unwind](https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
 - [Bitget Wallet denies breach after discovery of fake AI agent tools](https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.
 - [Aave approves up to $63M to settle Kelp exploit debt on Ethereum](https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.
-- [Ethereum L2 HPP to shut down mainnet, migrate to Base](https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.
-- [Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses](https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.
+- [Google Moves to Stop Gemini From Helping Users Break Encryption](https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption) — _Decrypt_
+  > Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those reque
 - [China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules](https://decrypt.co/385708/china-ai-law-safety-liability-rules) — _Decrypt_
   > China’s 81-article bill would set safety rules from development through deployment, leaving open how far developers’ responsibilities extend once someone overseas downloads and mod
 - [Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test](https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic) — _Decrypt_
@@ -76,8 +78,8 @@ _Headlines as of 29 Dec 2026, 05:10 WIB._
   > Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-en
 - [Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash](https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash) — _Decrypt_
   > Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left it
-- [Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin](https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin) — _Decrypt_
-  > The world's largest corporate Bitcoin holder raised $300 million selling common shares last week, spending most of the proceeds on preferred stock buybacks and keeping the rest in 
+- [Putin signs law imposing up to five years in prison for illegal crypto mining](https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944) — _The Block_
+  > The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.
 - [Vietnam grants SCEX its first crypto exchange license as regulated market takes shape](https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936) — _The Block_
   > Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday.
 - [Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC](https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923) — _The Block_
@@ -86,8 +88,6 @@ _Headlines as of 29 Dec 2026, 05:10 WIB._
   > The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.
 - [Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability](https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905) — _The Block_
   > Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.
-- [Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause](https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896) — _The Block_
-  > The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history.
 - [Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record](https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to) — _Bitcoin Magazine_
   > Bitcoin Magazine Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record Bitcoin’s mining difficulty fell 5.94% to 126.67 trillion o
 - [Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin](https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin) — _Bitcoin Magazine_
