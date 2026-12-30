@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **30 Dec 2026, 15:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **30 Dec 2026, 20:53 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,28 +46,30 @@ _Prices as of 30 Dec 2026, 15:33 WIB._
 
 ## Latest headlines
 
-_Headlines as of 30 Dec 2026, 12:38 WIB._
+_Headlines as of 30 Dec 2026, 20:53 WIB._
 
-- [21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup](https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup) — _CoinDesk_
-  > The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against more than $1 
-- [Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%](https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7) — _CoinDesk_
-  > Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC bucked the s
-- [Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial](https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial) — _CoinDesk_
-  > A Wall Street group whose members include Cboe and Citadel Securities won a preliminary injunction after Kalshi recorded $10.75 billion in trading volume in November.
-- [Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers](https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers) — _CoinDesk_
-  > Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC. They say it would also help wallets prepare private payments faster.
-- [Kazakhstan starts adding locally mined bitcoin to state crypto reserve](https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve) — _CoinDesk_
-  > The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs.
-- [Coinbase confirms $87.5M loss from Christmas Day exploit](https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.
-- [Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents](https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.
-- [21Shares to shutter 9 US crypto ETFs in January](https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.
-- [Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%](https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.
-- [Polygon’s $1T stablecoin year follows shift toward payments](https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.
+- [Bittensor founder pledges to repay users after reported $36 million TAO hack](https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack) — _CoinDesk_
+  > Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether.
+- [Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms](https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms) — _CoinDesk_
+  > Exchanges like Bitvavo, Bybit EU, and Bitonic warned users of trading or withdrawal blocks if they failed to provide details.
+- [South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent](https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent) — _CoinDesk_
+  > Regulators cited potential unfair advantages in search visibility and control over the emerging won-denominated stablecoin market.
+- [Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks](https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks) — _CoinDesk_
+  > The AI platform uses part of its sales to buy and destroy VVV, and plans to halve the number of new tokens it creates annually, with cuts starting Jan. 5.
+- [GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators](https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps) — _CoinDesk_
+  > A contributor has asked the XRP Ledger Foundation's board to review a core validator over his ties to xrp.cafe and First Ledger.
+- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+- [US judge freezes approvals for stock perps on Coinbase and Kalshi](https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.
+- [Would Bitcoin survive a zombie apocalypse? Big Questions](https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down
+- [Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto](https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.
+- [Three ways crypto could deepen its ties with Wall Street in 2027](https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s 
+- [The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits](https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits) — _Decrypt_
+  > Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.
 - [Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say](https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss) — _Decrypt_
   > Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.
 - [FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model](https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model) — _Decrypt_
@@ -76,8 +78,8 @@ _Headlines as of 30 Dec 2026, 12:38 WIB._
   > Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated secu
 - [One of the World's Top Bitcoin Mining Nations Is Now Mining for the State](https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve) — _Decrypt_
   > Under Kazakhstan's new "strategic mining" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long pu
-- [Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes](https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade) — _Decrypt_
-  > A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don't know what would apply to losses.
+- [Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama](https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701) — _The Block_
+  > The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.
 - [Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit](https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013) — _The Block_
   > A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting.
 - [Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’](https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004) — _The Block_
@@ -86,8 +88,6 @@ _Headlines as of 30 Dec 2026, 12:38 WIB._
   > Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.
 - [Artemis shuts down crypto business following acquisition by Token Terminal](https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964) — _The Block_
   > Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.
-- [South Korea to ease restrictions to promote blockchain adoption among financial institutions](https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955) — _The Block_
-  > South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.
 - [India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax](https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax) — _Bitcoin Magazine_
   > Bitcoin Magazine India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax India's Standing Committee on Financ
 - [Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks](https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase) — _Bitcoin Magazine_
