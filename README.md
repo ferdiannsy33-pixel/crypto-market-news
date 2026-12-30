@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **30 Dec 2026, 20:53 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **30 Dec 2026, 23:55 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $48,618.00 | ▲ +0.04% |
-| Ethereum (ETH) | $1,573.22 | ▲ +1.00% |
-| Solana (SOL) | $60.26 | ▲ +0.79% |
-| BNB (BNB) | $459.37 | ▼ -0.46% |
-| XRP (XRP) | $0.7567 | ▼ -0.52% |
-| Dogecoin (DOGE) | $0.0468 | ▼ -0.40% |
-| Cardano (ADA) | $0.1243 | ▲ +0.64% |
+| Bitcoin (BTC) | $48,718.00 | ▲ +1.07% |
+| Ethereum (ETH) | $1,572.97 | ▲ +1.97% |
+| Solana (SOL) | $59.59 | ▼ -0.04% |
+| BNB (BNB) | $459.01 | ▲ +0.17% |
+| XRP (XRP) | $0.7478 | ▼ -0.45% |
+| Dogecoin (DOGE) | $0.0463 | ▲ +0.44% |
+| Cardano (ADA) | $0.1242 | ▲ +1.35% |
 
-_Prices as of 30 Dec 2026, 15:33 WIB._
+_Prices as of 30 Dec 2026, 23:55 WIB._
 
 **Fear & Greed Index: 10 (Extreme Fear)**
 
-**Total market cap:** $1,811,724,065,213 · **BTC dominance:** 54.0%
+**Total market cap:** $1,811,176,872,063 · **BTC dominance:** 54.1%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Magma Finance (MAGMA) | $4.55 | ▲ +369.19% | Lighter (LIT) | $2.20 | ▼ -12.29% |
-| Starknet (STRK) | $0.0649 | ▲ +19.55% | Rain (RAIN) | $0.0014 | ▼ -10.63% |
-| Zcash (ZEC) | $946.25 | ▲ +15.80% | Bittensor (TAO) | $164.09 | ▼ -7.27% |
-| Midnight (NIGHT) | $0.0447 | ▲ +12.00% | Hyperliquid (HYPE) | $64.52 | ▼ -5.89% |
-| Canton (CC) | $0.0990 | ▲ +11.50% | Venice Token (VVV) | $36.44 | ▼ -5.20% |
+| Magma Finance (MAGMA) | $6.46 | ▲ +79.55% | Bittensor (TAO) | $154.92 | ▼ -11.87% |
+| Starknet (STRK) | $0.0717 | ▲ +20.03% | Pieverse (PIEVERSE) | $4.56 | ▼ -7.74% |
+| MemeCore (M) | $0.5083 | ▲ +9.63% | Lighter (LIT) | $2.32 | ▼ -6.19% |
+| Zcash (ZEC) | $944.46 | ▲ +9.03% | Hyperliquid (HYPE) | $65.00 | ▼ -4.71% |
+| NEAR Protocol (NEAR) | $2.44 | ▲ +7.77% | Rain (RAIN) | $0.0015 | ▼ -3.99% |
 
 ## Trending now
 
-- Bittensor (TAO) (rank #40)
-- Magma Finance (MAGMA) (rank #68)
-- Venice Token (VVV) (rank #43)
+- Magma Finance (MAGMA) (rank #58)
+- Bittensor (TAO) (rank #41)
+- Starknet (STRK) (rank #89)
+- Zcash (ZEC) (rank #10)
+- Venice Token (VVV) (rank #44)
 - Hyperliquid (HYPE) (rank #11)
-- Banana Gun (BANANA) (rank #598)
-- Starknet (STRK) (rank #93)
-- SkyAI (SKYAI) (rank #722)
+- SkyAI (SKYAI) (rank #741)
 
 ## Latest headlines
 
