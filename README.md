@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **31 Dec 2026, 04:07 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **31 Dec 2026, 05:43 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $48,718.00 | ▲ +1.07% |
-| Ethereum (ETH) | $1,572.97 | ▲ +1.97% |
-| Solana (SOL) | $59.59 | ▼ -0.04% |
-| BNB (BNB) | $459.01 | ▲ +0.17% |
-| XRP (XRP) | $0.7478 | ▼ -0.45% |
-| Dogecoin (DOGE) | $0.0463 | ▲ +0.44% |
-| Cardano (ADA) | $0.1242 | ▲ +1.35% |
+| Bitcoin (BTC) | $49,751.00 | ▲ +3.57% |
+| Ethereum (ETH) | $1,586.16 | ▲ +3.29% |
+| Solana (SOL) | $60.02 | ▲ +1.20% |
+| BNB (BNB) | $462.42 | ▲ +1.12% |
+| XRP (XRP) | $0.7541 | ▲ +0.49% |
+| Dogecoin (DOGE) | $0.0467 | ▲ +1.05% |
+| Cardano (ADA) | $0.1252 | ▲ +1.96% |
 
-_Prices as of 30 Dec 2026, 23:55 WIB._
+_Prices as of 31 Dec 2026, 05:43 WIB._
 
 **Fear & Greed Index: 10 (Extreme Fear)**
 
-**Total market cap:** $1,811,176,872,063 · **BTC dominance:** 54.1%
+**Total market cap:** $1,836,634,863,138 · **BTC dominance:** 54.5%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Magma Finance (MAGMA) | $6.46 | ▲ +79.55% | Bittensor (TAO) | $154.92 | ▼ -11.87% |
-| Starknet (STRK) | $0.0717 | ▲ +20.03% | Pieverse (PIEVERSE) | $4.56 | ▼ -7.74% |
-| MemeCore (M) | $0.5083 | ▲ +9.63% | Lighter (LIT) | $2.32 | ▼ -6.19% |
-| Zcash (ZEC) | $944.46 | ▲ +9.03% | Hyperliquid (HYPE) | $65.00 | ▼ -4.71% |
-| NEAR Protocol (NEAR) | $2.44 | ▲ +7.77% | Rain (RAIN) | $0.0015 | ▼ -3.99% |
+| Starknet (STRK) | $0.0733 | ▲ +26.86% | Pieverse (PIEVERSE) | $4.27 | ▼ -12.21% |
+| NEAR Protocol (NEAR) | $2.57 | ▲ +13.28% | Bittensor (TAO) | $155.17 | ▼ -11.97% |
+| Zcash (ZEC) | $978.06 | ▲ +12.61% | XDC Network (XDC) | $0.0226 | ▼ -3.78% |
+| Lighter (LIT) | $2.43 | ▲ +9.94% | Stellar (XLM) | $0.1081 | ▼ -1.58% |
+| Canton (CC) | $0.0966 | ▲ +9.31% | Quant (QNT) | $112.59 | ▼ -0.97% |
 
 ## Trending now
 
-- Magma Finance (MAGMA) (rank #58)
-- Bittensor (TAO) (rank #41)
-- Starknet (STRK) (rank #89)
+- Bittensor (TAO) (rank #42)
+- Starknet (STRK) (rank #88)
+- Magma Finance (MAGMA) (rank #73)
+- NEAR Protocol (NEAR) (rank #24)
+- Enjin Coin (ENJ) (rank #399)
 - Zcash (ZEC) (rank #10)
-- Venice Token (VVV) (rank #44)
-- Hyperliquid (HYPE) (rank #11)
-- SkyAI (SKYAI) (rank #741)
+- Canton (CC) (rank #21)
 
 ## Latest headlines
 
