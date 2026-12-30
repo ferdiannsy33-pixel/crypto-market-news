@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **30 Dec 2026, 06:16 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **30 Dec 2026, 08:29 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,915.00 | ▼ -1.57% |
-| Ethereum (ETH) | $1,532.19 | ▼ -1.38% |
-| Solana (SOL) | $58.95 | ▼ -0.85% |
-| BNB (BNB) | $457.17 | ▼ -0.60% |
-| XRP (XRP) | $0.7484 | ▼ -2.19% |
-| Dogecoin (DOGE) | $0.0461 | ▼ -2.19% |
-| Cardano (ADA) | $0.1224 | ▼ -0.35% |
+| Bitcoin (BTC) | $48,132.00 | ▼ -1.75% |
+| Ethereum (ETH) | $1,539.64 | ▼ -2.20% |
+| Solana (SOL) | $59.48 | ▼ -0.81% |
+| BNB (BNB) | $456.68 | ▼ -1.15% |
+| XRP (XRP) | $0.7508 | ▼ -2.60% |
+| Dogecoin (DOGE) | $0.0463 | ▼ -2.27% |
+| Cardano (ADA) | $0.1232 | ▼ -0.34% |
 
-_Prices as of 30 Dec 2026, 03:22 WIB._
+_Prices as of 30 Dec 2026, 08:29 WIB._
 
-**Fear & Greed Index: 12 (Extreme Fear)**
+**Fear & Greed Index: 10 (Extreme Fear)**
 
-**Total market cap:** $1,784,493,895,555 · **BTC dominance:** 54.1%
+**Total market cap:** $1,790,639,891,040 · **BTC dominance:** 54.1%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Magma Finance (MAGMA) | $3.35 | ▲ +190.31% | Lighter (LIT) | $2.24 | ▼ -11.56% |
-| Starknet (STRK) | $0.0592 | ▲ +10.60% | Rain (RAIN) | $0.0015 | ▼ -6.22% |
-| 币安人生 (BinanceLife) (币安人生) | $0.5824 | ▲ +7.94% | Hyperliquid (HYPE) | $64.53 | ▼ -5.25% |
-| Algorand (ALGO) | $0.1134 | ▲ +7.89% | Kaspa (KAS) | $0.0219 | ▼ -3.98% |
-| Pieverse (PIEVERSE) | $4.98 | ▲ +7.70% | Ethena (ENA) | $0.1175 | ▼ -3.65% |
+| Magma Finance (MAGMA) | $3.72 | ▲ +250.37% | Lighter (LIT) | $2.20 | ▼ -12.34% |
+| 币安人生 (BinanceLife) (币安人生) | $0.5863 | ▲ +10.84% | Rain (RAIN) | $0.0015 | ▼ -6.79% |
+| Starknet (STRK) | $0.0608 | ▲ +9.95% | Kaspa (KAS) | $0.0213 | ▼ -6.33% |
+| Zcash (ZEC) | $873.44 | ▲ +7.21% | Ethena (ENA) | $0.1172 | ▼ -6.25% |
+| JUST (JST) | $0.1826 | ▲ +6.55% | Hyperliquid (HYPE) | $65.07 | ▼ -6.09% |
 
 ## Trending now
 
-- Magma Finance (MAGMA) (rank #82)
-- Tezos (XTZ) (rank #144)
+- Magma Finance (MAGMA) (rank #76)
+- Starknet (STRK) (rank #97)
+- Solana (SOL) (rank #7)
+- Bitcoin (BTC) (rank #1)
 - Hyperliquid (HYPE) (rank #10)
-- Starknet (STRK) (rank #98)
-- Ethereum (ETH) (rank #2)
-- Venice Token (VVV) (rank #42)
-- Zcash (ZEC) (rank #11)
+- Pump.fun (PUMP) (rank #58)
+- SkyAI (SKYAI) (rank #660)
 
 ## Latest headlines
 
