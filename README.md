@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **30 Dec 2026, 12:38 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **30 Dec 2026, 15:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $48,132.00 | ▼ -1.75% |
-| Ethereum (ETH) | $1,539.64 | ▼ -2.20% |
-| Solana (SOL) | $59.48 | ▼ -0.81% |
-| BNB (BNB) | $456.68 | ▼ -1.15% |
-| XRP (XRP) | $0.7508 | ▼ -2.60% |
-| Dogecoin (DOGE) | $0.0463 | ▼ -2.27% |
-| Cardano (ADA) | $0.1232 | ▼ -0.34% |
+| Bitcoin (BTC) | $48,618.00 | ▲ +0.04% |
+| Ethereum (ETH) | $1,573.22 | ▲ +1.00% |
+| Solana (SOL) | $60.26 | ▲ +0.79% |
+| BNB (BNB) | $459.37 | ▼ -0.46% |
+| XRP (XRP) | $0.7567 | ▼ -0.52% |
+| Dogecoin (DOGE) | $0.0468 | ▼ -0.40% |
+| Cardano (ADA) | $0.1243 | ▲ +0.64% |
 
-_Prices as of 30 Dec 2026, 08:29 WIB._
+_Prices as of 30 Dec 2026, 15:33 WIB._
 
 **Fear & Greed Index: 10 (Extreme Fear)**
 
-**Total market cap:** $1,790,639,891,040 · **BTC dominance:** 54.1%
+**Total market cap:** $1,811,724,065,213 · **BTC dominance:** 54.0%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Magma Finance (MAGMA) | $3.72 | ▲ +250.37% | Lighter (LIT) | $2.20 | ▼ -12.34% |
-| 币安人生 (BinanceLife) (币安人生) | $0.5863 | ▲ +10.84% | Rain (RAIN) | $0.0015 | ▼ -6.79% |
-| Starknet (STRK) | $0.0608 | ▲ +9.95% | Kaspa (KAS) | $0.0213 | ▼ -6.33% |
-| Zcash (ZEC) | $873.44 | ▲ +7.21% | Ethena (ENA) | $0.1172 | ▼ -6.25% |
-| JUST (JST) | $0.1826 | ▲ +6.55% | Hyperliquid (HYPE) | $65.07 | ▼ -6.09% |
+| Magma Finance (MAGMA) | $4.55 | ▲ +369.19% | Lighter (LIT) | $2.20 | ▼ -12.29% |
+| Starknet (STRK) | $0.0649 | ▲ +19.55% | Rain (RAIN) | $0.0014 | ▼ -10.63% |
+| Zcash (ZEC) | $946.25 | ▲ +15.80% | Bittensor (TAO) | $164.09 | ▼ -7.27% |
+| Midnight (NIGHT) | $0.0447 | ▲ +12.00% | Hyperliquid (HYPE) | $64.52 | ▼ -5.89% |
+| Canton (CC) | $0.0990 | ▲ +11.50% | Venice Token (VVV) | $36.44 | ▼ -5.20% |
 
 ## Trending now
 
-- Magma Finance (MAGMA) (rank #76)
-- Starknet (STRK) (rank #97)
-- Solana (SOL) (rank #7)
-- Bitcoin (BTC) (rank #1)
-- Hyperliquid (HYPE) (rank #10)
-- Pump.fun (PUMP) (rank #58)
-- SkyAI (SKYAI) (rank #660)
+- Bittensor (TAO) (rank #40)
+- Magma Finance (MAGMA) (rank #68)
+- Venice Token (VVV) (rank #43)
+- Hyperliquid (HYPE) (rank #11)
+- Banana Gun (BANANA) (rank #598)
+- Starknet (STRK) (rank #93)
+- SkyAI (SKYAI) (rank #722)
 
 ## Latest headlines
 
