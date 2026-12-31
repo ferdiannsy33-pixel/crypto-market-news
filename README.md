@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **31 Dec 2026, 05:43 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **31 Dec 2026, 10:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,751.00 | ▲ +3.57% |
-| Ethereum (ETH) | $1,586.16 | ▲ +3.29% |
-| Solana (SOL) | $60.02 | ▲ +1.20% |
-| BNB (BNB) | $462.42 | ▲ +1.12% |
-| XRP (XRP) | $0.7541 | ▲ +0.49% |
-| Dogecoin (DOGE) | $0.0467 | ▲ +1.05% |
-| Cardano (ADA) | $0.1252 | ▲ +1.96% |
+| Bitcoin (BTC) | $50,813.00 | ▲ +5.51% |
+| Ethereum (ETH) | $1,638.84 | ▲ +6.08% |
+| Solana (SOL) | $61.22 | ▲ +3.24% |
+| BNB (BNB) | $475.06 | ▲ +4.11% |
+| XRP (XRP) | $0.7673 | ▲ +2.21% |
+| Dogecoin (DOGE) | $0.0478 | ▲ +3.83% |
+| Cardano (ADA) | $0.1292 | ▲ +5.43% |
 
-_Prices as of 31 Dec 2026, 05:43 WIB._
+_Prices as of 31 Dec 2026, 10:33 WIB._
 
-**Fear & Greed Index: 10 (Extreme Fear)**
+**Fear & Greed Index: 19 (Extreme Fear)**
 
-**Total market cap:** $1,836,634,863,138 · **BTC dominance:** 54.5%
+**Total market cap:** $1,871,813,220,573 · **BTC dominance:** 54.7%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Starknet (STRK) | $0.0733 | ▲ +26.86% | Pieverse (PIEVERSE) | $4.27 | ▼ -12.21% |
-| NEAR Protocol (NEAR) | $2.57 | ▲ +13.28% | Bittensor (TAO) | $155.17 | ▼ -11.97% |
-| Zcash (ZEC) | $978.06 | ▲ +12.61% | XDC Network (XDC) | $0.0226 | ▼ -3.78% |
-| Lighter (LIT) | $2.43 | ▲ +9.94% | Stellar (XLM) | $0.1081 | ▼ -1.58% |
-| Canton (CC) | $0.0966 | ▲ +9.31% | Quant (QNT) | $112.59 | ▼ -0.97% |
+| Starknet (STRK) | $0.0818 | ▲ +28.82% | Bittensor (TAO) | $155.51 | ▼ -13.73% |
+| NEAR Protocol (NEAR) | $2.67 | ▲ +18.38% | Pieverse (PIEVERSE) | $4.31 | ▼ -10.06% |
+| Lighter (LIT) | $2.53 | ▲ +17.37% | Venice Token (VVV) | $35.59 | ▼ -1.71% |
+| Canton (CC) | $0.1055 | ▲ +13.25% | Monero (XMR) | $393.94 | ▼ -1.05% |
+| Zcash (ZEC) | $990.61 | ▲ +13.14% | Figure Heloc (FIGR_HELOC) | $1.03 | ▼ -0.81% |
 
 ## Trending now
 
 - Bittensor (TAO) (rank #42)
-- Starknet (STRK) (rank #88)
-- Magma Finance (MAGMA) (rank #73)
-- NEAR Protocol (NEAR) (rank #24)
-- Enjin Coin (ENJ) (rank #399)
-- Zcash (ZEC) (rank #10)
-- Canton (CC) (rank #21)
+- Lighter (LIT) (rank #84)
+- Starknet (STRK) (rank #81)
+- Bitcoin (BTC) (rank #1)
+- Magma Finance (MAGMA) (rank #68)
+- Venice Token (VVV) (rank #44)
+- SkyAI (SKYAI) (rank #775)
 
 ## Latest headlines
 
