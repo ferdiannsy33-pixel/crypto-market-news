@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **01 Jan 2027, 03:07 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **01 Jan 2027, 04:15 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,48 +46,47 @@ _Prices as of 01 Jan 2027, 03:07 WIB._
 
 ## Latest headlines
 
-_Headlines as of 31 Dec 2026, 21:06 WIB._
+_Headlines as of 01 Jan 2027, 04:15 WIB._
 
+- ['NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes](https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes) — _CoinDesk_
+  > The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran.
+- [Crypto for Advisors: Crypto is about to get boring, and that's a good thing](https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing) — _CoinDesk_
+- [Crypto's center of gravity moves to New York](https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york) — _CoinDesk_
+  > As retail demand wanes and Wall Street embraces tokenization, crypto firms are moving closer to their next crop of customers: financial institutions.
 - [U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out](https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out) — _CoinDesk_
   > Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while cutting pha
 - [Bitcoin jumps above $51,000, and ZEC and DASH steal the show](https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show) — _CoinDesk_
   > Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.
-- ['Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal](https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal) — _CoinDesk_
-  > Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.
-- [FOMC minutes show Fed going full hawk; Nasdaq sinks to session low](https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low) — _CoinDesk_
-  > "Almost all" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting.
-- [New York says new stablecoin regime meets GENIUS Act standards](https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards) — _CoinDesk_
-  > The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that's going into effect in 19 days.
-- [A serial hacker? Bittensor attacker’s wallets linked to 19 incidents](https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.
-- [Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock](https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.
-- [Bitcoin active addresses fall 11% in a week to lowest since 2019](https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.
-- [Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026](https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.
+- [Crypto’s New Year’s resolutions: What industry leaders want to see in 2027](https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.
+- [Bitcoin battles for $50K as US stocks fall in last 2026 trading session](https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.
+- [Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk](https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+- [A serial hacker? Bittensor attacker’s wallets linked to 19 incidents](https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.
+- [Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers](https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers) — _Decrypt_
+  > In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.
+- [How AI and Quantum Fears Crashed Bitcoin in 2026](https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026) — _Decrypt_
+  > In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.
 - [Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?](https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act) — _Decrypt_
   > Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.
 - [Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers](https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals) — _Decrypt_
   > Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocativ
 - [An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude](https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude) — _Decrypt_
   > An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof
-- [SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok](https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok) — _Decrypt_
-  > SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.
-- [21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs](https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs) — _Decrypt_
-  > The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted deman
-- [Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report](https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079) — _The Block_
-  > The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.
-- [NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration](https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072) — _The Block_
-  > The agencies again called for expeditious migration to PQC with "an increased sense of urgency and prioritization."
-- [Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market](https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360) — _The Block_
-  > Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.
-- [‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets](https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064) — _The Block_
-  > A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.
-- [Trump signs DEATH BETS Act, banning prediction market bets on war and assassination](https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058) — _The Block_
-  > One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.
+- [Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide](https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332) — _The Block_
+  > Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.
+- [CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments](https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106) — _The Block_
+  > CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.
+- [Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba](https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102) — _The Block_
+  > Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a "notorious haven" for insider trading.
+- [Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979) — _The Block_
+  > RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the 
+- [Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky](https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087) — _The Block_
+  > Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys.
 - [Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally](https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000) — _Bitcoin Magazine_
   > Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even
 - [Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade](https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade) — _Bitcoin Magazine_
