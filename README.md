@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **31 Dec 2026, 19:05 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **31 Dec 2026, 21:06 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,8 +46,10 @@ _Prices as of 31 Dec 2026, 19:05 WIB._
 
 ## Latest headlines
 
-_Headlines as of 31 Dec 2026, 12:40 WIB._
+_Headlines as of 31 Dec 2026, 21:06 WIB._
 
+- [U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out](https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out) — _CoinDesk_
+  > Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while cutting pha
 - [Bitcoin jumps above $51,000, and ZEC and DASH steal the show](https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show) — _CoinDesk_
   > Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.
 - ['Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal](https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal) — _CoinDesk_
@@ -56,18 +58,18 @@ _Headlines as of 31 Dec 2026, 12:40 WIB._
   > "Almost all" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting.
 - [New York says new stablecoin regime meets GENIUS Act standards](https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards) — _CoinDesk_
   > The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that's going into effect in 19 days.
-- [Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds](https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds) — _CoinDesk_
-  > The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months.
-- [Bitcoin dev stands by Waystone compromise despite NSA warning](https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.
-- [Bitcoin briefly tops $51K as $350M in BTC shorts liquidated](https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.
-- [NSA names cryptographic algorithms at risk from AI advances](https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.
-- [Trump signs law banning war, death bets on US prediction markets: Report](https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.
-- [Fed officials float larger rate hikes as inflation progress stalls](https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.
+- [A serial hacker? Bittensor attacker’s wallets linked to 19 incidents](https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.
+- [Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock](https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.
+- [Bitcoin active addresses fall 11% in a week to lowest since 2019](https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.
+- [Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026](https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.
+- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+- [Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?](https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act) — _Decrypt_
+  > Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.
 - [Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers](https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals) — _Decrypt_
   > Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocativ
 - [An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude](https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude) — _Decrypt_
@@ -76,18 +78,16 @@ _Headlines as of 31 Dec 2026, 12:40 WIB._
   > SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.
 - [21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs](https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs) — _Decrypt_
   > The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted deman
-- [Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software](https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug) — _Decrypt_
-  > An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.
+- [Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report](https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079) — _The Block_
+  > The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.
+- [NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration](https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072) — _The Block_
+  > The agencies again called for expeditious migration to PQC with "an increased sense of urgency and prioritization."
 - [Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market](https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360) — _The Block_
   > Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.
 - [‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets](https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064) — _The Block_
   > A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.
 - [Trump signs DEATH BETS Act, banning prediction market bets on war and assassination](https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058) — _The Block_
   > One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.
-- [The Trillion-Dollar Haircut](https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572) — _The Block_
-  > The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowes
-- [New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout](https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052) — _The Block_
-  > New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.
 - [Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally](https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000) — _Bitcoin Magazine_
   > Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even
 - [Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade](https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade) — _Bitcoin Magazine_
