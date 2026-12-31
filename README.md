@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **31 Dec 2026, 12:40 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **31 Dec 2026, 19:05 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $50,813.00 | ▲ +5.51% |
-| Ethereum (ETH) | $1,638.84 | ▲ +6.08% |
-| Solana (SOL) | $61.22 | ▲ +3.24% |
-| BNB (BNB) | $475.06 | ▲ +4.11% |
-| XRP (XRP) | $0.7673 | ▲ +2.21% |
-| Dogecoin (DOGE) | $0.0478 | ▲ +3.83% |
-| Cardano (ADA) | $0.1292 | ▲ +5.43% |
+| Bitcoin (BTC) | $50,941.00 | ▲ +4.69% |
+| Ethereum (ETH) | $1,637.56 | ▲ +3.77% |
+| Solana (SOL) | $61.31 | ▲ +1.63% |
+| BNB (BNB) | $473.36 | ▲ +2.76% |
+| XRP (XRP) | $0.7577 | ▲ +0.28% |
+| Dogecoin (DOGE) | $0.0478 | ▲ +2.13% |
+| Cardano (ADA) | $0.1292 | ▲ +3.55% |
 
-_Prices as of 31 Dec 2026, 10:33 WIB._
+_Prices as of 31 Dec 2026, 19:05 WIB._
 
 **Fear & Greed Index: 19 (Extreme Fear)**
 
-**Total market cap:** $1,871,813,220,573 · **BTC dominance:** 54.7%
+**Total market cap:** $1,874,069,522,616 · **BTC dominance:** 54.7%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Starknet (STRK) | $0.0818 | ▲ +28.82% | Bittensor (TAO) | $155.51 | ▼ -13.73% |
-| NEAR Protocol (NEAR) | $2.67 | ▲ +18.38% | Pieverse (PIEVERSE) | $4.31 | ▼ -10.06% |
-| Lighter (LIT) | $2.53 | ▲ +17.37% | Venice Token (VVV) | $35.59 | ▼ -1.71% |
-| Canton (CC) | $0.1055 | ▲ +13.25% | Monero (XMR) | $393.94 | ▼ -1.05% |
-| Zcash (ZEC) | $990.61 | ▲ +13.14% | Figure Heloc (FIGR_HELOC) | $1.03 | ▼ -0.81% |
+| Starknet (STRK) | $0.0822 | ▲ +22.61% | Pieverse (PIEVERSE) | $3.83 | ▼ -19.77% |
+| Lighter (LIT) | $2.54 | ▲ +15.81% | MemeCore (M) | $0.4343 | ▼ -15.55% |
+| Dash (DASH) | $36.21 | ▲ +11.24% | JUST (JST) | $0.1788 | ▼ -5.92% |
+| Zcash (ZEC) | $1,051.04 | ▲ +11.18% | Mantle (MNT) | $0.1785 | ▼ -3.05% |
+| Hyperliquid (HYPE) | $71.31 | ▲ +9.81% | Ondo (ONDO) | $0.1437 | ▼ -2.32% |
 
 ## Trending now
 
+- NEAR Protocol (NEAR) (rank #24)
 - Bittensor (TAO) (rank #42)
-- Lighter (LIT) (rank #84)
-- Starknet (STRK) (rank #81)
-- Bitcoin (BTC) (rank #1)
-- Magma Finance (MAGMA) (rank #68)
+- Magma Finance (MAGMA) (rank #78)
 - Venice Token (VVV) (rank #44)
-- SkyAI (SKYAI) (rank #775)
+- Zcash (ZEC) (rank #10)
+- Bitcoin (BTC) (rank #1)
+- Starknet (STRK) (rank #81)
 
 ## Latest headlines
 
