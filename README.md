@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **31 Dec 2026, 10:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **31 Dec 2026, 12:40 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,28 +46,28 @@ _Prices as of 31 Dec 2026, 10:33 WIB._
 
 ## Latest headlines
 
-_Headlines as of 31 Dec 2026, 04:07 WIB._
+_Headlines as of 31 Dec 2026, 12:40 WIB._
 
+- [Bitcoin jumps above $51,000, and ZEC and DASH steal the show](https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show) — _CoinDesk_
+  > Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.
+- ['Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal](https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal) — _CoinDesk_
+  > Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.
 - [FOMC minutes show Fed going full hawk; Nasdaq sinks to session low](https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low) — _CoinDesk_
   > "Almost all" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting.
 - [New York says new stablecoin regime meets GENIUS Act standards](https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards) — _CoinDesk_
   > The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that's going into effect in 19 days.
 - [Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds](https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds) — _CoinDesk_
   > The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months.
-- [Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026](https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026) — _CoinDesk_
-  > AI agents are starting to pay with stablecoins, and AI models are testing the cryptography that protects blockchains. Paul Veradittakit of Pantera Capital explains what that conver
-- [Bittensor founder pledges to repay users after reported $36 million TAO hack](https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack) — _CoinDesk_
-  > Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether.
-- [Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn](https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.
-- [New York overhauls stablecoin rules ahead of GENIUS Act rollout](https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.
-- [Ethereum researcher claims AI advance that could weaken crypto wallet security](https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.
-- [Bittensor co-founder pledges to repay users after $39M hack](https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.
-- [Why Coinbase may need a new clearinghouse for Bitcoin perpetuals](https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.
+- [Bitcoin dev stands by Waystone compromise despite NSA warning](https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.
+- [Bitcoin briefly tops $51K as $350M in BTC shorts liquidated](https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.
+- [NSA names cryptographic algorithms at risk from AI advances](https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.
+- [Trump signs law banning war, death bets on US prediction markets: Report](https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.
+- [Fed officials float larger rate hikes as inflation progress stalls](https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.
 - [Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers](https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals) — _Decrypt_
   > Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocativ
 - [An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude](https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude) — _Decrypt_
@@ -78,26 +78,26 @@ _Headlines as of 31 Dec 2026, 04:07 WIB._
   > The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted deman
 - [Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software](https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug) — _Decrypt_
   > An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.
+- [Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market](https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360) — _The Block_
+  > Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.
+- [‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets](https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064) — _The Block_
+  > A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.
 - [Trump signs DEATH BETS Act, banning prediction market bets on war and assassination](https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058) — _The Block_
   > One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.
 - [The Trillion-Dollar Haircut](https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572) — _The Block_
   > The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowes
 - [New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout](https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052) — _The Block_
   > New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.
-- [Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details](https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042) — _The Block_
-  > Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under development.
-- [Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says](https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033) — _The Block_
-  > A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data.
+- [Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally](https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000) — _Bitcoin Magazine_
+  > Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even
+- [Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade](https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade) — _Bitcoin Magazine_
+  > Bitcoin Magazine Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade Waystone and the rival Hashstone proposal now share the same basic approach to a new b
+- [NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s](https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration) — _Bitcoin Magazine_
+  > Bitcoin Magazine NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin&#8217;s The NSA and four other U.S. government offices urged companies to speed up th
 - [Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing](https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss) — _Bitcoin Magazine_
   > Bitcoin Magazine Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing Coinbase said an attacker used a flaw in its Solana depo
 - [CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline](https://bitcoinmagazine.com/news/cftc-chairman-michael-selig-vows-to-appeal) — _Bitcoin Magazine_
   > Bitcoin Magazine CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline Selig said the Commodity Futures Trading Commission was disappoint
-- [South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks](https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu) — _Bitcoin Magazine_
-  > Bitcoin Magazine South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks South Korea's Fair Trade Commission rejected an exami
-- [Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom](https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600) — _Bitcoin Magazine_
-  > Bitcoin Magazine Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom The bitcoin price traded near $48,600 Wednesday morning after an overnight
-- [India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax](https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax) — _Bitcoin Magazine_
-  > Bitcoin Magazine India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax India's Standing Committee on Financ
 
 ## Archive
 
