@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **31 Dec 2026, 21:06 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **01 Jan 2027, 03:07 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $50,941.00 | ▲ +4.69% |
-| Ethereum (ETH) | $1,637.56 | ▲ +3.77% |
-| Solana (SOL) | $61.31 | ▲ +1.63% |
-| BNB (BNB) | $473.36 | ▲ +2.76% |
-| XRP (XRP) | $0.7577 | ▲ +0.28% |
-| Dogecoin (DOGE) | $0.0478 | ▲ +2.13% |
-| Cardano (ADA) | $0.1292 | ▲ +3.55% |
+| Bitcoin (BTC) | $49,231.00 | ▲ +1.80% |
+| Ethereum (ETH) | $1,587.15 | ▲ +1.78% |
+| Solana (SOL) | $59.38 | ▲ +1.02% |
+| BNB (BNB) | $460.69 | ▲ +1.25% |
+| XRP (XRP) | $0.7402 | ▼ -0.47% |
+| Dogecoin (DOGE) | $0.0460 | ▲ +0.45% |
+| Cardano (ADA) | $0.1237 | ▲ +0.91% |
 
-_Prices as of 31 Dec 2026, 19:05 WIB._
+_Prices as of 01 Jan 2027, 03:07 WIB._
 
 **Fear & Greed Index: 19 (Extreme Fear)**
 
-**Total market cap:** $1,874,069,522,616 · **BTC dominance:** 54.7%
+**Total market cap:** $1,825,783,134,577 · **BTC dominance:** 54.3%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Starknet (STRK) | $0.0822 | ▲ +22.61% | Pieverse (PIEVERSE) | $3.83 | ▼ -19.77% |
-| Lighter (LIT) | $2.54 | ▲ +15.81% | MemeCore (M) | $0.4343 | ▼ -15.55% |
-| Dash (DASH) | $36.21 | ▲ +11.24% | JUST (JST) | $0.1788 | ▼ -5.92% |
-| Zcash (ZEC) | $1,051.04 | ▲ +11.18% | Mantle (MNT) | $0.1785 | ▼ -3.05% |
-| Hyperliquid (HYPE) | $71.31 | ▲ +9.81% | Ondo (ONDO) | $0.1437 | ▼ -2.32% |
+| Hyperliquid (HYPE) | $70.70 | ▲ +8.85% | Magma Finance (MAGMA) | $2.36 | ▼ -42.74% |
+| Zcash (ZEC) | $1,027.94 | ▲ +8.48% | MemeCore (M) | $0.3469 | ▼ -28.90% |
+| Pump.fun (PUMP) | $0.0036 | ▲ +6.34% | Worldcoin (WLD) | $0.2280 | ▼ -6.95% |
+| Cosmos Hub (ATOM) | $0.9552 | ▲ +5.85% | Rain (RAIN) | $0.0014 | ▼ -5.47% |
+| OKB (OKB) | $91.07 | ▲ +4.09% | Pieverse (PIEVERSE) | $4.08 | ▼ -5.36% |
 
 ## Trending now
 
-- NEAR Protocol (NEAR) (rank #24)
-- Bittensor (TAO) (rank #42)
-- Magma Finance (MAGMA) (rank #78)
-- Venice Token (VVV) (rank #44)
 - Zcash (ZEC) (rank #10)
+- Magma Finance (MAGMA) (rank #100)
 - Bitcoin (BTC) (rank #1)
-- Starknet (STRK) (rank #81)
+- Bittensor (TAO) (rank #42)
+- Sui (SUI) (rank #36)
+- Canton (CC) (rank #21)
+- Monad (MON) (rank #133)
 
 ## Latest headlines
 
@@ -101,7 +101,7 @@ _Headlines as of 31 Dec 2026, 21:06 WIB._
 
 ## Archive
 
-- [Today's full digest](digests/2026-12-31.md)
+- [Today's full digest](digests/2027-01-01.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
