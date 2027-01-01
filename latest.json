@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2027-01-01T09:34:37Z",
-  "updated_at_wib": "2027-01-01 16:34 WIB",
+  "updated_at_utc": "2027-01-01T14:50:37Z",
+  "updated_at_wib": "2027-01-01 21:50 WIB",
   "prices_updated_at_wib": "01 Jan 2027, 16:34 WIB",
-  "news_updated_at_wib": "01 Jan 2027, 12:58 WIB",
+  "news_updated_at_wib": "01 Jan 2027, 21:50 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -194,38 +194,45 @@
     },
     {
       "source": "Cointelegraph",
-      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
-      "published": "Thu, 31 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
-      "published": "Thu, 31 Dec 2026 17:32:01 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
-      "published": "Thu, 31 Dec 2026 16:59:29 +0000"
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+      "published": "Fri, 01 Jan 2027 13:33:03 +0000"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Thu, 31 Dec 2026 14:10:18 +0000"
+      "published": "Fri, 01 Jan 2027 13:31:03 +0000"
     },
     {
       "source": "Cointelegraph",
-      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-      "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
-      "published": "Thu, 31 Dec 2026 12:40:29 +0000"
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
+      "published": "Fri, 01 Jan 2027 12:20:41 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
+      "published": "Fri, 01 Jan 2027 11:43:13 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+      "published": "Thu, 31 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+      "desc": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
+      "published": "Fri, 01 Jan 2027 14:01:03 +0000"
     },
     {
       "source": "Decrypt",
@@ -254,13 +261,6 @@
       "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
       "desc": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocativ",
       "published": "Wed, 30 Dec 2026 20:56:52 +0000"
-    },
-    {
-      "source": "Decrypt",
-      "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
-      "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
-      "desc": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof",
-      "published": "Wed, 30 Dec 2026 18:46:04 +0000"
     },
     {
       "source": "The Block",

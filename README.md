@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **01 Jan 2027, 16:34 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **01 Jan 2027, 21:50 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,7 +46,7 @@ _Prices as of 01 Jan 2027, 16:34 WIB._
 
 ## Latest headlines
 
-_Headlines as of 01 Jan 2027, 12:58 WIB._
+_Headlines as of 01 Jan 2027, 21:50 WIB._
 
 - ['NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes](https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes) — _CoinDesk_
   > The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran.
@@ -57,16 +57,18 @@ _Headlines as of 01 Jan 2027, 12:58 WIB._
   > Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while cutting pha
 - [Bitcoin jumps above $51,000, and ZEC and DASH steal the show](https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show) — _CoinDesk_
   > Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.
-- [Crypto’s New Year’s resolutions: What industry leaders want to see in 2027](https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.
-- [Bitcoin battles for $50K as US stocks fall in last 2026 trading session](https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.
-- [Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk](https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.
+- [US Bitcoin ETFs post first annual net outflows as investors pull $7.3B](https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.
 - [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [A serial hacker? Bittensor attacker’s wallets linked to 19 incidents](https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.
+- [Bitcoin starts 2027 below $50K as economist warns of familiar risks](https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.
+- [Relay halts services as 2027 kicks off with suspected $11M exploit](https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.
+- [Crypto’s New Year’s resolutions: What industry leaders want to see in 2027](https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.
+- [Crypto Crystal Ball 2027: Can Crypto Make a Comeback?](https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback) — _Decrypt_
+  > After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.
 - [Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers](https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers) — _Decrypt_
   > In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.
 - [How AI and Quantum Fears Crashed Bitcoin in 2026](https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026) — _Decrypt_
@@ -75,8 +77,6 @@ _Headlines as of 01 Jan 2027, 12:58 WIB._
   > Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.
 - [Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers](https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals) — _Decrypt_
   > Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocativ
-- [An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude](https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude) — _Decrypt_
-  > An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof
 - [Crypto VC funding fell 40% in 2026, with fewer but larger deals](https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118) — _The Block_
   > Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.
 - [Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide](https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332) — _The Block_
