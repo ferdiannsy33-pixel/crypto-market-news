@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **01 Jan 2027, 08:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **01 Jan 2027, 12:58 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,7 +46,7 @@ _Prices as of 01 Jan 2027, 08:33 WIB._
 
 ## Latest headlines
 
-_Headlines as of 01 Jan 2027, 04:15 WIB._
+_Headlines as of 01 Jan 2027, 12:58 WIB._
 
 - ['NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes](https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes) — _CoinDesk_
   > The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran.
@@ -77,6 +77,8 @@ _Headlines as of 01 Jan 2027, 04:15 WIB._
   > Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocativ
 - [An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude](https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude) — _Decrypt_
   > An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof
+- [Crypto VC funding fell 40% in 2026, with fewer but larger deals](https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118) — _The Block_
+  > Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.
 - [Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide](https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332) — _The Block_
   > Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.
 - [CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments](https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106) — _The Block_
@@ -85,8 +87,6 @@ _Headlines as of 01 Jan 2027, 04:15 WIB._
   > Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a "notorious haven" for insider trading.
 - [Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979) — _The Block_
   > RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the 
-- [Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky](https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087) — _The Block_
-  > Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys.
 - [Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally](https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000) — _Bitcoin Magazine_
   > Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even
 - [Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade](https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade) — _Bitcoin Magazine_

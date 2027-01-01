@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2027-01-01T01:33:42Z",
-  "updated_at_wib": "2027-01-01 08:33 WIB",
+  "updated_at_utc": "2027-01-01T05:58:35Z",
+  "updated_at_wib": "2027-01-01 12:58 WIB",
   "prices_updated_at_wib": "01 Jan 2027, 08:33 WIB",
-  "news_updated_at_wib": "01 Jan 2027, 04:15 WIB",
+  "news_updated_at_wib": "01 Jan 2027, 12:58 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -264,6 +264,13 @@
     },
     {
       "source": "The Block",
+      "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+      "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+      "desc": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
+      "published": "Thu, 31 Dec 2026 22:32:13 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
       "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
       "desc": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
@@ -289,13 +296,6 @@
       "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
       "desc": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the ",
       "published": "Thu, 31 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "source": "The Block",
-      "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
-      "desc": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys.",
-      "published": "Thu, 31 Dec 2026 14:54:45 +0000"
     },
     {
       "source": "Bitcoin Magazine",
