@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **01 Jan 2027, 04:15 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **01 Jan 2027, 08:33 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,231.00 | ▲ +1.80% |
-| Ethereum (ETH) | $1,587.15 | ▲ +1.78% |
-| Solana (SOL) | $59.38 | ▲ +1.02% |
-| BNB (BNB) | $460.69 | ▲ +1.25% |
-| XRP (XRP) | $0.7402 | ▼ -0.47% |
-| Dogecoin (DOGE) | $0.0460 | ▲ +0.45% |
-| Cardano (ADA) | $0.1237 | ▲ +0.91% |
+| Bitcoin (BTC) | $49,132.00 | ▼ -4.03% |
+| Ethereum (ETH) | $1,587.83 | ▼ -3.39% |
+| Solana (SOL) | $59.53 | ▼ -3.11% |
+| BNB (BNB) | $461.82 | ▼ -2.19% |
+| XRP (XRP) | $0.7379 | ▼ -4.41% |
+| Dogecoin (DOGE) | $0.0459 | ▼ -4.20% |
+| Cardano (ADA) | $0.1236 | ▼ -5.44% |
 
-_Prices as of 01 Jan 2027, 03:07 WIB._
+_Prices as of 01 Jan 2027, 08:33 WIB._
 
 **Fear & Greed Index: 19 (Extreme Fear)**
 
-**Total market cap:** $1,825,783,134,577 · **BTC dominance:** 54.3%
+**Total market cap:** $1,822,127,022,609 · **BTC dominance:** 54.3%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Hyperliquid (HYPE) | $70.70 | ▲ +8.85% | Magma Finance (MAGMA) | $2.36 | ▼ -42.74% |
-| Zcash (ZEC) | $1,027.94 | ▲ +8.48% | MemeCore (M) | $0.3469 | ▼ -28.90% |
-| Pump.fun (PUMP) | $0.0036 | ▲ +6.34% | Worldcoin (WLD) | $0.2280 | ▼ -6.95% |
-| Cosmos Hub (ATOM) | $0.9552 | ▲ +5.85% | Rain (RAIN) | $0.0014 | ▼ -5.47% |
-| OKB (OKB) | $91.07 | ▲ +4.09% | Pieverse (PIEVERSE) | $4.08 | ▼ -5.36% |
+| Canton (CC) | $0.1055 | ▲ +5.47% | MemeCore (M) | $0.3179 | ▼ -36.50% |
+| Hyperliquid (HYPE) | $69.67 | ▲ +2.06% | Magma Finance (MAGMA) | $2.62 | ▼ -33.61% |
+| Cosmos Hub (ATOM) | $0.9512 | ▲ +2.02% | Worldcoin (WLD) | $0.2293 | ▼ -12.33% |
+| Pi Network (PI) | $0.0579 | ▲ +1.43% | Midnight (NIGHT) | $0.0403 | ▼ -10.54% |
+| Figure Heloc (FIGR_HELOC) | $1.04 | ▲ +1.35% | Pepe (PEPE) | $0.0000 | ▼ -8.47% |
 
 ## Trending now
 
-- Zcash (ZEC) (rank #10)
-- Magma Finance (MAGMA) (rank #100)
-- Bitcoin (BTC) (rank #1)
+- Official Trump (TRUMP) (rank #124)
+- Starknet (STRK) (rank #82)
 - Bittensor (TAO) (rank #42)
-- Sui (SUI) (rank #36)
-- Canton (CC) (rank #21)
-- Monad (MON) (rank #133)
+- Zcash (ZEC) (rank #10)
+- Magma Finance (MAGMA) (rank #98)
+- Bitcoin (BTC) (rank #1)
+- Venice Token (VVV) (rank #44)
 
 ## Latest headlines
 
