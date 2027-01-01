@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **02 Jan 2027, 04:38 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **02 Jan 2027, 06:59 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,152.00 | ▲ +0.12% |
-| Ethereum (ETH) | $1,617.97 | ▲ +2.33% |
-| Solana (SOL) | $60.91 | ▲ +2.64% |
-| BNB (BNB) | $464.82 | ▲ +0.85% |
-| XRP (XRP) | $0.7518 | ▲ +2.02% |
-| Dogecoin (DOGE) | $0.0463 | ▲ +0.49% |
-| Cardano (ADA) | $0.1286 | ▲ +3.91% |
+| Bitcoin (BTC) | $47,386.00 | ▼ -3.93% |
+| Ethereum (ETH) | $1,549.89 | ▼ -2.99% |
+| Solana (SOL) | $58.61 | ▼ -1.90% |
+| BNB (BNB) | $449.72 | ▼ -2.87% |
+| XRP (XRP) | $0.7302 | ▼ -1.22% |
+| Dogecoin (DOGE) | $0.0440 | ▼ -4.56% |
+| Cardano (ADA) | $0.1225 | ▼ -1.75% |
 
-_Prices as of 02 Jan 2027, 01:03 WIB._
+_Prices as of 02 Jan 2027, 06:59 WIB._
 
 **Fear & Greed Index: 19 (Extreme Fear)**
 
-**Total market cap:** $1,833,399,050,541 · **BTC dominance:** 54.0%
+**Total market cap:** $1,779,704,377,186 · **BTC dominance:** 53.6%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Magma Finance (MAGMA) | $3.75 | ▲ +41.81% | Pearl (PEARL) | $1.38 | ▼ -3.85% |
-| Venice Token (VVV) | $39.11 | ▲ +13.16% | 币安人生 (BinanceLife) (币安人生) | $0.5715 | ▼ -2.12% |
-| Lighter (LIT) | $2.57 | ▲ +9.79% | Bittensor (TAO) | $153.56 | ▼ -1.37% |
-| Ethena (ENA) | $0.1311 | ▲ +8.36% | Pepe (PEPE) | $0.0000 | ▼ -0.90% |
-| Pi Network (PI) | $0.0608 | ▲ +7.42% | Beldex (BDX) | $0.0658 | ▼ -0.75% |
+| Magma Finance (MAGMA) | $3.57 | ▲ +22.37% | Canton (CC) | $0.0994 | ▼ -7.44% |
+| Venice Token (VVV) | $36.47 | ▲ +4.86% | Bittensor (TAO) | $145.20 | ▼ -7.00% |
+| Quant (QNT) | $119.78 | ▲ +4.82% | Pepe (PEPE) | $0.0000 | ▼ -6.05% |
+| Rain (RAIN) | $0.0015 | ▲ +4.61% | Cosmos Hub (ATOM) | $0.9005 | ▼ -5.53% |
+| Pieverse (PIEVERSE) | $4.30 | ▲ +3.56% | Starknet (STRK) | $0.0733 | ▼ -5.09% |
 
 ## Trending now
 
-- Venice Token (VVV) (rank #39)
-- Magma Finance (MAGMA) (rank #78)
-- Pump.fun (PUMP) (rank #54)
-- NEAR Protocol (NEAR) (rank #24)
+- Official Trump (TRUMP) (rank #124)
 - Bitcoin (BTC) (rank #1)
+- Venice Token (VVV) (rank #42)
 - Hyperliquid (HYPE) (rank #11)
-- Zcash (ZEC) (rank #10)
+- Bittensor (TAO) (rank #45)
+- Quant (QNT) (rank #43)
+- Starknet (STRK) (rank #84)
 
 ## Latest headlines
 
