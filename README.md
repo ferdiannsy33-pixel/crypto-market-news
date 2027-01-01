@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **01 Jan 2027, 12:58 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **01 Jan 2027, 16:34 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,132.00 | ▼ -4.03% |
-| Ethereum (ETH) | $1,587.83 | ▼ -3.39% |
-| Solana (SOL) | $59.53 | ▼ -3.11% |
-| BNB (BNB) | $461.82 | ▼ -2.19% |
-| XRP (XRP) | $0.7379 | ▼ -4.41% |
-| Dogecoin (DOGE) | $0.0459 | ▼ -4.20% |
-| Cardano (ADA) | $0.1236 | ▼ -5.44% |
+| Bitcoin (BTC) | $49,484.00 | ▼ -2.60% |
+| Ethereum (ETH) | $1,606.69 | ▼ -1.45% |
+| Solana (SOL) | $60.33 | ▼ -0.08% |
+| BNB (BNB) | $463.40 | ▼ -1.95% |
+| XRP (XRP) | $0.7453 | ▼ -1.56% |
+| Dogecoin (DOGE) | $0.0464 | ▼ -3.11% |
+| Cardano (ADA) | $0.1254 | ▼ -2.62% |
 
-_Prices as of 01 Jan 2027, 08:33 WIB._
+_Prices as of 01 Jan 2027, 16:34 WIB._
 
 **Fear & Greed Index: 19 (Extreme Fear)**
 
-**Total market cap:** $1,822,127,022,609 · **BTC dominance:** 54.3%
+**Total market cap:** $1,834,755,189,641 · **BTC dominance:** 54.3%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Canton (CC) | $0.1055 | ▲ +5.47% | MemeCore (M) | $0.3179 | ▼ -36.50% |
-| Hyperliquid (HYPE) | $69.67 | ▲ +2.06% | Magma Finance (MAGMA) | $2.62 | ▼ -33.61% |
-| Cosmos Hub (ATOM) | $0.9512 | ▲ +2.02% | Worldcoin (WLD) | $0.2293 | ▼ -12.33% |
-| Pi Network (PI) | $0.0579 | ▲ +1.43% | Midnight (NIGHT) | $0.0403 | ▼ -10.54% |
-| Figure Heloc (FIGR_HELOC) | $1.04 | ▲ +1.35% | Pepe (PEPE) | $0.0000 | ▼ -8.47% |
+| Pi Network (PI) | $0.0595 | ▲ +5.72% | Magma Finance (MAGMA) | $2.92 | ▼ -41.44% |
+| Beldex (BDX) | $0.0676 | ▲ +1.98% | MemeCore (M) | $0.3212 | ▼ -27.55% |
+| Starknet (STRK) | $0.0788 | ▲ +1.80% | Worldcoin (WLD) | $0.2361 | ▼ -7.02% |
+| Hyperliquid (HYPE) | $70.67 | ▲ +1.76% | Morpho (MORPHO) | $1.46 | ▼ -5.80% |
+| Pump.fun (PUMP) | $0.0037 | ▲ +1.70% | Cosmos Hub (ATOM) | $0.9545 | ▼ -5.33% |
 
 ## Trending now
 
-- Official Trump (TRUMP) (rank #124)
-- Starknet (STRK) (rank #82)
-- Bittensor (TAO) (rank #42)
-- Zcash (ZEC) (rank #10)
-- Magma Finance (MAGMA) (rank #98)
+- Ethereum (ETH) (rank #2)
 - Bitcoin (BTC) (rank #1)
-- Venice Token (VVV) (rank #44)
+- Turbo (TURBO) (rank #438)
+- Zcash (ZEC) (rank #10)
+- Magma Finance (MAGMA) (rank #89)
+- Aptos (APT) (rank #118)
+- SkyAI (SKYAI) (rank #828)
 
 ## Latest headlines
 
