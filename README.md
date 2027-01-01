@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **01 Jan 2027, 21:50 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **02 Jan 2027, 01:03 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $49,484.00 | ▼ -2.60% |
-| Ethereum (ETH) | $1,606.69 | ▼ -1.45% |
-| Solana (SOL) | $60.33 | ▼ -0.08% |
-| BNB (BNB) | $463.40 | ▼ -1.95% |
-| XRP (XRP) | $0.7453 | ▼ -1.56% |
-| Dogecoin (DOGE) | $0.0464 | ▼ -3.11% |
-| Cardano (ADA) | $0.1254 | ▼ -2.62% |
+| Bitcoin (BTC) | $49,152.00 | ▲ +0.12% |
+| Ethereum (ETH) | $1,617.97 | ▲ +2.33% |
+| Solana (SOL) | $60.91 | ▲ +2.64% |
+| BNB (BNB) | $464.82 | ▲ +0.85% |
+| XRP (XRP) | $0.7518 | ▲ +2.02% |
+| Dogecoin (DOGE) | $0.0463 | ▲ +0.49% |
+| Cardano (ADA) | $0.1286 | ▲ +3.91% |
 
-_Prices as of 01 Jan 2027, 16:34 WIB._
+_Prices as of 02 Jan 2027, 01:03 WIB._
 
 **Fear & Greed Index: 19 (Extreme Fear)**
 
-**Total market cap:** $1,834,755,189,641 · **BTC dominance:** 54.3%
+**Total market cap:** $1,833,399,050,541 · **BTC dominance:** 54.0%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Pi Network (PI) | $0.0595 | ▲ +5.72% | Magma Finance (MAGMA) | $2.92 | ▼ -41.44% |
-| Beldex (BDX) | $0.0676 | ▲ +1.98% | MemeCore (M) | $0.3212 | ▼ -27.55% |
-| Starknet (STRK) | $0.0788 | ▲ +1.80% | Worldcoin (WLD) | $0.2361 | ▼ -7.02% |
-| Hyperliquid (HYPE) | $70.67 | ▲ +1.76% | Morpho (MORPHO) | $1.46 | ▼ -5.80% |
-| Pump.fun (PUMP) | $0.0037 | ▲ +1.70% | Cosmos Hub (ATOM) | $0.9545 | ▼ -5.33% |
+| Magma Finance (MAGMA) | $3.75 | ▲ +41.81% | Pearl (PEARL) | $1.38 | ▼ -3.85% |
+| Venice Token (VVV) | $39.11 | ▲ +13.16% | 币安人生 (BinanceLife) (币安人生) | $0.5715 | ▼ -2.12% |
+| Lighter (LIT) | $2.57 | ▲ +9.79% | Bittensor (TAO) | $153.56 | ▼ -1.37% |
+| Ethena (ENA) | $0.1311 | ▲ +8.36% | Pepe (PEPE) | $0.0000 | ▼ -0.90% |
+| Pi Network (PI) | $0.0608 | ▲ +7.42% | Beldex (BDX) | $0.0658 | ▼ -0.75% |
 
 ## Trending now
 
-- Ethereum (ETH) (rank #2)
+- Venice Token (VVV) (rank #39)
+- Magma Finance (MAGMA) (rank #78)
+- Pump.fun (PUMP) (rank #54)
+- NEAR Protocol (NEAR) (rank #24)
 - Bitcoin (BTC) (rank #1)
-- Turbo (TURBO) (rank #438)
+- Hyperliquid (HYPE) (rank #11)
 - Zcash (ZEC) (rank #10)
-- Magma Finance (MAGMA) (rank #89)
-- Aptos (APT) (rank #118)
-- SkyAI (SKYAI) (rank #828)
 
 ## Latest headlines
 
@@ -100,7 +100,7 @@ _Headlines as of 01 Jan 2027, 21:50 WIB._
 
 ## Archive
 
-- [Today's full digest](digests/2027-01-01.md)
+- [Today's full digest](digests/2027-01-02.md)
 - Older digests live in [`digests/`](digests/)
 
 ## Use the data
