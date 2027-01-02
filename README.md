@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **02 Jan 2027, 12:54 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **02 Jan 2027, 20:17 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,7 +46,7 @@ _Prices as of 02 Jan 2027, 12:54 WIB._
 
 ## Latest headlines
 
-_Headlines as of 02 Jan 2027, 12:29 WIB._
+_Headlines as of 02 Jan 2027, 20:17 WIB._
 
 - [Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran](https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran) — _CoinDesk_
   > "The United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era," wrote Presid
@@ -57,16 +57,16 @@ _Headlines as of 02 Jan 2027, 12:29 WIB._
 - ['NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes](https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes) — _CoinDesk_
   > The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran.
 - [Crypto for Advisors: Crypto is about to get boring, and that's a good thing](https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing) — _CoinDesk_
+- [December crypto hack losses fall 25% to $206M, PeckShield says](https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.
+- [China proposes AI law requiring companies to keep systems under control](https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
+  > The proposed framework combines safety duties with support for AI development.
 - [Where crypto’s biggest predictions went wrong in 2026](https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.
 - [Bitcoin mining difficulty posts first annual decline as AI reshapes the industry](https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.
 - [US Bitcoin ETFs post first annual net outflows as investors pull $7.3B](https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.
-- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- [Bitcoin starts 2027 below $50K as economist warns of familiar risks](https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
-  > Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.
 - [Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026](https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026) — _Decrypt_
   > From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and 
 - [Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check](https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check) — _Decrypt_

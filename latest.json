@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2027-01-02T05:54:33Z",
-  "updated_at_wib": "2027-01-02 12:54 WIB",
+  "updated_at_utc": "2027-01-02T13:17:15Z",
+  "updated_at_wib": "2027-01-02 20:17 WIB",
   "prices_updated_at_wib": "02 Jan 2027, 12:54 WIB",
-  "news_updated_at_wib": "02 Jan 2027, 12:29 WIB",
+  "news_updated_at_wib": "02 Jan 2027, 20:17 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -194,6 +194,20 @@
     },
     {
       "source": "Cointelegraph",
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.",
+      "published": "Sat, 02 Jan 2027 08:51:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The proposed framework combines safety duties with support for AI development.",
+      "published": "Sat, 02 Jan 2027 07:31:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
       "title": "Where crypto’s biggest predictions went wrong in 2026",
       "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
@@ -212,20 +226,6 @@
       "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
       "published": "Fri, 01 Jan 2027 13:33:03 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "published": "Fri, 01 Jan 2027 13:31:03 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-      "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
-      "published": "Fri, 01 Jan 2027 12:20:41 +0000"
     },
     {
       "source": "Decrypt",
