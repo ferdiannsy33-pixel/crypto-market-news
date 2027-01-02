@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **02 Jan 2027, 12:29 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **02 Jan 2027, 12:54 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $47,386.00 | ▼ -3.93% |
-| Ethereum (ETH) | $1,549.89 | ▼ -2.99% |
-| Solana (SOL) | $58.61 | ▼ -1.90% |
-| BNB (BNB) | $449.72 | ▼ -2.87% |
-| XRP (XRP) | $0.7302 | ▼ -1.22% |
-| Dogecoin (DOGE) | $0.0440 | ▼ -4.56% |
-| Cardano (ADA) | $0.1225 | ▼ -1.75% |
+| Bitcoin (BTC) | $46,807.00 | ▼ -4.70% |
+| Ethereum (ETH) | $1,522.81 | ▼ -4.39% |
+| Solana (SOL) | $57.28 | ▼ -4.31% |
+| BNB (BNB) | $445.17 | ▼ -3.60% |
+| XRP (XRP) | $0.7176 | ▼ -3.01% |
+| Dogecoin (DOGE) | $0.0437 | ▼ -5.15% |
+| Cardano (ADA) | $0.1188 | ▼ -4.23% |
 
-_Prices as of 02 Jan 2027, 06:59 WIB._
+_Prices as of 02 Jan 2027, 12:54 WIB._
 
-**Fear & Greed Index: 19 (Extreme Fear)**
+**Fear & Greed Index: 12 (Extreme Fear)**
 
-**Total market cap:** $1,779,704,377,186 · **BTC dominance:** 53.6%
+**Total market cap:** $1,757,878,198,476 · **BTC dominance:** 53.6%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| Magma Finance (MAGMA) | $3.57 | ▲ +22.37% | Canton (CC) | $0.0994 | ▼ -7.44% |
-| Venice Token (VVV) | $36.47 | ▲ +4.86% | Bittensor (TAO) | $145.20 | ▼ -7.00% |
-| Quant (QNT) | $119.78 | ▲ +4.82% | Pepe (PEPE) | $0.0000 | ▼ -6.05% |
-| Rain (RAIN) | $0.0015 | ▲ +4.61% | Cosmos Hub (ATOM) | $0.9005 | ▼ -5.53% |
-| Pieverse (PIEVERSE) | $4.30 | ▲ +3.56% | Starknet (STRK) | $0.0733 | ▼ -5.09% |
+| MemeCore (M) | $0.4091 | ▲ +24.37% | Zcash (ZEC) | $906.56 | ▼ -10.10% |
+| Magma Finance (MAGMA) | $3.36 | ▲ +17.28% | Pepe (PEPE) | $0.0000 | ▼ -8.02% |
+| Quant (QNT) | $116.15 | ▲ +2.76% | Worldcoin (WLD) | $0.2131 | ▼ -7.86% |
+| Figure Heloc (FIGR_HELOC) | $1.07 | ▲ +2.74% | Cosmos Hub (ATOM) | $0.8736 | ▼ -7.72% |
+| Venice Token (VVV) | $36.12 | ▲ +2.46% | Algorand (ALGO) | $0.1033 | ▼ -7.44% |
 
 ## Trending now
 
-- Official Trump (TRUMP) (rank #124)
 - Bitcoin (BTC) (rank #1)
-- Venice Token (VVV) (rank #42)
-- Hyperliquid (HYPE) (rank #11)
-- Bittensor (TAO) (rank #45)
-- Quant (QNT) (rank #43)
-- Starknet (STRK) (rank #84)
+- SkyAI (SKYAI) (rank #718)
+- Veranta (AVNT) (rank #703)
+- Magma Finance (MAGMA) (rank #79)
+- Pi Network (PI) (rank #76)
+- Starknet (STRK) (rank #82)
+- Pump.fun (PUMP) (rank #56)
 
 ## Latest headlines
 
