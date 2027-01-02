@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2027-01-01T23:59:45Z",
-  "updated_at_wib": "2027-01-02 06:59 WIB",
+  "updated_at_utc": "2027-01-02T05:29:06Z",
+  "updated_at_wib": "2027-01-02 12:29 WIB",
   "prices_updated_at_wib": "02 Jan 2027, 06:59 WIB",
-  "news_updated_at_wib": "02 Jan 2027, 04:38 WIB",
+  "news_updated_at_wib": "02 Jan 2027, 12:29 WIB",
   "prices": [
     {
       "name": "Bitcoin",
@@ -159,6 +159,13 @@
   "headlines": [
     {
       "source": "CoinDesk",
+      "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "link": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "desc": "\"The United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" wrote Presid",
+      "published": "Sat, 02 Jan 2027 02:25:08 +0000"
+    },
+    {
+      "source": "CoinDesk",
       "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
       "link": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
       "desc": "A lot of new faces are on the committee that once stood in the way of crypto legislation for years, including a return of the ex-chairman responsible for that period.",
@@ -184,13 +191,6 @@
       "link": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
       "desc": "",
       "published": "Thu, 31 Dec 2026 16:02:11 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Crypto's center of gravity moves to New York",
-      "link": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
-      "desc": "As retail demand wanes and Wall Street embraces tokenization, crypto firms are moving closer to their next crop of customers: financial institutions.",
-      "published": "Thu, 31 Dec 2026 15:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -264,6 +264,13 @@
     },
     {
       "source": "The Block",
+      "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+      "link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+      "desc": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027.",
+      "published": "Fri, 01 Jan 2027 23:01:02 +0000"
+    },
+    {
+      "source": "The Block",
       "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
       "link": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
       "desc": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
@@ -291,11 +298,11 @@
       "published": "Thu, 31 Dec 2026 22:32:13 +0000"
     },
     {
-      "source": "The Block",
-      "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
-      "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
-      "desc": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
-      "published": "Thu, 31 Dec 2026 19:31:02 +0000"
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+      "desc": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new stri",
+      "published": "Sat, 02 Jan 2027 01:56:51 +0000"
     },
     {
       "source": "Bitcoin Magazine",
@@ -324,13 +331,6 @@
       "link": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
       "desc": "Bitcoin Magazine Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing Coinbase said an attacker used a flaw in its Solana depo",
       "published": "Wed, 30 Dec 2026 16:16:26 +0000"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline",
-      "link": "https://bitcoinmagazine.com/news/cftc-chairman-michael-selig-vows-to-appeal",
-      "desc": "Bitcoin Magazine CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline Selig said the Commodity Futures Trading Commission was disappoint",
-      "published": "Wed, 30 Dec 2026 15:00:00 +0000"
     }
   ]
 }

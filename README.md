@@ -4,7 +4,7 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **02 Jan 2027, 06:59 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **02 Jan 2027, 12:29 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
@@ -46,8 +46,10 @@ _Prices as of 02 Jan 2027, 06:59 WIB._
 
 ## Latest headlines
 
-_Headlines as of 02 Jan 2027, 04:38 WIB._
+_Headlines as of 02 Jan 2027, 12:29 WIB._
 
+- [Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran](https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran) — _CoinDesk_
+  > "The United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era," wrote Presid
 - [If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces](https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces) — _CoinDesk_
   > A lot of new faces are on the committee that once stood in the way of crypto legislation for years, including a return of the ex-chairman responsible for that period.
 - [10 outrageous forecasts for 2027](https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027) — _CoinDesk_
@@ -55,8 +57,6 @@ _Headlines as of 02 Jan 2027, 04:38 WIB._
 - ['NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes](https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes) — _CoinDesk_
   > The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran.
 - [Crypto for Advisors: Crypto is about to get boring, and that's a good thing](https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing) — _CoinDesk_
-- [Crypto's center of gravity moves to New York](https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york) — _CoinDesk_
-  > As retail demand wanes and Wall Street embraces tokenization, crypto firms are moving closer to their next crop of customers: financial institutions.
 - [Where crypto’s biggest predictions went wrong in 2026](https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
   > Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.
 - [Bitcoin mining difficulty posts first annual decline as AI reshapes the industry](https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — _Cointelegraph_
@@ -77,6 +77,8 @@ _Headlines as of 02 Jan 2027, 04:38 WIB._
   > In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.
 - [How AI and Quantum Fears Crashed Bitcoin in 2026](https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026) — _Decrypt_
   > In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.
+- [South Korea’s landmark crypto bill stuck in limbo over two major sticking points](https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105) — _The Block_
+  > One analyst told The Block she is "cautiously pessimistic" on the bill's future, viewing it as unlikely to become operational in 2027.
 - [How crypto VC changed in 2026 and how liquid funds traded in a bear market](https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126) — _The Block_
   > A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.
 - [New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge](https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986) — _The Block_
@@ -85,8 +87,8 @@ _Headlines as of 02 Jan 2027, 04:38 WIB._
   > Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027.
 - [Crypto VC funding fell 40% in 2026, with fewer but larger deals](https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118) — _The Block_
   > Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.
-- [Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide](https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332) — _The Block_
-  > Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.
+- [Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran](https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran) — _Bitcoin Magazine_
+  > Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new stri
 - [Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally](https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000) — _Bitcoin Magazine_
   > Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even
 - [Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade](https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade) — _Bitcoin Magazine_
@@ -95,8 +97,6 @@ _Headlines as of 02 Jan 2027, 04:38 WIB._
   > Bitcoin Magazine NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin&#8217;s The NSA and four other U.S. government offices urged companies to speed up th
 - [Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing](https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss) — _Bitcoin Magazine_
   > Bitcoin Magazine Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing Coinbase said an attacker used a flaw in its Solana depo
-- [CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline](https://bitcoinmagazine.com/news/cftc-chairman-michael-selig-vows-to-appeal) — _Bitcoin Magazine_
-  > Bitcoin Magazine CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline Selig said the Commodity Futures Trading Commission was disappoint
 
 ## Archive
 
