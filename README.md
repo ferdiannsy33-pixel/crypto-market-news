@@ -4,45 +4,45 @@ Latest crypto market news, prices and sentiment. Headlines link to the original 
 
 Live web version: https://ferdiannsy33-pixel.github.io/crypto-market-news/
 
-> Last updated: **02 Jan 2027, 20:17 WIB** · prices refresh every 30 minutes, headlines every 3 hours
+> Last updated: **02 Jan 2027, 20:25 WIB** · prices refresh every 30 minutes, headlines every 3 hours
 
 ## Market snapshot
 
 | Coin | Price (USD) | 24h |
 |---|---|---|
-| Bitcoin (BTC) | $46,807.00 | ▼ -4.70% |
-| Ethereum (ETH) | $1,522.81 | ▼ -4.39% |
-| Solana (SOL) | $57.28 | ▼ -4.31% |
-| BNB (BNB) | $445.17 | ▼ -3.60% |
-| XRP (XRP) | $0.7176 | ▼ -3.01% |
-| Dogecoin (DOGE) | $0.0437 | ▼ -5.15% |
-| Cardano (ADA) | $0.1188 | ▼ -4.23% |
+| Bitcoin (BTC) | $47,046.00 | ▼ -4.93% |
+| Ethereum (ETH) | $1,528.56 | ▼ -5.78% |
+| Solana (SOL) | $57.48 | ▼ -5.67% |
+| BNB (BNB) | $447.71 | ▼ -3.64% |
+| XRP (XRP) | $0.7213 | ▼ -3.90% |
+| Dogecoin (DOGE) | $0.0437 | ▼ -6.36% |
+| Cardano (ADA) | $0.1183 | ▼ -8.50% |
 
-_Prices as of 02 Jan 2027, 12:54 WIB._
+_Prices as of 02 Jan 2027, 20:25 WIB._
 
 **Fear & Greed Index: 12 (Extreme Fear)**
 
-**Total market cap:** $1,757,878,198,476 · **BTC dominance:** 53.6%
+**Total market cap:** $1,765,257,907,771 · **BTC dominance:** 53.7%
 
 ## Top movers (24h, top 100 coins)
 
 | Top gainers | Price | 24h | Top losers | Price | 24h |
 |---|---|---|---|---|---|
-| MemeCore (M) | $0.4091 | ▲ +24.37% | Zcash (ZEC) | $906.56 | ▼ -10.10% |
-| Magma Finance (MAGMA) | $3.36 | ▲ +17.28% | Pepe (PEPE) | $0.0000 | ▼ -8.02% |
-| Quant (QNT) | $116.15 | ▲ +2.76% | Worldcoin (WLD) | $0.2131 | ▼ -7.86% |
-| Figure Heloc (FIGR_HELOC) | $1.07 | ▲ +2.74% | Cosmos Hub (ATOM) | $0.8736 | ▼ -7.72% |
-| Venice Token (VVV) | $36.12 | ▲ +2.46% | Algorand (ALGO) | $0.1033 | ▼ -7.44% |
+| Pieverse (PIEVERSE) | $4.46 | ▲ +12.02% | Ethena (ENA) | $0.1131 | ▼ -12.02% |
+| Magma Finance (MAGMA) | $3.51 | ▲ +10.63% | Zcash (ZEC) | $912.20 | ▼ -11.00% |
+| Figure Heloc (FIGR_HELOC) | $1.07 | ▲ +2.74% | Injective (INJ) | $4.55 | ▼ -10.87% |
+| Open USD (OUSD) | $1.02 | ▲ +2.04% | Uniswap (UNI) | $4.44 | ▼ -10.13% |
+| Pearl (PEARL) | $1.39 | ▲ +0.97% | Jupiter (JUP) | $0.1795 | ▼ -9.87% |
 
 ## Trending now
 
+- Hyperliquid (HYPE) (rank #10)
+- Official Trump (TRUMP) (rank #127)
 - Bitcoin (BTC) (rank #1)
-- SkyAI (SKYAI) (rank #718)
-- Veranta (AVNT) (rank #703)
-- Magma Finance (MAGMA) (rank #79)
-- Pi Network (PI) (rank #76)
-- Starknet (STRK) (rank #82)
-- Pump.fun (PUMP) (rank #56)
+- Magma Finance (MAGMA) (rank #78)
+- Zcash (ZEC) (rank #11)
+- Venice Token (VVV) (rank #42)
+- Bittensor (TAO) (rank #44)
 
 ## Latest headlines
 
